@@ -360,3 +360,165 @@ stdout:
     [PPTX] /home/user/ppt-master/projects/russian_tea_ppt169_20261124/exports/russian_tea_20261124_030732_native_charts_tables.pptx
     [REPORT] /home/user/ppt-master/projects/russian_tea_ppt169_20261124/validation/russian_tea_20261124_030732_native_charts_tables.report.json
 === 2026-11-24T03:07:59.558Z END run=2a4f16bcc22d elapsed_ms=27393 output_lines=43 retained=6 omitted=37 ===
+
+=== 2026-12-01T15:08:55.469Z PYTHON run=2077dc349988 ===
+cwd: /home/user/ppt-master/skills/ppt-master
+argv: ["/usr/local/bin/python3", "scripts/image_gen.py", "--manifest", "/home/user/ppt-master/projects/russian_tea_ppt169_20261124/images/image_prompts.json", "--concurrency", "3"]
+stderr:
+  Warning: /home/user/ppt-master/projects/russian_tea_ppt169_20261124/images/image_prompts.json: legacy manifest compatibility: 17 item(s) missing page_role (resolved as local)
+stdout:
+    [OK] Chunk #1 received (2.9MB, 14.2s)
+=== 2026-12-01T15:09:39.118Z END run=2077dc349988 elapsed_ms=43649 output_lines=65 retained=2 omitted=63 ===
+
+=== 2026-12-01T15:10:16.119Z PYTHON run=2bbf4f5b5be7 ===
+cwd: /home/user/ppt-master/skills/ppt-master
+argv: ["/usr/local/bin/python3", "scripts/project_manager.py", "validate", "/home/user/ppt-master/projects/russian_tea_ppt169_20261124"]
+stdout:
+  [OK] Project structure is complete.
+=== 2026-12-01T15:10:17.587Z END run=2bbf4f5b5be7 elapsed_ms=1467 output_lines=3 retained=1 omitted=2 ===
+
+=== 2026-12-01T15:10:17.730Z PYTHON run=d5477eef3e5a ===
+cwd: /home/user/ppt-master/skills/ppt-master
+argv: ["/usr/local/bin/python3", "scripts/analyze_images.py", "/home/user/ppt-master/projects/russian_tea_ppt169_20261124/images"]
+stdout:
+  [REPORT] Image analysis CSV: /home/user/ppt-master/projects/russian_tea_ppt169_20261124/analysis/image_analysis.csv
+=== 2026-12-01T15:10:20.488Z END run=d5477eef3e5a elapsed_ms=2758 output_lines=43 retained=1 omitted=42 ===
+
+=== 2026-12-01T15:10:20.617Z PYTHON run=be4760c59cae ===
+cwd: /home/user/ppt-master/skills/ppt-master
+argv: ["/usr/local/bin/python3", "scripts/text_measure.py", "calibrate", "/home/user/ppt-master/projects/russian_tea_ppt169_20261124"]
+=== 2026-12-01T15:10:20.797Z END run=be4760c59cae elapsed_ms=180 output_lines=17 retained=0 omitted=17 ===
+
+=== 2026-12-01T15:12:12.842Z PYTHON run=041734c21200 ===
+cwd: /home/user/ppt-master/skills/ppt-master
+argv: ["/usr/local/bin/python3", "/home/user/ppt-master/skills/ppt-master/scripts/stamp_native_fallbacks.py", "/home/user/ppt-master/projects/russian_tea_ppt169_20261124/svg_output/04_tea.svg", "--write"]
+=== 2026-12-01T15:12:12.848Z END run=041734c21200 elapsed_ms=6 output_lines=2 retained=0 omitted=2 ===
+
+=== 2026-12-01T15:12:23.321Z PYTHON run=215393132a47 ===
+cwd: /home/user/ppt-master/skills/ppt-master
+argv: ["/usr/local/bin/python3", "scripts/svg_quality_checker.py", "/home/user/ppt-master/projects/russian_tea_ppt169_20261124", "--canonical-authoring", "--stage", "early", "--json"]
+stdout:
+  [WARN] 01_cover.svg - Passed (with warnings)
+     [WARN] Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif
+  [WARN] 02_contents.svg - Passed (with warnings)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (3 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): agenda:font-size None -> '40'; g[9]:font-size '40' -> None; g[15]:font-size '40' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+  [ERROR] 03_history.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] <text> (x=192, y=236; text='러시아 차 문화의역사') exceeds <g id="header"> data-pptx-bounds on the horizontal axis: content (192.0, 188.4)-(644.9, 317.6), container (180.0, 70.0)-(620.0, 330.0), overflow horizontal 5.7%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈64.7 px per CJK char at 56px incl. headroom; ≈6 chars fit in 440 px
+     [WARN] Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif
+  [ERROR] 04_tea.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] <text> (x=188, y=653; text='감기 → 라즈베리 잼이나 레몬 넣기') exceeds <g id="cold-note"> data-pptx-bounds on the horizontal axis: content (188.0, 629.2)-(637.7, 662.8), container (160.0, 612.0)-(610.0, 676.0), overflow horizontal 6.2%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈32.1 px per mixed char at 28px incl. headroom; ≈14 chars fit in 450 px
+     [WARN] Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif
+  [WARN] 05_samovar.svg - Passed (with warnings)
+     viewBox: 0 0 1280 720
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (4 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): samovar-facts:font-weight None -> 'bold'; text[8]:font-weight 'bold' -> None; text[10]:font-weight 'bold' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+  [SUMMARY] Check Summary
+  Total files: 9
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 7 (77%)
+    [ERROR] With errors: 2 (22%)
+  Provenance categories:
+    blocking: 2          hard findings; gate also requires exit 0
+    introduced: 13       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 9 | text: 55 | images: 9 | icons: 0
+    Geometry: SVG elements 37 | native presets 2 | page-frame elements 0 | marker uses 0
+  [REPORT] JSON quality report exported: /home/user/ppt-master/projects/russian_tea_ppt169_20261124/validation/svg_quality_early_report.json
+=== 2026-12-01T15:12:25.953Z END run=215393132a47 elapsed_ms=2632 output_lines=69 retained=29 omitted=40 ===
+
+=== 2026-12-01T15:12:26.140Z PYTHON run=ef28be6449c7 ===
+cwd: /home/user/ppt-master/skills/ppt-master
+argv: ["/usr/local/bin/python3", "scripts/svg_quality_checker.py", "/home/user/ppt-master/projects/russian_tea_ppt169_20261124", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_cover.svg - Passed (with warnings)
+     [WARN] Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif
+  [WARN] 02_contents.svg - Passed (with warnings)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (3 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): agenda:font-size None -> '40'; g[9]:font-size '40' -> None; g[15]:font-size '40' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+  [ERROR] 03_history.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] <text> (x=192, y=236; text='러시아 차 문화의역사') exceeds <g id="header"> data-pptx-bounds on the horizontal axis: content (192.0, 188.4)-(644.9, 317.6), container (180.0, 70.0)-(620.0, 330.0), overflow horizontal 5.7%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈64.7 px per CJK char at 56px incl. headroom; ≈6 chars fit in 440 px
+     [WARN] Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif
+  [ERROR] 04_tea.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] <text> (x=188, y=653; text='감기 → 라즈베리 잼이나 레몬 넣기') exceeds <g id="cold-note"> data-pptx-bounds on the horizontal axis: content (188.0, 629.2)-(637.7, 662.8), container (160.0, 612.0)-(610.0, 676.0), overflow horizontal 6.2%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈32.1 px per mixed char at 28px incl. headroom; ≈14 chars fit in 450 px
+     [WARN] Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif
+  [WARN] 05_samovar.svg - Passed (with warnings)
+     viewBox: 0 0 1280 720
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (4 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): samovar-facts:font-weight None -> 'bold'; text[8]:font-weight 'bold' -> None; text[10]:font-weight 'bold' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+  [SUMMARY] Check Summary
+  Total files: 9
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 7 (77%)
+    [ERROR] With errors: 2 (22%)
+  Provenance categories:
+    blocking: 2          hard findings; gate also requires exit 0
+    introduced: 13       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 9 | text: 55 | images: 9 | icons: 0
+    Geometry: SVG elements 37 | native presets 2 | page-frame elements 0 | marker uses 0
+  [REPORT] JSON quality report exported: /home/user/ppt-master/projects/russian_tea_ppt169_20261124/validation/svg_quality_report.json
+=== 2026-12-01T15:12:28.774Z END run=ef28be6449c7 elapsed_ms=2633 output_lines=69 retained=29 omitted=40 ===
+
+=== 2026-12-01T15:12:39.777Z PYTHON run=41325b4b9a47 ===
+cwd: /home/user/ppt-master/skills/ppt-master
+argv: ["/usr/local/bin/python3", "/home/user/ppt-master/skills/ppt-master/scripts/stamp_native_fallbacks.py", "/home/user/ppt-master/projects/russian_tea_ppt169_20261124/svg_output/04_tea.svg", "--write"]
+=== 2026-12-01T15:12:39.783Z END run=41325b4b9a47 elapsed_ms=5 output_lines=2 retained=0 omitted=2 ===
+
+=== 2026-12-01T15:12:39.956Z PYTHON run=05b2202a8b2b ===
+cwd: /home/user/ppt-master/skills/ppt-master
+argv: ["/usr/local/bin/python3", "scripts/svg_quality_checker.py", "/home/user/ppt-master/projects/russian_tea_ppt169_20261124", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_cover.svg - Passed (with warnings)
+     [WARN] Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif
+  [WARN] 02_contents.svg - Passed (with warnings)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (3 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): agenda:font-size None -> '40'; g[9]:font-size '40' -> None; g[15]:font-size '40' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+  [SUMMARY] Check Summary
+  Total files: 9
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 9 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 12       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 9 | text: 55 | images: 9 | icons: 0
+    Geometry: SVG elements 37 | native presets 2 | page-frame elements 0 | marker uses 0
+  [REPORT] JSON quality report exported: /home/user/ppt-master/projects/russian_tea_ppt169_20261124/validation/svg_quality_report.json
+=== 2026-12-01T15:12:42.722Z END run=05b2202a8b2b elapsed_ms=2765 output_lines=64 retained=18 omitted=46 ===
+
+=== 2026-12-01T15:12:50.306Z PYTHON run=75b516cd246b ===
+cwd: /home/user/ppt-master/skills/ppt-master
+argv: ["/usr/local/bin/python3", "scripts/total_md_split.py", "/home/user/ppt-master/projects/russian_tea_ppt169_20261124"]
+stdout:
+  [OK] SVG files and notes have one-to-one correspondence
+  [Done] Successfully generated 9/9 file(s)
+  [Done] Notes splitting complete
+=== 2026-12-01T15:12:50.315Z END run=75b516cd246b elapsed_ms=9 output_lines=18 retained=3 omitted=15 ===
+
+=== 2026-12-01T15:12:50.429Z PYTHON run=2c9748ac8f8a ===
+cwd: /home/user/ppt-master/skills/ppt-master
+argv: ["/usr/local/bin/python3", "scripts/finalize_svg.py", "/home/user/ppt-master/projects/russian_tea_ppt169_20261124"]
+stdout:
+  [OK] Done!
+=== 2026-12-01T15:13:56.900Z END run=2c9748ac8f8a elapsed_ms=66470 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-01T15:13:57.046Z PYTHON run=56881f75791e ===
+cwd: /home/user/ppt-master/skills/ppt-master
+argv: ["/usr/local/bin/python3", "scripts/svg_to_pptx.py", "/home/user/ppt-master/projects/russian_tea_ppt169_20261124", "--native-charts-and-tables", "--image-sizing", "display", "--image-max-dimension", "1600", "-t", "fade", "-a", "entrance_fade", "--animation-trigger", "after-previous"]
+stderr:
+  Warning: --native-charts-and-tables replaces shape-based SVG fallbacks with PowerPoint Chart/Table objects. The native objects may normalize styling or omit SVG details that are not represented by marker metadata; use the default shape-based export when exact fallback artwork is required.
+stdout:
+  [Done] Saved: /home/user/ppt-master/projects/russian_tea_ppt169_20261124/exports/russian_tea_20261201_151358_native_charts_tables.pptx
+    [POSTFLIGHT] status=passed-with-warnings quality_gate=passed slides=9 warning_categories=2
+    [POSTFLIGHT][WARNING] quality_introduced_warnings=12
+    [POSTFLIGHT][WARNING] unsafe_exported_font_faces=2
+    [PPTX] /home/user/ppt-master/projects/russian_tea_ppt169_20261124/exports/russian_tea_20261201_151358_native_charts_tables.pptx
+    [REPORT] /home/user/ppt-master/projects/russian_tea_ppt169_20261124/validation/russian_tea_20261201_151358_native_charts_tables.report.json
+=== 2026-12-01T15:14:14.809Z END run=56881f75791e elapsed_ms=17762 output_lines=48 retained=7 omitted=41 ===

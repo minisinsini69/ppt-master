@@ -13,11 +13,11 @@
 | Communication Intent | Introduce Russian tea culture — history, what tea is drunk, the samovar, tea as communication — with slides supporting a live spoken talk rather than replacing it |
 | Desired Audience Outcome | Listeners remember: tea came via China and Mongolia (1638); Russians drink black tea with jam, lemon, honey; the samovar keeps water hot, so tea time is long; «Давай попьём чаю» means "let's meet and talk" |
 | Core Message / Ask / Action | In Russia a cup of tea is a reason to meet and become closer |
-| Delivery Context | Presenter-led live talk in a university classroom, shown from PowerPoint on a Windows PC; a video about the samovar is shown at slide 5 (inserted later by the presenter or dropped) |
+| Delivery Context | Revision 3: presented from Canva through a shared link (user-confirmed; fonts Gowun Batang and VeryBerry available there); Presenter-led live talk in a university classroom, shown from PowerPoint on a Windows PC; a video about the samovar is shown at slide 5 (inserted later by the presenter or dropped) |
 | Artifact Afterlife | Presenter edits the PPTX herself afterwards; may submit it to the professor |
 | Reading Mode | presentation |
 | Content Strategy | Revision 2 (user): less text per slide; Korean titles numbered 01–05 as in 목차; separate final 감사합니다 slide. Slides carry short Korean phrases and keywords condensed from the presenter's script, with Russian words as accents (Самовар, Тула, «Давай попьём чаю»); facts only from the script; the full Korean script goes verbatim into speaker notes |
-| Design Style | Direction 1 "Folk classic", revised to a light theme: cream paper field, red-beige Pavlovo Posad floral border stripes, vintage watercolor-gouache AI illustrations in thin gold frames, few words per slide, Korean numbered section titles |
+| Design Style | Revision 3 (user): full-bleed watercolor scene backgrounds with the illustration large on the right and a clean cream text zone on the left; cherry-red Pavlovo Posad bordered fields for 목차 and 마무리 as contrast; user fonts and colors; large type (nothing under 28 px); presented from Canva via link |
 | AI Image Acquisition Path | api |
 | Generation Mode | continuous |
 | Spec Refinement | disabled |
@@ -57,8 +57,9 @@
 | Primary | #8E1B24 | Titles, ornament bands, key numbers |
 | Accent | #C79A3B | Gold ornament, rules, kickers, highlights |
 | Secondary accent | #1F1A17 | Black-lacquer ornament details, strong contrast marks |
-| Body text | #2B2220 | Body copy |
+| Body text | #6E5E54 | Body copy (user choice, softer brown) |
 | Secondary text | #6E5E54 | Captions, annotations, Russian glosses |
+| Quote | #71151C | Russian quote (user choice) |
 | Divider | #E2D3B8 | Hairlines, table rules, panel borders |
 
 ### AI Image Strategy
@@ -74,27 +75,31 @@
 
 | Role | Character (Reference) | Primary | English if non-English | Fallback tail |
 | --- | --- | --- | --- | --- |
-| Title | Korean serif (myeongjo) with classic Latin serif | Batang | Georgia | serif |
-| Body | Clean Korean sans with humanist Latin sans | Malgun Gothic | Segoe UI | sans-serif |
-| Display | Korean serif with lining-figure Latin serif for hero numerals | Batang | Times New Roman | serif |
+| Title | Korean serif, user-chosen in Canva | Gowun Batang | Gowun Batang | serif |
+| Body | Korean serif, user-chosen in Canva | Gowun Batang | Gowun Batang | serif |
+| Numeral | Lining-figure serif for section numbers and years | Times New Roman | Times New Roman | serif |
+| Quote | Decorative Cyrillic script for the Russian quote, user-chosen | VeryBerry | VeryBerry | serif |
+| Kicker | Classic serif for small Russian labels | Georgia | Georgia | serif |
 
-- **Title stack**: Batang, Georgia, serif
-- **Body stack**: Malgun Gothic, Segoe UI, sans-serif
-- **Display stack**: Batang, Times New Roman, serif
+- **Title stack**: Gowun Batang, serif
+- **Body stack**: Gowun Batang, serif
+- **Numeral stack**: Times New Roman, serif
+- **Quote stack**: VeryBerry, serif
+- **Kicker stack**: Georgia, serif
+- **Role rationale**: user-edited deck (Canva) fixed these faces and colors; delivery target is Canva, where all faces are available.
 
 ### Font Size Hierarchy
 
 | Purpose | Anchor Size (px) |
 | --- | ---: |
-| Body | 32 |
+| Body | 34 |
 | Title | 56 |
 | Subtitle | 40 |
-| Annotation | 24 |
+| Annotation | 28 |
 | Display | 104 |
-| Kicker | 22 |
-| Footnote | 18 |
-
-- **Role rationale**: Display covers the cover title and hero numerals (1638, 18–19) and uses Times New Roman for lining figures (Georgia sets old-style figures); Kicker is the recurring small gold letter-spaced Russian label above titles; Footnote is the page number.
+| Numeral | 104 |
+| Quote | 52 |
+| Kicker | 24 |
 
 ## V. Layout Principles
 
@@ -123,16 +128,14 @@
 
 | Filename | Dimensions | Ratio | Purpose | Type | Image pattern | Crop Policy | Acquire Via | Status | Reference | text_policy | page_role |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| bg_border.png | 2752x1536 | 16:9 | Cover and conclusion background with shawl stripes | Background | Full-bleed background | adaptive | ai | Generated | Cream paper with Pavlovo Posad stripes at both edges | none | hero_page |
-| bg_content.png | 2752x1536 | 16:9 | Content and section background | Background | Full-bleed background | adaptive | ai | Generated | Cream paper, one shawl stripe on the left, rose spray top right | none | local |
-| cover_samovar.png | 2400x1792 | 4:3 | Cover hero still life | Illustration | Framed arch picture beside the title | adaptive | ai | Generated | Samovar, rose teapot, baranki, jam, shawl | none | hero_page |
-| toc_teapot.png | 1792x2400 | 3:4 | Contents accent | Illustration | Framed tall picture beside the list | adaptive | ai | Generated | Rose teapot and cups | none | local |
-| p03_caravan.png | 2400x1792 | 4:3 | History scene | Illustration | Framed picture beside the timeline | adaptive | ai | Generated | Tea caravan of camels toward a Russian town | none | local |
-| p04_tea_table.png | 2400x1792 | 4:3 | Tea habits still life | Illustration | Framed picture beside the table | adaptive | ai | Generated | Tea glass in podstakannik, lemon, jam, honey | none | local |
-| p05_samovar.png | 1792x2400 | 3:4 | Samovar portrait | Illustration | Framed arch picture | adaptive | ai | Generated | Single brass Tula samovar | none | local |
-| p06_tea_party.png | 2400x1792 | 4:3 | Hospitality scene | Illustration | Framed picture above the quote band | adaptive | ai | Generated | Family tea party around a samovar | none | local |
-| p07_cups.png | 2752x1536 | 16:9 | Shared tea cultures | Illustration | Wide framed picture | adaptive | ai | Generated | Six different tea vessels in a semicircle | none | local |
-| p09_thanks.png | 2752x1536 | 16:9 | Thank-you background | Background | Full-bleed background | adaptive | ai | Generated | Cream paper, shawl corners, steaming cup | none | hero_page |
+| s00_cover.png | 2752x1536 | 16:9 | Cover scene background | Background | Full-bleed image as canvas with native text in its empty zone | adaptive | ai | Generated | Samovar still life on a shawl, text zone left | none | hero_page |
+| s01_history.png | 2752x1536 | 16:9 | Section 01 scene background | Background | Full-bleed image as canvas with native text in its empty zone | adaptive | ai | Generated | Tea caravan across the steppe, text zone left | none | hero_page |
+| s02_tea.png | 2752x1536 | 16:9 | Section 02 scene background | Background | Full-bleed image as canvas with native text in its empty zone | adaptive | ai | Generated | Tea glass, jam, honey on lace, text zone left | none | hero_page |
+| s03_samovar.png | 2752x1536 | 16:9 | Section 03 scene background | Background | Full-bleed image as canvas with native text in its empty zone | adaptive | ai | Generated | Tall Tula samovar right, text and video zone left | none | hero_page |
+| s04_hospitality.png | 2752x1536 | 16:9 | Section 04 scene background | Background | Full-bleed image as canvas with native text in its empty zone | adaptive | ai | Generated | Family tea party, text zone left | none | hero_page |
+| s05_cups.png | 2752x1536 | 16:9 | Section 05 scene background | Background | Full-bleed image as canvas with native text in its empty zone | adaptive | ai | Generated | Row of tea vessels along the bottom, text zone top | none | hero_page |
+| bg_cherry.png | 2752x1536 | 16:9 | Contents and conclusion field | Background | Full-bleed image as canvas with native text in its empty zone | adaptive | ai | Generated | Deep cherry field with shawl border | none | hero_page |
+| p09_thanks.png | 2752x1536 | 16:9 | Thank-you background | Background | Full-bleed image as canvas with native text in its empty zone | adaptive | ai | Generated | Cream paper, shawl corners, steaming cup | none | hero_page |
 
 ## IX. Content Outline
 
@@ -146,7 +149,7 @@
 - **Title**: 러시아의 차 문화
 - **Core message**: Russian tea culture, presented by 추빌리나 알렉산드라
 - **Content**: Title 러시아의 차 문화 · subtitle Чайная культура России · name 추빌리나 알렉산드라
-- **Images**: bg_border.png full-bleed; cover_samovar.png framed beside the title
+- **Images**: s00_cover.png full-bleed
 
 #### Slide 02 - Contents
 
@@ -155,7 +158,7 @@
 - **Title**: 목차
 - **Core message**: Five sections from history to tea between people
 - **Content**: 01 러시아 차 문화의 역사 · 02 어떤 차를 마실까? · 03 사모바르와 전통 · 04 차를 통한 소통과 환대 · 05 구소련 국가들의 차 문화
-- **Images**: bg_content.png full-bleed; toc_teapot.png framed
+- **Images**: bg_cherry.png full-bleed
 
 ### Part 2: Sections
 
@@ -166,7 +169,7 @@
 - **Title**: 01 러시아 차 문화의 역사
 - **Core message**: Tea came through China and Mongolia and became everyone's drink
 - **Content**: 중국 · 몽골 · 1638 알틴 칸의 선물 · 18–19세기 모두의 음료로
-- **Images**: bg_content.png; p03_caravan.png framed
+- **Images**: s01_history.png full-bleed
 
 #### Slide 04 - 02 What tea
 
@@ -174,10 +177,10 @@
 - **Relationships**: contrast — morning coffee vs tea after meals; membership — lemon, honey, jam
 - **Title**: 02 어떤 차를 마실까?
 - **Core message**: Black tea after meals, with lemon, honey or jam
-- **Content**: Table — 아침: 커피 / 식사 후: 홍차 / 함께: 레몬 · 꿀 · 잼 · Note — 감기 → 라즈베리 잼
+- **Content**: Table — 아침: 커피 / 식사 후: 홍차 / 함께: 레몬 · 꿀 · 잼 · Note — 감기 → 라즈베리 잼이나 레몬 넣기 (user wording)
 - **Visualization**: tea-habits table (table/record_table), columns 언제 / 무엇을
 - **Native-ready**: tea-habits=yes
-- **Images**: bg_content.png; p04_tea_table.png framed
+- **Images**: s02_tea.png full-bleed
 
 #### Slide 05 - 03 Samovar
 
@@ -186,7 +189,7 @@
 - **Title**: 03 사모바르와 전통
 - **Core message**: The samovar keeps water hot, so tea time becomes long conversation
 - **Content**: 물을 오래 뜨겁게 · 우랄 → 툴라 · 진한 차 + 뜨거운 물 · video frame 영상
-- **Images**: bg_content.png; p05_samovar.png framed
+- **Images**: s03_samovar.png full-bleed
 
 #### Slide 06 - 04 Hospitality
 
@@ -195,7 +198,7 @@
 - **Title**: 04 차를 통한 소통과 환대
 - **Core message**: Offering tea means welcome and conversation
 - **Content**: 손님 → 차와 바란키 → 환영 · quote «Давай попьём чаю» = 차 한잔하자
-- **Images**: bg_content.png; p06_tea_party.png framed
+- **Images**: s04_hospitality.png full-bleed
 
 #### Slide 07 - 05 Former USSR
 
@@ -204,7 +207,7 @@
 - **Title**: 05 구소련 국가들의 차 문화
 - **Core message**: Many former USSR countries share tea culture, traditions differ
 - **Content**: 나라마다 다른 전통 · 공통점: 함께 모여 이야기
-- **Images**: bg_content.png; p07_cups.png framed
+- **Images**: s05_cups.png full-bleed
 
 ### Part 3: Closing
 
@@ -216,7 +219,7 @@
 - **Title**: 마무리
 - **Core message**: In Russia, a cup of tea is a chance to become closer
 - **Content**: 역사 · 일상 · 소통 · takeaway 차 한잔 = 만나서 가까워지는 기회
-- **Images**: bg_border.png full-bleed
+- **Images**: bg_cherry.png full-bleed
 
 #### Slide 09 - Thank you
 

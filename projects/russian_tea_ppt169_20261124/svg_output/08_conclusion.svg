@@ -1,32 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Malgun Gothic, Segoe UI, sans-serif" data-pptx-page-role="ending">
-  <image id="bg" data-pptx-role="background" href="../images/bg_border.png" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Gowun Batang, serif" data-pptx-page-role="ending">
+  <image id="bg" data-pptx-role="background" href="../images/bg_cherry.png" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
 
-  <g id="header" data-pptx-bounds="340 80 600 130">
-    <text x="640" y="160" font-family="Batang, Georgia, serif" font-size="56" font-weight="bold" fill="#8E1B24" text-anchor="middle">마무리</text>
-    <line x1="570" y1="192" x2="626" y2="192" stroke="#C79A3B" stroke-width="2"/>
-    <circle cx="640" cy="192" r="5" fill="#C79A3B"/>
-    <line x1="654" y1="192" x2="710" y2="192" stroke="#C79A3B" stroke-width="2"/>
+  <g id="header" data-pptx-bounds="440 130 400 100">
+    <text x="640" y="196" font-size="56" font-weight="bold" fill="#FFFDF8" text-anchor="middle">마무리</text>
+    <line x1="580" y1="220" x2="626" y2="220" stroke="#E8C873" stroke-width="2"/>
+    <circle cx="640" cy="220" r="5" fill="#E8C873"/>
+    <line x1="654" y1="220" x2="700" y2="220" stroke="#E8C873" stroke-width="2"/>
   </g>
 
-  <g id="three-points" data-pptx-bounds="300 230 680 170">
-    <g stroke="#E8C873" stroke-width="3" fill="#8E1B24">
-      <circle cx="420" cy="312" r="66"/>
-      <circle cx="640" cy="312" r="66"/>
-      <circle cx="860" cy="312" r="66"/>
+  <g id="three-points" data-pptx-bounds="330 244 620 150">
+    <g fill="#FBF6EC" stroke="#E8C873" stroke-width="4">
+      <circle cx="420" cy="320" r="66"/>
+      <circle cx="640" cy="320" r="66"/>
+      <circle cx="860" cy="320" r="66"/>
     </g>
-    <g font-family="Batang, Georgia, serif" font-size="40" font-weight="bold" fill="#FFFDF8" text-anchor="middle">
-      <text x="420" y="326">역사</text>
-      <text x="640" y="326">일상</text>
-      <text x="860" y="326">소통</text>
+    <g font-size="40" font-weight="bold" fill="#8E1B24" text-anchor="middle">
+      <text x="420" y="334">역사</text>
+      <text x="640" y="334">일상</text>
+      <text x="860" y="334">소통</text>
     </g>
   </g>
 
-  <g id="takeaway" data-pptx-bounds="196 430 888 120">
-    <g id="p08-takeaway-ribbon" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="ribbon2" data-pptx-frame="200 440 880 104" data-pptx-av-adj2="val 75000" fill="#8E1B24" stroke="#C79A3B" stroke-width="2">
-<path d="M 200 544 L 392.5 544 A 27.5 4.33 0 0 0 392.5 535.33 L 337.5 535.33 A 27.5 4.33 0 0 1 337.5 526.67 L 942.5 526.67 A 27.5 4.33 0 0 1 942.5 535.33 L 887.5 535.33 A 27.5 4.33 0 0 0 887.5 544 L 1080 544 L 970 500.67 L 1080 457.33 L 970 457.33 L 970 444.33 A 27.5 4.33 0 0 0 942.5 440 L 337.5 440 A 27.5 4.33 0 0 0 310 444.33 L 310 457.33 L 200 457.33 L 310 500.67 Z" stroke="none"/>
-<path d="M 420 539.67 A 27.5 4.33 0 0 0 392.5 535.33 L 337.5 535.33 A 27.5 4.33 0 0 1 337.5 526.67 L 420 526.67 Z M 860 539.67 A 27.5 4.33 0 0 1 887.5 535.33 L 942.5 535.33 A 27.5 4.33 0 0 0 942.5 526.67 L 860 526.67 Z" fill="#74161E" stroke="none"/>
-<path d="M 200 544 L 310 500.67 L 200 457.33 L 310 457.33 L 310 444.33 A 27.5 4.33 0 0 1 337.5 440 L 942.5 440 A 27.5 4.33 0 0 1 970 444.33 L 970 457.33 L 970 457.33 L 1080 457.33 L 970 500.67 L 1080 544 L 887.5 544 A 27.5 4.33 0 0 1 887.5 535.33 L 942.5 535.33 A 27.5 4.33 0 0 0 942.5 526.67 L 337.5 526.67 A 27.5 4.33 0 0 0 337.5 535.33 L 392.5 535.33 A 27.5 4.33 0 0 1 392.5 544 Z M 420 526.67 L 420 539.67 M 860 539.67 L 860 526.67 M 310 531 L 310 457.33 M 970 457.33 L 970 531" fill="none"/>
+  <g id="takeaway" data-pptx-bounds="244 412 792 116">
+    <g id="p08-takeaway-plaque" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="plaque" data-pptx-frame="250 418 780 104" fill="none" stroke="#E8C873" stroke-width="2">
+<path d="M 250 435.33 A 17.33 17.33 0 0 0 267.33 418 L 1012.67 418 A 17.33 17.33 0 0 0 1030 435.33 L 1030 504.67 A 17.33 17.33 0 0 0 1012.67 522 L 267.33 522 A 17.33 17.33 0 0 0 250 504.67 Z"/>
 </g>
-    <text x="640" y="497" font-family="Batang, Georgia, serif" font-size="38" font-weight="bold" fill="#FFFDF8" text-anchor="middle">차 한잔 = 만나서 가까워지는 기회</text>
+    <text x="640" y="484" font-size="40" font-weight="bold" fill="#FFFDF8" text-anchor="middle">차 한잔 = 만나서 가까워지는 기회</text>
   </g>
 </svg>

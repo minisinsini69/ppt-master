@@ -4,51 +4,51 @@
   "target": "/home/user/ppt-master/projects/russian_tea_ppt169_20261124",
   "source_fingerprint": {
     "algorithm": "sha256",
-    "digest": "4820d0c77b50817365662dbd5ab0bde5eece4b035227cb05cb79fccfa7a4ba3e",
+    "digest": "71289517cb7ca17e6ae192a481a4155efe7036de86ab088a1144182e9fcfe717",
     "file_count": 9,
     "files": [
       {
         "file": "01_cover.svg",
-        "sha256": "60f2c78948d4d7cb0b0324aac0cb65e5adfd3c0e593985d8d82474525632e38f"
+        "sha256": "c53697d1e97dca99b47fbc273642de04a123fd42b7e8cf421f65ba0abe1d0a8a"
       },
       {
         "file": "02_contents.svg",
-        "sha256": "1d1f03b1bd8326e353fa711a2dc205f40fd3003027320382c346912f1c4cdc1b"
+        "sha256": "972b256fb9f8b80da5c681f4af630ba6375d1ba1bb23bce4af1607740b837f9e"
       },
       {
         "file": "03_history.svg",
-        "sha256": "142d16c1bc5fb9573592c74843f620cc242feb085fd181d7b6fdb042ea2d3b01"
+        "sha256": "d71d01ccb26859e30a2f43603f1a94a230a93999405fcb9dffd597c22cc9be93"
       },
       {
         "file": "04_tea.svg",
-        "sha256": "89e7490a02d48587efb921daae3fa38b3cb86763fb283f1a053661a6ce86bf73"
+        "sha256": "5e1669f0c1be0267bca20ba625ccfcdfc691c3599db962b5f78304fe4d3a55cc"
       },
       {
         "file": "05_samovar.svg",
-        "sha256": "070c36b745d6d2370e1f8a06e92d0c5c1973335dc9024227471d9184165c4264"
+        "sha256": "c767d9254e353acc972505e9f3604faa7084267835172c10f296db269a43fd2f"
       },
       {
         "file": "06_hospitality.svg",
-        "sha256": "3999fb2a9faf341836cf77a35914f90e973bf14747ab03506760e74228ac35ec"
+        "sha256": "1d33719604c47dfa7c7fa24ef8e5a86508f8ca492ae91a84401a986ab27b49df"
       },
       {
         "file": "07_ussr.svg",
-        "sha256": "3946f153d210fb9efb0412748f25b509222b33cbb4f8d944b3ddbeea451e0526"
+        "sha256": "49c9e0f97c39e59724b1844c47d66fbefc85faddb930a6f9b7af042d500dfceb"
       },
       {
         "file": "08_conclusion.svg",
-        "sha256": "96cead364dab3713ba8984e36ce78acc4b6709ef50260e3e1d3a596a526c543a"
+        "sha256": "f87a83f470634ff2f3a5b8a33b28767115295acfdeed3a5352636ef64f1e075f"
       },
       {
         "file": "09_thanks.svg",
-        "sha256": "820176e9f85cae1953e16272f7d53d4a91a188be623e3cc2a88904e33164666c"
+        "sha256": "dee619aec31df8628881493effcbb9b6dad764a9a309ee0b3720b8f79ffc63f3"
       }
     ]
   },
   "summary": {
     "total": 9,
-    "passed": 4,
-    "warnings": 5,
+    "passed": 0,
+    "warnings": 9,
     "errors": 0
   },
   "issue_types": {},
@@ -58,31 +58,55 @@
       "issues": []
     },
     "introduced": {
-      "count": 6,
+      "count": 12,
       "issues": [
         {
+          "file": "01_cover.svg",
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
+        },
+        {
           "file": "02_contents.svg",
-          "message": "Image ../images/toc_teapot.png is 1792x2400 and renders at 0.17x scale in a 300x400 slice frame; the source is 4.5 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (3 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): agenda:font-size None -> '40'; g[9]:font-size '40' -> None; g[15]:font-size '40' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "02_contents.svg",
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
         },
         {
           "file": "03_history.svg",
-          "message": "Image ../images/p03_caravan.png is 2400x1792 and renders at 0.20x scale in a 480x360 slice frame; the source is 6.3 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
         },
         {
           "file": "04_tea.svg",
-          "message": "Image ../images/p04_tea_table.png is 2400x1792 and renders at 0.19x scale in a 450x338 slice frame; the source is 4.6 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
         },
         {
           "file": "05_samovar.svg",
-          "message": "Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id=\"samovar-facts\"> x=220.0, y=354.0..410.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (4 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): samovar-facts:font-weight None -> 'bold'; text[8]:font-weight 'bold' -> None; text[10]:font-weight 'bold' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
         },
         {
           "file": "05_samovar.svg",
-          "message": "Image ../images/p05_samovar.png is 1792x2400 and renders at 0.18x scale in a 300x440 slice frame; the source is 4.8 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
         },
         {
           "file": "06_hospitality.svg",
-          "message": "Image ../images/p06_tea_party.png is 2400x1792 and renders at 0.20x scale in a 480x340 slice frame; the source is 5.2 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
+        },
+        {
+          "file": "07_ussr.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (3 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): shared-message:font-weight None -> 'bold'; text[8]:font-weight 'bold' -> None; text[9]:font-weight 'bold' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "07_ussr.svg",
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
+        },
+        {
+          "file": "08_conclusion.svg",
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
+        },
+        {
+          "file": "09_thanks.svg",
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
         }
       ]
     },
@@ -103,7 +127,6 @@
       "#E8C873": [
         "02_contents.svg",
         "03_history.svg",
-        "06_hospitality.svg",
         "08_conclusion.svg"
       ],
       "#FFFDF8": [
@@ -120,14 +143,14 @@
     "scope": "informational-not-a-quota",
     "pages": 9,
     "totals": {
-      "text_elements": 56,
-      "image_placements": 16,
+      "text_elements": 55,
+      "image_placements": 9,
       "icons": 0,
-      "svg_geometry_elements": 56,
+      "svg_geometry_elements": 37,
       "preset_shapes": 2,
       "page_frame_elements": 0,
       "marker_uses": 0,
-      "inline_emphasis_runs": 2,
+      "inline_emphasis_runs": 1,
       "gradient_uses": 0,
       "filter_uses": 0,
       "text_effects": 0
@@ -139,23 +162,23 @@
       "charts": 0,
       "tables": 1,
       "formulas": 0,
-      "inline_emphasis_runs": 2,
+      "inline_emphasis_runs": 1,
       "gradient_uses": 0,
       "filter_uses": 0,
       "text_effects": 0
     },
     "relationship_pages": 7,
     "geometry_elements": {
-      "circle": 20,
+      "circle": 11,
       "ellipse": 0,
-      "line": 21,
-      "path": 3,
+      "line": 18,
+      "path": 0,
       "polygon": 0,
       "polyline": 0,
-      "rect": 12
+      "rect": 8
     },
     "preset_names": {
-      "ribbon2": 1,
+      "plaque": 1,
       "triangle": 1
     },
     "native_objects": {
@@ -183,16 +206,17 @@
       "path": "/home/user/ppt-master/projects/russian_tea_ppt169_20261124/svg_output/01_cover.svg",
       "exists": true,
       "errors": [],
-      "warnings": [],
+      "warnings": [
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
+      ],
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
           "text_elements": 3,
           "images": {
-            "placements": 2,
+            "placements": 1,
             "files": [
-              "bg_border.png",
-              "cover_samovar.png"
+              "s00_cover.png"
             ],
             "max_frame_share": 1.0
           },
@@ -207,71 +231,6 @@
             "svg_elements": {
               "rect": 0,
               "circle": 1,
-              "ellipse": 0,
-              "line": 2,
-              "polyline": 0,
-              "polygon": 0,
-              "path": 2
-            },
-            "preset_shapes": 0,
-            "preset_names": {},
-            "page_frame_elements": 0,
-            "marker_uses": {
-              "start": 0,
-              "mid": 0,
-              "end": 0
-            }
-          },
-          "native_objects": {
-            "chart": 0,
-            "table": 0,
-            "formula_block": 0,
-            "formula_inline": 0,
-            "other": 0
-          }
-        },
-        "fonts": [
-          "Batang, Georgia, serif",
-          "Batang, Times New Roman, serif",
-          "Malgun Gothic, Segoe UI, sans-serif"
-        ],
-        "text_elements": 3,
-        "tspan_elements": 1
-      },
-      "passed": true,
-      "source_sha256": "60f2c78948d4d7cb0b0324aac0cb65e5adfd3c0e593985d8d82474525632e38f"
-    },
-    {
-      "file": "02_contents.svg",
-      "path": "/home/user/ppt-master/projects/russian_tea_ppt169_20261124/svg_output/02_contents.svg",
-      "exists": true,
-      "errors": [],
-      "warnings": [
-        "Image ../images/toc_teapot.png is 1792x2400 and renders at 0.17x scale in a 300x400 slice frame; the source is 4.5 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
-      ],
-      "info": {
-        "viewbox": "0 0 1280 720",
-        "carrier_receipt": {
-          "text_elements": 11,
-          "images": {
-            "placements": 2,
-            "files": [
-              "bg_content.png",
-              "toc_teapot.png"
-            ],
-            "max_frame_share": 1.0
-          },
-          "icons": 0,
-          "effects": {
-            "inline_emphasis_runs": 0,
-            "gradient_uses": 0,
-            "filter_uses": 0,
-            "text_effects": 0
-          },
-          "geometry": {
-            "svg_elements": {
-              "rect": 1,
-              "circle": 6,
               "ellipse": 0,
               "line": 2,
               "polyline": 0,
@@ -296,39 +255,32 @@
           }
         },
         "fonts": [
-          "Batang, Georgia, serif",
-          "Batang, Times New Roman, serif",
-          "Malgun Gothic, Segoe UI, sans-serif"
+          "Georgia, serif",
+          "Gowun Batang, serif"
         ],
-        "text_elements": 11,
-        "tspan_elements": 0,
-        "contextual_values": {
-          "colors": [
-            "#E8C873",
-            "#FFFDF8"
-          ]
-        }
+        "text_elements": 3,
+        "tspan_elements": 1
       },
       "passed": true,
-      "source_sha256": "1d1f03b1bd8326e353fa711a2dc205f40fd3003027320382c346912f1c4cdc1b"
+      "source_sha256": "c53697d1e97dca99b47fbc273642de04a123fd42b7e8cf421f65ba0abe1d0a8a"
     },
     {
-      "file": "03_history.svg",
-      "path": "/home/user/ppt-master/projects/russian_tea_ppt169_20261124/svg_output/03_history.svg",
+      "file": "02_contents.svg",
+      "path": "/home/user/ppt-master/projects/russian_tea_ppt169_20261124/svg_output/02_contents.svg",
       "exists": true,
       "errors": [],
       "warnings": [
-        "Image ../images/p03_caravan.png is 2400x1792 and renders at 0.20x scale in a 480x360 slice frame; the source is 6.3 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (3 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): agenda:font-size None -> '40'; g[9]:font-size '40' -> None; g[15]:font-size '40' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)",
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
       ],
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
-          "text_elements": 7,
+          "text_elements": 11,
           "images": {
-            "placements": 2,
+            "placements": 1,
             "files": [
-              "bg_content.png",
-              "p03_caravan.png"
+              "bg_cherry.png"
             ],
             "max_frame_share": 1.0
           },
@@ -341,7 +293,75 @@
           },
           "geometry": {
             "svg_elements": {
-              "rect": 1,
+              "rect": 0,
+              "circle": 1,
+              "ellipse": 0,
+              "line": 2,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Gowun Batang, serif"
+        ],
+        "text_elements": 11,
+        "tspan_elements": 0,
+        "contextual_values": {
+          "colors": [
+            "#E8C873",
+            "#FFFDF8"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "972b256fb9f8b80da5c681f4af630ba6375d1ba1bb23bce4af1607740b837f9e"
+    },
+    {
+      "file": "03_history.svg",
+      "path": "/home/user/ppt-master/projects/russian_tea_ppt169_20261124/svg_output/03_history.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 7,
+          "images": {
+            "placements": 1,
+            "files": [
+              "s01_history.png"
+            ],
+            "max_frame_share": 1.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 0,
               "circle": 3,
               "ellipse": 0,
               "line": 2,
@@ -367,12 +387,11 @@
           }
         },
         "fonts": [
-          "Batang, Georgia, serif",
-          "Batang, Times New Roman, serif",
-          "Malgun Gothic, Segoe UI, sans-serif"
+          "Gowun Batang, serif",
+          "Times New Roman, serif"
         ],
         "text_elements": 7,
-        "tspan_elements": 0,
+        "tspan_elements": 1,
         "contextual_values": {
           "colors": [
             "#E8C873"
@@ -380,7 +399,7 @@
         }
       },
       "passed": true,
-      "source_sha256": "142d16c1bc5fb9573592c74843f620cc242feb085fd181d7b6fdb042ea2d3b01"
+      "source_sha256": "d71d01ccb26859e30a2f43603f1a94a230a93999405fcb9dffd597c22cc9be93"
     },
     {
       "file": "04_tea.svg",
@@ -388,17 +407,16 @@
       "exists": true,
       "errors": [],
       "warnings": [
-        "Image ../images/p04_tea_table.png is 2400x1792 and renders at 0.19x scale in a 450x338 slice frame; the source is 4.6 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
       ],
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
           "text_elements": 11,
           "images": {
-            "placements": 2,
+            "placements": 1,
             "files": [
-              "bg_content.png",
-              "p04_tea_table.png"
+              "s02_tea.png"
             ],
             "max_frame_share": 1.0
           },
@@ -411,7 +429,7 @@
           },
           "geometry": {
             "svg_elements": {
-              "rect": 7,
+              "rect": 6,
               "circle": 0,
               "ellipse": 0,
               "line": 5,
@@ -437,12 +455,11 @@
           }
         },
         "fonts": [
-          "Batang, Georgia, serif",
-          "Batang, Times New Roman, serif",
-          "Malgun Gothic, Segoe UI, sans-serif"
+          "Gowun Batang, serif",
+          "Times New Roman, serif"
         ],
         "text_elements": 11,
-        "tspan_elements": 1,
+        "tspan_elements": 2,
         "contextual_values": {
           "colors": [
             "#FFFDF8"
@@ -450,7 +467,7 @@
         }
       },
       "passed": true,
-      "source_sha256": "89e7490a02d48587efb921daae3fa38b3cb86763fb283f1a053661a6ce86bf73"
+      "source_sha256": "5e1669f0c1be0267bca20ba625ccfcdfc691c3599db962b5f78304fe4d3a55cc"
     },
     {
       "file": "05_samovar.svg",
@@ -458,18 +475,17 @@
       "exists": true,
       "errors": [],
       "warnings": [
-        "Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id=\"samovar-facts\"> x=220.0, y=354.0..410.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate.",
-        "Image ../images/p05_samovar.png is 1792x2400 and renders at 0.18x scale in a 300x440 slice frame; the source is 4.8 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (4 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): samovar-facts:font-weight None -> 'bold'; text[8]:font-weight 'bold' -> None; text[10]:font-weight 'bold' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)",
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
       ],
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
           "text_elements": 6,
           "images": {
-            "placements": 2,
+            "placements": 1,
             "files": [
-              "bg_content.png",
-              "p05_samovar.png"
+              "s03_samovar.png"
             ],
             "max_frame_share": 1.0
           },
@@ -488,7 +504,7 @@
               "line": 1,
               "polyline": 0,
               "polygon": 0,
-              "path": 1
+              "path": 0
             },
             "preset_shapes": 1,
             "preset_names": {
@@ -510,12 +526,11 @@
           }
         },
         "fonts": [
-          "Batang, Georgia, serif",
-          "Batang, Times New Roman, serif",
-          "Malgun Gothic, Segoe UI, sans-serif"
+          "Gowun Batang, serif",
+          "Times New Roman, serif"
         ],
         "text_elements": 6,
-        "tspan_elements": 0,
+        "tspan_elements": 2,
         "contextual_values": {
           "colors": [
             "#FFFDF8"
@@ -523,7 +538,7 @@
         }
       },
       "passed": true,
-      "source_sha256": "070c36b745d6d2370e1f8a06e92d0c5c1973335dc9024227471d9184165c4264"
+      "source_sha256": "c767d9254e353acc972505e9f3604faa7084267835172c10f296db269a43fd2f"
     },
     {
       "file": "06_hospitality.svg",
@@ -531,85 +546,16 @@
       "exists": true,
       "errors": [],
       "warnings": [
-        "Image ../images/p06_tea_party.png is 2400x1792 and renders at 0.20x scale in a 480x340 slice frame; the source is 5.2 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
       ],
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
-          "text_elements": 6,
+          "text_elements": 5,
           "images": {
-            "placements": 2,
+            "placements": 1,
             "files": [
-              "bg_content.png",
-              "p06_tea_party.png"
-            ],
-            "max_frame_share": 1.0
-          },
-          "icons": 0,
-          "effects": {
-            "inline_emphasis_runs": 1,
-            "gradient_uses": 0,
-            "filter_uses": 0,
-            "text_effects": 0
-          },
-          "geometry": {
-            "svg_elements": {
-              "rect": 1,
-              "circle": 3,
-              "ellipse": 0,
-              "line": 4,
-              "polyline": 0,
-              "polygon": 0,
-              "path": 0
-            },
-            "preset_shapes": 0,
-            "preset_names": {},
-            "page_frame_elements": 0,
-            "marker_uses": {
-              "start": 0,
-              "mid": 0,
-              "end": 0
-            }
-          },
-          "native_objects": {
-            "chart": 0,
-            "table": 0,
-            "formula_block": 0,
-            "formula_inline": 0,
-            "other": 0
-          }
-        },
-        "fonts": [
-          "Batang, Georgia, serif",
-          "Batang, Times New Roman, serif",
-          "Malgun Gothic, Segoe UI, sans-serif"
-        ],
-        "text_elements": 6,
-        "tspan_elements": 1,
-        "contextual_values": {
-          "colors": [
-            "#E8C873"
-          ]
-        }
-      },
-      "passed": true,
-      "source_sha256": "3999fb2a9faf341836cf77a35914f90e973bf14747ab03506760e74228ac35ec"
-    },
-    {
-      "file": "07_ussr.svg",
-      "path": "/home/user/ppt-master/projects/russian_tea_ppt169_20261124/svg_output/07_ussr.svg",
-      "exists": true,
-      "errors": [],
-      "warnings": [],
-      "info": {
-        "viewbox": "0 0 1280 720",
-        "carrier_receipt": {
-          "text_elements": 4,
-          "images": {
-            "placements": 2,
-            "files": [
-              "bg_content.png",
-              "p07_cups.png"
+              "s04_hospitality.png"
             ],
             "max_frame_share": 1.0
           },
@@ -623,7 +569,7 @@
           "geometry": {
             "svg_elements": {
               "rect": 1,
-              "circle": 1,
+              "circle": 0,
               "ellipse": 0,
               "line": 1,
               "polyline": 0,
@@ -648,22 +594,88 @@
           }
         },
         "fonts": [
-          "Batang, Georgia, serif",
-          "Batang, Times New Roman, serif",
-          "Malgun Gothic, Segoe UI, sans-serif"
+          "Gowun Batang, serif",
+          "Times New Roman, serif",
+          "VeryBerry, serif"
+        ],
+        "text_elements": 5,
+        "tspan_elements": 3
+      },
+      "passed": true,
+      "source_sha256": "1d33719604c47dfa7c7fa24ef8e5a86508f8ca492ae91a84401a986ab27b49df"
+    },
+    {
+      "file": "07_ussr.svg",
+      "path": "/home/user/ppt-master/projects/russian_tea_ppt169_20261124/svg_output/07_ussr.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (3 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): shared-message:font-weight None -> 'bold'; text[8]:font-weight 'bold' -> None; text[9]:font-weight 'bold' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)",
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 4,
+          "images": {
+            "placements": 1,
+            "files": [
+              "s05_cups.png"
+            ],
+            "max_frame_share": 1.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 0,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Gowun Batang, serif",
+          "Times New Roman, serif"
         ],
         "text_elements": 4,
         "tspan_elements": 0
       },
       "passed": true,
-      "source_sha256": "3946f153d210fb9efb0412748f25b509222b33cbb4f8d944b3ddbeea451e0526"
+      "source_sha256": "49c9e0f97c39e59724b1844c47d66fbefc85faddb930a6f9b7af042d500dfceb"
     },
     {
       "file": "08_conclusion.svg",
       "path": "/home/user/ppt-master/projects/russian_tea_ppt169_20261124/svg_output/08_conclusion.svg",
       "exists": true,
       "errors": [],
-      "warnings": [],
+      "warnings": [
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
+      ],
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
@@ -671,7 +683,7 @@
           "images": {
             "placements": 1,
             "files": [
-              "bg_border.png"
+              "bg_cherry.png"
             ],
             "max_frame_share": 1.0
           },
@@ -694,7 +706,7 @@
             },
             "preset_shapes": 1,
             "preset_names": {
-              "ribbon2": 1
+              "plaque": 1
             },
             "page_frame_elements": 0,
             "marker_uses": {
@@ -712,8 +724,7 @@
           }
         },
         "fonts": [
-          "Batang, Georgia, serif",
-          "Malgun Gothic, Segoe UI, sans-serif"
+          "Gowun Batang, serif"
         ],
         "text_elements": 5,
         "tspan_elements": 0,
@@ -725,14 +736,16 @@
         }
       },
       "passed": true,
-      "source_sha256": "96cead364dab3713ba8984e36ce78acc4b6709ef50260e3e1d3a596a526c543a"
+      "source_sha256": "f87a83f470634ff2f3a5b8a33b28767115295acfdeed3a5352636ef64f1e075f"
     },
     {
       "file": "09_thanks.svg",
       "path": "/home/user/ppt-master/projects/russian_tea_ppt169_20261124/svg_output/09_thanks.svg",
       "exists": true,
       "errors": [],
-      "warnings": [],
+      "warnings": [
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
+      ],
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
@@ -779,15 +792,14 @@
           }
         },
         "fonts": [
-          "Batang, Georgia, serif",
-          "Batang, Times New Roman, serif",
-          "Malgun Gothic, Segoe UI, sans-serif"
+          "Georgia, serif",
+          "Gowun Batang, serif"
         ],
         "text_elements": 3,
         "tspan_elements": 0
       },
       "passed": true,
-      "source_sha256": "820176e9f85cae1953e16272f7d53d4a91a188be623e3cc2a88904e33164666c"
+      "source_sha256": "dee619aec31df8628881493effcbb9b6dad764a9a309ee0b3720b8f79ffc63f3"
     }
   ]
 }

@@ -166,3 +166,115 @@ A graceful semicircle arrangement of six different traditional tea vessels from 
 Elegant light closing slide background, 16:9: warm cream paper; a red-and-beige Pavlovo Posad floral shawl softly draped in the bottom left and top right corners; a steaming cup of tea on a saucer near the bottom right; the large center is clean empty cream space; airy and refined, no text, no letters
 
 ---
+
+### Image 11: s01_history.png
+
+| Attribute | Value |
+|---|---|
+| Page role | local (legacy default) |
+| Text policy | none |
+| Aspect ratio | 16:9 |
+| Image size | 2K |
+| Status | Generated |
+
+**Prompt**:
+
+Wide 16:9 presentation slide background, vintage watercolor and gouache illustration on warm cream paper. The right 60 percent shows a large scene: a historic tea caravan of camels carrying wooden tea chests across a golden steppe toward a distant old Russian town with onion domes. The scene dissolves into plain cream paper toward the left. The left 40 percent is clean empty cream paper for text with a narrow vertical red-and-beige Pavlovo Posad floral border stripe (red roses, green leaves) along the far left edge. Light, airy palette of cream, deep red, gold and soft sage green. No text, no letters, no watermark.
+
+---
+
+### Image 12: s04_hospitality.png
+
+| Attribute | Value |
+|---|---|
+| Page role | local (legacy default) |
+| Text policy | none |
+| Aspect ratio | 16:9 |
+| Image size | 2K |
+| Status | Generated |
+
+**Prompt**:
+
+Wide 16:9 presentation slide background, vintage watercolor and gouache illustration on warm cream paper. The right 60 percent shows a warm scene of a Russian family and friends having tea around a round table with a lace tablecloth and a brass samovar, baranki and jam. The scene dissolves into cream paper toward the left. The left 40 percent is clean empty cream paper with a faint lace pattern for text with a narrow vertical red-and-beige Pavlovo Posad floral border stripe (red roses, green leaves) along the far left edge. Light, airy palette of cream, deep red, gold and soft sage green. No text, no letters, no watermark.
+
+---
+
+### Image 13: s00_cover.png
+
+| Attribute | Value |
+|---|---|
+| Page role | local (legacy default) |
+| Text policy | none |
+| Aspect ratio | 16:9 |
+| Image size | 2K |
+| Status | Generated |
+
+**Prompt**:
+
+Wide 16:9 presentation slide background, vintage watercolor and gouache illustration on warm cream paper. The right 60 percent shows a large, lavish still life: a polished brass Russian samovar with a porcelain teapot painted with red roses on top, a cup of tea on a saucer, a plate of golden baranki bagels, a crystal bowl of raspberry jam, all on a red-and-beige Pavlovo Posad floral shawl, soft warm light. The still life dissolves into plain cream paper toward the left. The left 40 percent is clean empty cream paper for a title with a narrow vertical red-and-beige Pavlovo Posad floral border stripe (red roses, green leaves) along the far left edge. Light, airy palette of cream, deep red, gold and soft sage green. No text, no letters, no watermark.
+
+---
+
+### Image 14: s02_tea.png
+
+| Attribute | Value |
+|---|---|
+| Page role | local (legacy default) |
+| Text policy | none |
+| Aspect ratio | 16:9 |
+| Image size | 2K |
+| Status | Generated |
+
+**Prompt**:
+
+Wide 16:9 presentation slide background, vintage watercolor and gouache illustration on warm cream paper. The right 60 percent shows a large, detailed still life on a white lace napkin: a glass of amber black tea in an ornate silver podstakannik holder with a lemon slice, a crystal bowl of raspberry jam, a honey pot with a wooden dipper, sugar cubes, a sprig of red roses. The still life dissolves into plain cream paper toward the left. The left 40 percent is clean empty cream paper for text with a narrow vertical red-and-beige Pavlovo Posad floral border stripe (red roses, green leaves) along the far left edge. Light, airy palette of cream, deep red, gold and soft sage green. No text, no letters, no watermark.
+
+---
+
+### Image 15: s03_samovar.png
+
+| Attribute | Value |
+|---|---|
+| Page role | local (legacy default) |
+| Text policy | none |
+| Aspect ratio | 16:9 |
+| Image size | 2K |
+| Status | Generated |
+
+**Prompt**:
+
+Wide 16:9 presentation slide background, vintage watercolor and gouache illustration on warm cream paper. The right 35 percent shows a single tall, ornate, polished brass Tula samovar with a small rose-painted porcelain teapot on its crown, standing on a round brass tray, gentle steam, a sprig of red roses at its base. It dissolves into cream paper toward the left. The left 65 percent is clean empty cream paper for text and a video with a narrow vertical red-and-beige Pavlovo Posad floral border stripe (red roses, green leaves) along the far left edge. Light, airy palette of cream, deep red, gold and soft sage green. No text, no letters, no watermark.
+
+---
+
+### Image 16: s05_cups.png
+
+| Attribute | Value |
+|---|---|
+| Page role | local (legacy default) |
+| Text policy | none |
+| Aspect ratio | 16:9 |
+| Image size | 2K |
+| Status | Generated |
+
+**Prompt**:
+
+Wide 16:9 presentation slide background, vintage watercolor and gouache illustration on warm cream paper. The bottom 45 percent shows a wide, graceful row of different traditional tea vessels from various former USSR countries: a porcelain cup with red roses, a glass in a silver podstakannik, a Central Asian blue-and-white piala, a painted clay cup, a rose teapot, a decorated tea bowl, with roses and leaves between them, spanning the full width. The top 55 percent is clean empty cream paper for a title and text, with a delicate spray of red roses in the top right corner. Light, airy palette of cream, deep red, gold and soft sage green. No text, no letters, no watermark.
+
+---
+
+### Image 17: bg_cherry.png
+
+| Attribute | Value |
+|---|---|
+| Page role | local (legacy default) |
+| Text policy | none |
+| Aspect ratio | 16:9 |
+| Image size | 2K |
+| Status | Generated |
+
+**Prompt**:
+
+Wide 16:9 presentation slide background: a rich deep cherry red (#8E1B24) velvety field framed on all four edges by an ornate Pavlovo Posad shawl border of cream and gold roses, red flowers and green leaves, like a luxurious Russian shawl; the large center is plain smooth deep cherry red, empty for text. Elegant, refined. No text, no letters, no watermark.
+
+---

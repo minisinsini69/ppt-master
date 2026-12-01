@@ -29,23 +29,27 @@
 - primary: #8E1B24
 - accent: #C79A3B
 - secondary_accent: #1F1A17
-- body_text: #2B2220
+- body_text: #6E5E54
 - secondary_text: #6E5E54
+- quote: #71151C
 - divider: #E2D3B8
 
 ## typography
-- font_family: Malgun Gothic, Segoe UI, sans-serif
-- title_family: Batang, Georgia, serif
-- body_family: Malgun Gothic, Segoe UI, sans-serif
-- display_family: Batang, Times New Roman, serif
-- kicker_family: Batang, Georgia, serif
-- body: 32
+- font_family: Gowun Batang, serif
+- title_family: Gowun Batang, serif
+- body_family: Gowun Batang, serif
+- display_family: Gowun Batang, serif
+- numeral_family: Times New Roman, serif
+- quote_family: VeryBerry, serif
+- kicker_family: Georgia, serif
+- body: 34
 - title: 56
 - subtitle: 40
-- annotation: 24
+- annotation: 28
 - display: 104
-- kicker: 22
-- footnote: 18
+- numeral: 104
+- quote: 52
+- kicker: 24
 
 ## icons
 - library: none
@@ -66,15 +70,13 @@
 - P04: table/record_table
 
 ## images
-- bg_border: images/bg_border.png | source=ai | crop=adaptive
-- bg_content: images/bg_content.png | source=ai | crop=adaptive
-- cover_samovar: images/cover_samovar.png | source=ai | crop=adaptive
-- toc_teapot: images/toc_teapot.png | source=ai | crop=adaptive
-- p03_caravan: images/p03_caravan.png | source=ai | crop=adaptive
-- p04_tea_table: images/p04_tea_table.png | source=ai | crop=adaptive
-- p05_samovar: images/p05_samovar.png | source=ai | crop=adaptive
-- p06_tea_party: images/p06_tea_party.png | source=ai | crop=adaptive
-- p07_cups: images/p07_cups.png | source=ai | crop=adaptive
+- s00_cover: images/s00_cover.png | source=ai | crop=adaptive
+- s01_history: images/s01_history.png | source=ai | crop=adaptive
+- s02_tea: images/s02_tea.png | source=ai | crop=adaptive
+- s03_samovar: images/s03_samovar.png | source=ai | crop=adaptive
+- s04_hospitality: images/s04_hospitality.png | source=ai | crop=adaptive
+- s05_cups: images/s05_cups.png | source=ai | crop=adaptive
+- bg_cherry: images/bg_cherry.png | source=ai | crop=adaptive
 - p09_thanks: images/p09_thanks.png | source=ai | crop=adaptive
 
 ## pptx_structure

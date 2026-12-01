@@ -1,21 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Malgun Gothic, Segoe UI, sans-serif" data-pptx-page-role="cover">
-  <defs>
-    <clipPath id="coverArch"><path d="M660 630 L660 330 A200 200 0 0 1 1060 330 L1060 630 Z"/></clipPath>
-  </defs>
-  <image id="bg" data-pptx-role="background" href="../images/bg_border.png" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Gowun Batang, serif" data-pptx-page-role="cover">
+  <image id="bg" data-pptx-role="background" href="../images/s00_cover.png" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
 
-  <g id="cover-title" data-pptx-bounds="196 150 452 470">
-    <text x="210" y="196" font-family="Batang, Georgia, serif" font-size="22" letter-spacing="2" fill="#C79A3B">ЧАЙНАЯ КУЛЬТУРА РОССИИ</text>
-    <text x="206" y="320" font-family="Batang, Times New Roman, serif" font-size="104" font-weight="bold" fill="#8E1B24">러시아의<tspan x="206" dy="122">차 문화</tspan></text>
-    <line x1="210" y1="500" x2="290" y2="500" stroke="#C79A3B" stroke-width="2"/>
-    <circle cx="304" cy="500" r="6" fill="#C79A3B"/>
-    <line x1="318" y1="500" x2="398" y2="500" stroke="#C79A3B" stroke-width="2"/>
-    <text x="210" y="572" font-size="32" fill="#2B2220">추빌리나 알렉산드라</text>
-  </g>
-
-  <g id="cover-picture" data-pptx-bounds="650 120 420 520">
-    <image href="../images/cover_samovar.png" x="660" y="130" width="400" height="500" preserveAspectRatio="xMidYMid slice" clip-path="url(#coverArch)"/>
-    <path d="M660 630 L660 330 A200 200 0 0 1 1060 330 L1060 630 Z" fill="none" stroke="#C79A3B" stroke-width="3"/>
-    <path d="M650 640 L650 330 A210 210 0 0 1 1070 330 L1070 640 Z" fill="none" stroke="#C79A3B" stroke-width="1"/>
+  <g id="cover-title" data-pptx-bounds="100 170 500 430">
+    <text x="112" y="214" font-family="Georgia, serif" font-size="24" letter-spacing="2" fill="#C79A3B">ЧАЙНАЯ КУЛЬТУРА РОССИИ</text>
+    <text x="108" y="336" font-size="104" font-weight="bold" fill="#8E1B24">러시아의<tspan x="108" dy="124">차 문화</tspan></text>
+    <line x1="112" y1="506" x2="192" y2="506" stroke="#C79A3B" stroke-width="2"/>
+    <circle cx="206" cy="506" r="6" fill="#C79A3B"/>
+    <line x1="220" y1="506" x2="300" y2="506" stroke="#C79A3B" stroke-width="2"/>
+    <text x="112" y="576" font-size="34" font-weight="bold" fill="#6E5E54">추빌리나 알렉산드라</text>
   </g>
 </svg>

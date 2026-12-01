@@ -1,33 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Malgun Gothic, Segoe UI, sans-serif" data-pptx-page-role="content">
-  <defs>
-    <clipPath id="partyFrame"><rect x="700" y="222" width="480" height="340" rx="16"/></clipPath>
-  </defs>
-  <image id="bg" data-pptx-role="background" href="../images/bg_content.png" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Gowun Batang, serif" data-pptx-page-role="content">
+  <image id="bg" data-pptx-role="background" href="../images/s04_hospitality.png" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
 
-  <g id="header" data-pptx-bounds="210 70 850 136">
-    <text x="214" y="170" font-family="Batang, Times New Roman, serif" font-size="104" font-weight="bold" fill="#C79A3B">04</text>
-    <text x="352" y="158" font-family="Batang, Georgia, serif" font-size="56" font-weight="bold" fill="#8E1B24">차를 통한 소통과 환대</text>
-    <line x1="354" y1="190" x2="454" y2="190" stroke="#C79A3B" stroke-width="2"/>
+  <g id="header" data-pptx-bounds="100 70 460 260">
+    <text x="110" y="170" font-family="Times New Roman, serif" font-size="104" font-weight="bold" fill="#C79A3B">04</text>
+    <text x="112" y="236" font-size="56" font-weight="bold" fill="#8E1B24">차를 통한<tspan x="112" dy="62">소통과 환대</tspan></text>
+    <line x1="114" y1="320" x2="214" y2="320" stroke="#C79A3B" stroke-width="2"/>
   </g>
 
-  <g id="welcome-flow" data-pptx-bounds="210 230 460 330">
-    <line x1="236" y1="272" x2="236" y2="512" stroke="#C79A3B" stroke-width="2"/>
-    <circle cx="236" cy="272" r="9" fill="#FBF6EC" stroke="#C79A3B" stroke-width="3"/>
-    <circle cx="236" cy="392" r="9" fill="#FBF6EC" stroke="#C79A3B" stroke-width="3"/>
-    <circle cx="236" cy="512" r="12" fill="#8E1B24" stroke="#E8C873" stroke-width="3"/>
-    <text x="266" y="283" font-size="32" fill="#2B2220">손님이 오면</text>
-    <text x="266" y="403" font-size="32" fill="#2B2220">차와 바란키</text>
-    <text x="266" y="523" font-size="32" font-weight="bold" fill="#8E1B24">반갑게 환영</text>
+  <g id="welcome-flow" data-pptx-bounds="100 350 460 180">
+    <text x="112" y="392" font-size="34" font-weight="bold" fill="#6E5E54">손님이 오면<tspan x="112" dy="54">→ 차와 바란키</tspan><tspan x="112" dy="54" fill="#8E1B24">→ 반갑게 환영</tspan></text>
   </g>
 
-  <g id="party-picture" data-pptx-bounds="690 212 500 360">
-    <image href="../images/p06_tea_party.png" x="700" y="222" width="480" height="340" preserveAspectRatio="xMidYMid slice" clip-path="url(#partyFrame)"/>
-    <rect x="700" y="222" width="480" height="340" rx="16" fill="none" stroke="#C79A3B" stroke-width="2"/>
-  </g>
-
-  <g id="quote" data-pptx-bounds="210 584 980 100">
-    <line x1="220" y1="592" x2="1180" y2="592" stroke="#C79A3B" stroke-width="1.5"/>
-    <line x1="220" y1="676" x2="1180" y2="676" stroke="#C79A3B" stroke-width="1.5"/>
-    <text x="700" y="648" font-family="Batang, Georgia, serif" font-size="40" font-style="italic" fill="#8E1B24" text-anchor="middle">«Давай попьём чаю»<tspan font-family="Malgun Gothic, Segoe UI, sans-serif" font-size="32" font-style="normal" fill="#2B2220">  =  차 한잔하자</tspan></text>
+  <g id="quote" data-pptx-bounds="96 546 552 150">
+    <rect x="100" y="552" width="544" height="138" rx="14" fill="#FBF6EC" fill-opacity="0.92" stroke="#C79A3B" stroke-width="1.5"/>
+    <text x="372" y="616" font-family="VeryBerry, serif" font-size="52" fill="#71151C" text-anchor="middle">«Давай попьём чаю»</text>
+    <text x="372" y="666" font-size="34" font-weight="bold" fill="#71151C" text-anchor="middle">= 차 한잔하자</text>
   </g>
 </svg>
