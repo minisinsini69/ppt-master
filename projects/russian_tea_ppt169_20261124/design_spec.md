@@ -17,7 +17,7 @@
 | Artifact Afterlife | Presenter edits the PPTX herself afterwards; may submit it to the professor |
 | Reading Mode | presentation |
 | Content Strategy | Revision 2 (user): less text per slide; Korean titles numbered 01–05 as in 목차; separate final 감사합니다 slide. Slides carry short Korean phrases and keywords condensed from the presenter's script, with Russian words as accents (Самовар, Тула, «Давай попьём чаю»); facts only from the script; the full Korean script goes verbatim into speaker notes |
-| Design Style | Revision 3 (user): full-bleed watercolor scene backgrounds with the illustration large on the right and a clean cream text zone on the left; cherry-red Pavlovo Posad bordered fields for 목차 and 마무리 as contrast; user fonts and colors; large type (nothing under 28 px); presented from Canva via link |
+| Design Style | Revision 3 (user): full-bleed watercolor scene backgrounds with the illustration large on the right and a clean cream text zone on the left; cherry-red fields for 목차 and 마무리 built from a native gradient, native gold frame lines and a crisp 4K corner ornament (revision 5: the generated border was too soft); a crisp 4K shawl stripe tile overlays the soft baked edge stripes; user fonts and colors; large type (nothing under 28 px); presented from Canva via link |
 | AI Image Acquisition Path | api |
 | Generation Mode | continuous |
 | Spec Refinement | disabled |
@@ -132,12 +132,13 @@
 | s03_samovar_hq.jpg | 2752x1536 | 16:9 | Section 03 scene background | Background | Full-bleed image as canvas with native text in its empty zone | adaptive | ai | Generated | Derived from s03_samovar.png; treatment=fit 2752x1536 high-quality JPEG for delivery | none | hero_page |
 | s04_hospitality.png | 2752x1536 | 16:9 | Section 04 scene background | Source | Unplaced canonical source | adaptive | ai | Generated | Family tea party, text zone left | none | hero_page |
 | s04_hospitality_hq.jpg | 2752x1536 | 16:9 | Section 04 scene background | Background | Full-bleed image as canvas with native text in its empty zone | adaptive | ai | Generated | Derived from s04_hospitality.png; treatment=fit 2752x1536 high-quality JPEG for delivery | none | hero_page |
+| stripe_tile.png | 2048x8256 | 1:4 | Crisp Pavlovo Posad border stripe repeated (mirrored) along the left edge of light slides | Decoration | Edge stripe overlay covering the soft baked stripe | adaptive | ai | Generated | Vertical shawl border strip, print-quality | none | local |
+| corner_sheet.png | 4096x4096 | 1:1 | Chroma-key sheet for the frame corner | Illustration Sheet | Unplaced sheet | adaptive | ai | Generated | Corner rose cluster with gold scrollwork on #00FF00 | none | local |
+| corner_rose.png | 3554x4077 | 0.87:1 | Frame corner ornament for 목차 and 마무리, mirrored into four corners | Illustration | Corner ornament over a native cherry gradient field with native gold frame lines | no-crop | slice | Generated | Sliced from corner_sheet.png | none | local |
 | s_qna.png | 2752x1536 | 16:9 | Q&A scene background | Source | Unplaced canonical source | adaptive | ai | Generated | Rose teapot pouring tea into a cup, text zone left | none | hero_page |
 | s_qna_hq.jpg | 2752x1536 | 16:9 | Q&A scene background | Background | Full-bleed image as canvas with native text in its empty zone | adaptive | ai | Generated | Derived from s_qna.png; treatment=fit 2752x1536 high-quality JPEG for delivery | none | hero_page |
 | s05_cups.png | 2752x1536 | 16:9 | Section 05 scene background | Source | Unplaced canonical source | adaptive | ai | Generated | Row of tea vessels along the bottom, text zone top | none | hero_page |
 | s05_cups_hq.jpg | 2752x1536 | 16:9 | Section 05 scene background | Background | Full-bleed image as canvas with native text in its empty zone | adaptive | ai | Generated | Derived from s05_cups.png; treatment=fit 2752x1536 high-quality JPEG for delivery | none | hero_page |
-| bg_cherry.png | 2752x1536 | 16:9 | Contents and conclusion field | Source | Unplaced canonical source | adaptive | ai | Generated | Deep cherry field with shawl border | none | hero_page |
-| bg_cherry_hq.jpg | 2752x1536 | 16:9 | Contents and conclusion field | Background | Full-bleed image as canvas with native text in its empty zone | adaptive | ai | Generated | Derived from bg_cherry.png; treatment=fit 2752x1536 high-quality JPEG for delivery | none | hero_page |
 | p09_thanks.png | 2752x1536 | 16:9 | Thank-you background | Source | Unplaced canonical source | adaptive | ai | Generated | Cream paper, shawl corners, steaming cup | none | hero_page |
 | p09_thanks_hq.jpg | 2752x1536 | 16:9 | Thank-you background | Background | Full-bleed image as canvas with native text in its empty zone | adaptive | ai | Generated | Derived from p09_thanks.png; treatment=fit 2752x1536 high-quality JPEG for delivery | none | hero_page |
 
@@ -162,7 +163,7 @@
 - **Title**: 목차
 - **Core message**: Five sections from history to tea between people
 - **Content**: 01 러시아 차 문화의 역사 · 02 어떤 차를 마실까? · 03 사모바르와 전통 · 04 차를 통한 소통과 환대 · 05 구소련 국가들의 차 문화
-- **Images**: bg_cherry.png full-bleed
+- **Images**: native cherry gradient field; corner_rose.png in four mirrored corners
 
 ### Part 2: Sections
 
@@ -221,7 +222,7 @@
 - **Title**: 마무리
 - **Core message**: In Russia, a cup of tea is a chance to become closer
 - **Content**: 역사 · 일상 · 소통 · takeaway 차 한잔 = 만나서 가까워지는 기회
-- **Images**: bg_cherry.png full-bleed
+- **Images**: native cherry gradient field; corner_rose.png in four mirrored corners
 
 #### Slide 09 - Q&A
 

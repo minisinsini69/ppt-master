@@ -1,5 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Gowun Batang, serif" data-pptx-page-role="ending">
-  <image id="bg" data-pptx-role="background" href="../images/bg_cherry_hq.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
+  <defs>
+    <radialGradient id="cherryField" cx="0.5" cy="0.45" r="0.75">
+      <stop offset="0" stop-color="#A52834"/>
+      <stop offset="1" stop-color="#650E17"/>
+    </radialGradient>
+  </defs>
+  <rect id="bg" x="0" y="0" width="1280" height="720" fill="url(#cherryField)"/>
+
+  <g id="frame" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 720">
+    <rect x="34" y="34" width="1212" height="652" fill="none" stroke="#E8C873" stroke-width="2"/>
+    <rect x="46" y="46" width="1188" height="628" fill="none" stroke="#E8C873" stroke-width="0.8"/>
+    <image href="../images/corner_rose.png" x="16" y="16" width="260" height="298"/>
+    <image href="../images/corner_rose.png" x="0" y="16" width="260" height="298" transform="translate(1264 0) scale(-1 1)"/>
+    <image href="../images/corner_rose.png" x="16" y="0" width="260" height="298" transform="translate(0 704) scale(1 -1)"/>
+    <image href="../images/corner_rose.png" x="0" y="0" width="260" height="298" transform="translate(1264 704) scale(-1 -1)"/>
+  </g>
 
   <g id="header" data-pptx-bounds="440 130 400 100">
     <text x="640" y="196" font-size="56" font-weight="bold" fill="#FFFDF8" text-anchor="middle">마무리</text>
@@ -21,10 +36,10 @@
     </g>
   </g>
 
-  <g id="takeaway" data-pptx-bounds="244 412 792 116">
-    <g id="p08-takeaway-plaque" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="plaque" data-pptx-frame="250 418 780 104" fill="none" stroke="#E8C873" stroke-width="2">
-<path d="M 250 435.33 A 17.33 17.33 0 0 0 267.33 418 L 1012.67 418 A 17.33 17.33 0 0 0 1030 435.33 L 1030 504.67 A 17.33 17.33 0 0 0 1012.67 522 L 267.33 522 A 17.33 17.33 0 0 0 250 504.67 Z"/>
+  <g id="takeaway" data-pptx-bounds="294 412 692 116">
+    <g id="p08-takeaway-plaque" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="plaque" data-pptx-frame="300 418 680 104" fill="none" stroke="#E8C873" stroke-width="2">
+<path d="M 300 435.33 A 17.33 17.33 0 0 0 317.33 418 L 962.67 418 A 17.33 17.33 0 0 0 980 435.33 L 980 504.67 A 17.33 17.33 0 0 0 962.67 522 L 317.33 522 A 17.33 17.33 0 0 0 300 504.67 Z"/>
 </g>
-    <text x="640" y="484" font-size="40" font-weight="bold" fill="#FFFDF8" text-anchor="middle">차 한잔 = 만나서 가까워지는 기회</text>
+    <text x="640" y="483" font-size="38" font-weight="bold" fill="#FFFDF8" text-anchor="middle">차 한잔 = 만나서 가까워지는 기회</text>
   </g>
 </svg>

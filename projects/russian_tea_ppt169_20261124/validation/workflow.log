@@ -704,3 +704,87 @@ stdout:
     [PPTX] /home/user/ppt-master/projects/russian_tea_ppt169_20261124/exports/russian_tea_20261201_152817.pptx
     [REPORT] /home/user/ppt-master/projects/russian_tea_ppt169_20261124/validation/russian_tea_20261201_152817.report.json
 === 2026-12-01T15:28:19.335Z END run=eca55bce538c elapsed_ms=2555 output_lines=49 retained=6 omitted=43 ===
+
+=== 2026-12-01T15:31:04.458Z PYTHON run=f81526923649 ===
+cwd: /home/user/ppt-master/skills/ppt-master
+argv: ["/usr/local/bin/python3", "scripts/image_gen.py", "--manifest", "/home/user/ppt-master/projects/russian_tea_ppt169_20261124/images/image_prompts.json", "--concurrency", "2"]
+stderr:
+  Warning: /home/user/ppt-master/projects/russian_tea_ppt169_20261124/images/image_prompts.json: legacy manifest compatibility: 20 item(s) missing page_role (resolved as local)
+stdout:
+    [OK] Chunk #1 received (10.3MB, 20.0s)
+=== 2026-12-01T15:31:34.217Z END run=f81526923649 elapsed_ms=29758 output_lines=29 retained=2 omitted=27 ===
+
+=== 2026-12-01T15:31:41.114Z PYTHON run=8424952e64c1 ===
+cwd: /home/user/ppt-master/skills/ppt-master
+argv: ["/usr/local/bin/python3", "scripts/slice_images.py", "/home/user/ppt-master/projects/russian_tea_ppt169_20261124/images/corner_sheet.png", "--grid", "1x1", "--names", "corner_rose.png", "--trim", "--alpha", "--bg", "00FF00", "--strict-alpha"]
+stderr:
+  [WARN] cell (0,0): the key ground is uneven (gradient, lighting, or texture) or off every pure key; keyed by key-channel dominance against the local ground instead of one colour — inspect the cut elements
+  [OK] cell (0,0) -> corner_rose.png  (3554x4077)
+  [DONE] Wrote 1 element(s) to /home/user/ppt-master/projects/russian_tea_ppt169_20261124/images
+=== 2026-12-01T15:31:50.027Z END run=8424952e64c1 elapsed_ms=8912 output_lines=4 retained=3 omitted=1 ===
+
+=== 2026-12-01T15:32:06.272Z PYTHON run=0384b4a8c736 ===
+cwd: /home/user/ppt-master/skills/ppt-master
+argv: ["/usr/local/bin/python3", "scripts/slice_images.py", "/home/user/ppt-master/projects/russian_tea_ppt169_20261124/images/corner_sheet.png", "--grid", "1x1", "--names", "corner_rose.png", "--trim", "--alpha", "--bg", "00FF00", "--strict-alpha", "--tolerance", "90"]
+stderr:
+  [WARN] cell (0,0): the key ground is uneven (gradient, lighting, or texture) or off every pure key; keyed by key-channel dominance against the local ground instead of one colour — inspect the cut elements
+  [OK] cell (0,0) -> corner_rose.png  (3554x4077)
+  [DONE] Wrote 1 element(s) to /home/user/ppt-master/projects/russian_tea_ppt169_20261124/images
+=== 2026-12-01T15:32:15.145Z END run=0384b4a8c736 elapsed_ms=8872 output_lines=4 retained=3 omitted=1 ===
+
+=== 2026-12-01T15:33:10.077Z PYTHON run=807ef9a6d15f ===
+cwd: /home/user/ppt-master/skills/ppt-master
+argv: ["/usr/local/bin/python3", "/home/user/ppt-master/skills/ppt-master/scripts/project_manager.py", "validate", "/home/user/ppt-master/projects/russian_tea_ppt169_20261124"]
+stdout:
+  [OK] Project structure is complete.
+=== 2026-12-01T15:33:10.575Z END run=807ef9a6d15f elapsed_ms=498 output_lines=3 retained=1 omitted=2 ===
+
+=== 2026-12-01T15:33:10.724Z PYTHON run=394e45cbce8c ===
+cwd: /home/user/ppt-master/skills/ppt-master
+argv: ["/usr/local/bin/python3", "/home/user/ppt-master/skills/ppt-master/scripts/analyze_images.py", "/home/user/ppt-master/projects/russian_tea_ppt169_20261124/images"]
+stdout:
+  [REPORT] Image analysis CSV: /home/user/ppt-master/projects/russian_tea_ppt169_20261124/analysis/image_analysis.csv
+=== 2026-12-01T15:33:16.170Z END run=394e45cbce8c elapsed_ms=5445 output_lines=60 retained=1 omitted=59 ===
+
+=== 2026-12-01T15:33:47.946Z PYTHON run=0f2a4be8c943 ===
+cwd: /home/user/ppt-master/skills/ppt-master
+argv: ["/usr/local/bin/python3", "scripts/svg_quality_checker.py", "/home/user/ppt-master/projects/russian_tea_ppt169_20261124", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_cover.svg - Passed (with warnings)
+     [WARN] Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif
+     [WARN] Image ../images/stripe_tile.png is 2048x8256 and renders at 0.05x scale in a 98x395 none frame; the source is 22.1 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time
+     [WARN] Image ../images/stripe_tile.png is 2048x8256 and renders at 0.05x scale in a 98x395 none frame; the source is 22.1 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time
+  [SUMMARY] Check Summary
+  Total files: 10
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 10 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 35       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 10 | text: 56 | images: 29 | icons: 0
+    Geometry: SVG elements 45 | native presets 2 | page-frame elements 10 | marker uses 0
+  [REPORT] JSON quality report exported: /home/user/ppt-master/projects/russian_tea_ppt169_20261124/validation/svg_quality_report.json
+=== 2026-12-01T15:34:03.096Z END run=0f2a4be8c943 elapsed_ms=15150 output_lines=91 retained=18 omitted=73 ===
+
+=== 2026-12-01T15:34:23.827Z PYTHON run=76b7d2d27931 ===
+cwd: /home/user/ppt-master/skills/ppt-master
+argv: ["/usr/local/bin/python3", "scripts/finalize_svg.py", "/home/user/ppt-master/projects/russian_tea_ppt169_20261124"]
+stdout:
+  [OK] Done!
+=== 2026-12-01T15:34:46.290Z END run=76b7d2d27931 elapsed_ms=22462 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-01T15:34:46.436Z PYTHON run=7f84206d9674 ===
+cwd: /home/user/ppt-master/skills/ppt-master
+argv: ["/usr/local/bin/python3", "scripts/svg_to_pptx.py", "/home/user/ppt-master/projects/russian_tea_ppt169_20261124", "--image-max-dimension", "2752", "-t", "fade", "-a", "entrance_fade", "--animation-trigger", "after-previous"]
+stdout:
+  [Done] Saved: /home/user/ppt-master/projects/russian_tea_ppt169_20261124/exports/russian_tea_20261201_153447.pptx
+    [POSTFLIGHT] status=passed-with-warnings quality_gate=passed slides=10 warning_categories=2
+    [POSTFLIGHT][WARNING] quality_introduced_warnings=35
+    [POSTFLIGHT][WARNING] unsafe_exported_font_faces=2
+    [PPTX] /home/user/ppt-master/projects/russian_tea_ppt169_20261124/exports/russian_tea_20261201_153447.pptx
+    [REPORT] /home/user/ppt-master/projects/russian_tea_ppt169_20261124/validation/russian_tea_20261201_153447.report.json
+=== 2026-12-01T15:35:34.060Z END run=7f84206d9674 elapsed_ms=47624 output_lines=49 retained=6 omitted=43 ===

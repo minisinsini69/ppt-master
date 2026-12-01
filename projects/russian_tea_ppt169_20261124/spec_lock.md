@@ -74,7 +74,8 @@
 - s03_samovar: images/s03_samovar_hq.jpg | source=ai | crop=adaptive
 - s04_hospitality: images/s04_hospitality_hq.jpg | source=ai | crop=adaptive
 - s05_cups: images/s05_cups_hq.jpg | source=ai | crop=adaptive
-- bg_cherry: images/bg_cherry_hq.jpg | source=ai | crop=adaptive
+- stripe_tile: images/stripe_tile.png | source=ai | crop=adaptive
+- corner_rose: images/corner_rose.png | source=slice | crop=no-crop
 - s_qna: images/s_qna_hq.jpg | source=ai | crop=adaptive
 - p09_thanks: images/p09_thanks_hq.jpg | source=ai | crop=adaptive
 

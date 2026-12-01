@@ -4,32 +4,32 @@
   "target": "/home/user/ppt-master/projects/russian_tea_ppt169_20261124",
   "source_fingerprint": {
     "algorithm": "sha256",
-    "digest": "924e1ba5698eee8bac3787f6bddb041491cba046518f640f3ed97fd93843d261",
+    "digest": "d0a620361fc1ec8c568af2f77f8d040beeeff75536798f628cd56b42cd768b64",
     "file_count": 10,
     "files": [
       {
         "file": "01_cover.svg",
-        "sha256": "4533b1effdd3d858fcc5b03cd938754b3a167ec37520aa7b60fba27470cbd8d3"
+        "sha256": "e549dbfd27234584143da3292a4c26c0826bf10f6973600642c64d1e28041ba7"
       },
       {
         "file": "02_contents.svg",
-        "sha256": "095f30c03fe3bd4034514b8d35b9b0971f0d5877c4199a68ad80c63d499d3540"
+        "sha256": "ef08e2fb8d02672674423636c857291be876807daf1d53b08df071c996c1f8dc"
       },
       {
         "file": "03_history.svg",
-        "sha256": "e4730fdf83c6cbe199594c9ab3bf8540d9549612eb026ee9c33d2e14e00243a9"
+        "sha256": "f23ade0acf54a2848b7d4b0ca1ad1129f88f6cf8424f94bc06f8c7ec82746278"
       },
       {
         "file": "04_tea.svg",
-        "sha256": "1e9152500811a4f0c3b75d0081954c2605009ef89a3f4b245af5a33e5a960f5f"
+        "sha256": "cb29fdff676958facc82ded216d56da2b9cb56a1280e59fc1011077b62aa7b67"
       },
       {
         "file": "05_samovar.svg",
-        "sha256": "935c7a2ace2bf173ea26c90d80117c209e30dc1b86e8353d7f00089a1544103a"
+        "sha256": "6074327a2d350e7f7fc0bf142648d04ba6b59bca5356a5e6279de9000361374e"
       },
       {
         "file": "06_hospitality.svg",
-        "sha256": "8a55b8c8df500f1f249d63891a615c606477b33b179cf46eb8d94287e5bf9398"
+        "sha256": "48a8846991c006b7e7ae38c410038293688ee7e191a15cf09aee25700ee4fb9a"
       },
       {
         "file": "07_ussr.svg",
@@ -37,11 +37,11 @@
       },
       {
         "file": "08_conclusion.svg",
-        "sha256": "252276998a8f4e3db155a6ee9144ede6c35ff1335380e540317074eeba9a415a"
+        "sha256": "5ec1e6fbba2b29db3a3358779600fa3f092c2b4a35d8d83e8b59475b2ba3c39b"
       },
       {
         "file": "09_qna.svg",
-        "sha256": "55908ae7c119270da9831d5b94b052183f31c8166d23e12697f856ffc7669531"
+        "sha256": "42422c08d4616bdb3ff54d5bbe1d322ca383f625acd008a8a269eb0252c0c66d"
       },
       {
         "file": "10_thanks.svg",
@@ -62,39 +62,103 @@
       "issues": []
     },
     "introduced": {
-      "count": 13,
+      "count": 35,
       "issues": [
         {
           "file": "01_cover.svg",
           "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
         },
         {
+          "file": "01_cover.svg",
+          "message": "Image ../images/stripe_tile.png is 2048x8256 and renders at 0.05x scale in a 98x395 none frame; the source is 22.1 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
+        },
+        {
+          "file": "01_cover.svg",
+          "message": "Image ../images/stripe_tile.png is 2048x8256 and renders at 0.05x scale in a 98x395 none frame; the source is 22.1 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
+        },
+        {
           "file": "02_contents.svg",
-          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (3 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): agenda:font-size None -> '40'; g[9]:font-size '40' -> None; g[15]:font-size '40' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (3 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): agenda:font-size None -> '40'; g[20]:font-size '40' -> None; g[26]:font-size '40' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
         },
         {
           "file": "02_contents.svg",
           "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
+        },
+        {
+          "file": "02_contents.svg",
+          "message": "Image ../images/corner_rose.png is 3554x4077 and renders at 0.07x scale in a 260x298 meet frame; the source is 10.7 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
+        },
+        {
+          "file": "02_contents.svg",
+          "message": "Image ../images/corner_rose.png is 3554x4077 and renders at 0.07x scale in a 260x298 meet frame; the source is 10.7 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
+        },
+        {
+          "file": "02_contents.svg",
+          "message": "Image ../images/corner_rose.png is 3554x4077 and renders at 0.07x scale in a 260x298 meet frame; the source is 10.7 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
+        },
+        {
+          "file": "02_contents.svg",
+          "message": "Image ../images/corner_rose.png is 3554x4077 and renders at 0.07x scale in a 260x298 meet frame; the source is 10.7 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
         },
         {
           "file": "03_history.svg",
           "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
         },
         {
+          "file": "03_history.svg",
+          "message": "Image ../images/stripe_tile.png is 2048x8256 and renders at 0.08x scale in a 168x677 none frame; the source is 22.1 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
+        },
+        {
+          "file": "03_history.svg",
+          "message": "Image ../images/stripe_tile.png is 2048x8256 and renders at 0.08x scale in a 168x677 none frame; the source is 22.1 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
+        },
+        {
           "file": "04_tea.svg",
           "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
         },
         {
+          "file": "04_tea.svg",
+          "message": "Image ../images/stripe_tile.png is 2048x8256 and renders at 0.07x scale in a 140x564 none frame; the source is 22.1 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
+        },
+        {
+          "file": "04_tea.svg",
+          "message": "Image ../images/stripe_tile.png is 2048x8256 and renders at 0.07x scale in a 140x564 none frame; the source is 22.1 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
+        },
+        {
           "file": "05_samovar.svg",
-          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (4 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): samovar-facts:font-weight None -> 'bold'; text[8]:font-weight 'bold' -> None; text[10]:font-weight 'bold' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (4 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): samovar-facts:font-weight None -> 'bold'; text[12]:font-weight 'bold' -> None; text[14]:font-weight 'bold' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
         },
         {
           "file": "05_samovar.svg",
           "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
+        },
+        {
+          "file": "05_samovar.svg",
+          "message": "Image ../images/stripe_tile.png is 2048x8256 and renders at 0.07x scale in a 146x588 none frame; the source is 22.1 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
+        },
+        {
+          "file": "05_samovar.svg",
+          "message": "Image ../images/stripe_tile.png is 2048x8256 and renders at 0.07x scale in a 146x588 none frame; the source is 22.1 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
+        },
+        {
+          "file": "06_hospitality.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains safely compactable page-space metadata (1 attribute(s)); examples: image[5]:transform 'translate(0 645.0) scale(1 -1)' -> 'translate(0 645) scale(1 -1)' (advisory; normalize with `python3 scripts/compact_svg_coordinates.py <svg_output> --inplace --keep-native-frames`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
         },
         {
           "file": "06_hospitality.svg",
           "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
+        },
+        {
+          "file": "06_hospitality.svg",
+          "message": "Image ../images/stripe_tile.png is 2048x8256 and renders at 0.04x scale in a 80x322 none frame; the source is 22.1 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
+        },
+        {
+          "file": "06_hospitality.svg",
+          "message": "Image ../images/stripe_tile.png is 2048x8256 and renders at 0.04x scale in a 80x322 none frame; the source is 22.1 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
+        },
+        {
+          "file": "06_hospitality.svg",
+          "message": "Image ../images/stripe_tile.png is 2048x8256 and renders at 0.04x scale in a 80x322 none frame; the source is 22.1 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
         },
         {
           "file": "07_ussr.svg",
@@ -109,8 +173,32 @@
           "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
         },
         {
+          "file": "08_conclusion.svg",
+          "message": "Image ../images/corner_rose.png is 3554x4077 and renders at 0.07x scale in a 260x298 meet frame; the source is 10.7 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
+        },
+        {
+          "file": "08_conclusion.svg",
+          "message": "Image ../images/corner_rose.png is 3554x4077 and renders at 0.07x scale in a 260x298 meet frame; the source is 10.7 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
+        },
+        {
+          "file": "08_conclusion.svg",
+          "message": "Image ../images/corner_rose.png is 3554x4077 and renders at 0.07x scale in a 260x298 meet frame; the source is 10.7 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
+        },
+        {
+          "file": "08_conclusion.svg",
+          "message": "Image ../images/corner_rose.png is 3554x4077 and renders at 0.07x scale in a 260x298 meet frame; the source is 10.7 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
+        },
+        {
           "file": "09_qna.svg",
           "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
+        },
+        {
+          "file": "09_qna.svg",
+          "message": "Image ../images/stripe_tile.png is 2048x8256 and renders at 0.05x scale in a 110x443 none frame; the source is 22.1 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
+        },
+        {
+          "file": "09_qna.svg",
+          "message": "Image ../images/stripe_tile.png is 2048x8256 and renders at 0.05x scale in a 110x443 none frame; the source is 22.1 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
         },
         {
           "file": "10_thanks.svg",
@@ -132,6 +220,14 @@
   },
   "drift": {
     "colors": {
+      "#650E17": [
+        "02_contents.svg",
+        "08_conclusion.svg"
+      ],
+      "#A52834": [
+        "02_contents.svg",
+        "08_conclusion.svg"
+      ],
       "#E8C873": [
         "02_contents.svg",
         "03_history.svg",
@@ -152,14 +248,14 @@
     "pages": 10,
     "totals": {
       "text_elements": 56,
-      "image_placements": 10,
+      "image_placements": 29,
       "icons": 0,
-      "svg_geometry_elements": 33,
+      "svg_geometry_elements": 45,
       "preset_shapes": 2,
-      "page_frame_elements": 0,
+      "page_frame_elements": 10,
       "marker_uses": 0,
       "inline_emphasis_runs": 1,
-      "gradient_uses": 0,
+      "gradient_uses": 2,
       "filter_uses": 0,
       "text_effects": 0
     },
@@ -171,7 +267,7 @@
       "tables": 0,
       "formulas": 0,
       "inline_emphasis_runs": 1,
-      "gradient_uses": 0,
+      "gradient_uses": 2,
       "filter_uses": 0,
       "text_effects": 0
     },
@@ -179,11 +275,11 @@
     "geometry_elements": {
       "circle": 12,
       "ellipse": 0,
-      "line": 17,
+      "line": 23,
       "path": 0,
       "polygon": 0,
       "polyline": 0,
-      "rect": 4
+      "rect": 10
     },
     "preset_names": {
       "plaque": 1,
@@ -197,7 +293,7 @@
       "table": 0
     },
     "image_page_max_frame_share_range": [
-      1.0,
+      0.0841,
       1.0
     ]
   },
@@ -215,16 +311,19 @@
       "exists": true,
       "errors": [],
       "warnings": [
-        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif",
+        "Image ../images/stripe_tile.png is 2048x8256 and renders at 0.05x scale in a 98x395 none frame; the source is 22.1 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time",
+        "Image ../images/stripe_tile.png is 2048x8256 and renders at 0.05x scale in a 98x395 none frame; the source is 22.1 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
       ],
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
           "text_elements": 3,
           "images": {
-            "placements": 1,
+            "placements": 3,
             "files": [
-              "s00_cover_hq.jpg"
+              "s00_cover_hq.jpg",
+              "stripe_tile.png"
             ],
             "max_frame_share": 1.0
           },
@@ -240,14 +339,14 @@
               "rect": 0,
               "circle": 1,
               "ellipse": 0,
-              "line": 2,
+              "line": 3,
               "polyline": 0,
               "polygon": 0,
               "path": 0
             },
             "preset_shapes": 0,
             "preset_names": {},
-            "page_frame_elements": 0,
+            "page_frame_elements": 1,
             "marker_uses": {
               "start": 0,
               "mid": 0,
@@ -270,7 +369,7 @@
         "tspan_elements": 1
       },
       "passed": true,
-      "source_sha256": "4533b1effdd3d858fcc5b03cd938754b3a167ec37520aa7b60fba27470cbd8d3"
+      "source_sha256": "e549dbfd27234584143da3292a4c26c0826bf10f6973600642c64d1e28041ba7"
     },
     {
       "file": "02_contents.svg",
@@ -278,30 +377,34 @@
       "exists": true,
       "errors": [],
       "warnings": [
-        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (3 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): agenda:font-size None -> '40'; g[9]:font-size '40' -> None; g[15]:font-size '40' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)",
-        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (3 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): agenda:font-size None -> '40'; g[20]:font-size '40' -> None; g[26]:font-size '40' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)",
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif",
+        "Image ../images/corner_rose.png is 3554x4077 and renders at 0.07x scale in a 260x298 meet frame; the source is 10.7 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time",
+        "Image ../images/corner_rose.png is 3554x4077 and renders at 0.07x scale in a 260x298 meet frame; the source is 10.7 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time",
+        "Image ../images/corner_rose.png is 3554x4077 and renders at 0.07x scale in a 260x298 meet frame; the source is 10.7 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time",
+        "Image ../images/corner_rose.png is 3554x4077 and renders at 0.07x scale in a 260x298 meet frame; the source is 10.7 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
       ],
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
           "text_elements": 11,
           "images": {
-            "placements": 1,
+            "placements": 4,
             "files": [
-              "bg_cherry_hq.jpg"
+              "corner_rose.png"
             ],
-            "max_frame_share": 1.0
+            "max_frame_share": 0.0841
           },
           "icons": 0,
           "effects": {
             "inline_emphasis_runs": 0,
-            "gradient_uses": 0,
+            "gradient_uses": 1,
             "filter_uses": 0,
             "text_effects": 0
           },
           "geometry": {
             "svg_elements": {
-              "rect": 0,
+              "rect": 3,
               "circle": 1,
               "ellipse": 0,
               "line": 2,
@@ -311,7 +414,7 @@
             },
             "preset_shapes": 0,
             "preset_names": {},
-            "page_frame_elements": 0,
+            "page_frame_elements": 2,
             "marker_uses": {
               "start": 0,
               "mid": 0,
@@ -333,13 +436,15 @@
         "tspan_elements": 0,
         "contextual_values": {
           "colors": [
+            "#650E17",
+            "#A52834",
             "#E8C873",
             "#FFFDF8"
           ]
         }
       },
       "passed": true,
-      "source_sha256": "095f30c03fe3bd4034514b8d35b9b0971f0d5877c4199a68ad80c63d499d3540"
+      "source_sha256": "ef08e2fb8d02672674423636c857291be876807daf1d53b08df071c996c1f8dc"
     },
     {
       "file": "03_history.svg",
@@ -347,16 +452,19 @@
       "exists": true,
       "errors": [],
       "warnings": [
-        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif",
+        "Image ../images/stripe_tile.png is 2048x8256 and renders at 0.08x scale in a 168x677 none frame; the source is 22.1 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time",
+        "Image ../images/stripe_tile.png is 2048x8256 and renders at 0.08x scale in a 168x677 none frame; the source is 22.1 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
       ],
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
           "text_elements": 7,
           "images": {
-            "placements": 1,
+            "placements": 3,
             "files": [
-              "s01_history_hq.jpg"
+              "s01_history_hq.jpg",
+              "stripe_tile.png"
             ],
             "max_frame_share": 1.0
           },
@@ -372,14 +480,14 @@
               "rect": 0,
               "circle": 3,
               "ellipse": 0,
-              "line": 2,
+              "line": 3,
               "polyline": 0,
               "polygon": 0,
               "path": 0
             },
             "preset_shapes": 0,
             "preset_names": {},
-            "page_frame_elements": 0,
+            "page_frame_elements": 1,
             "marker_uses": {
               "start": 0,
               "mid": 0,
@@ -407,7 +515,7 @@
         }
       },
       "passed": true,
-      "source_sha256": "e4730fdf83c6cbe199594c9ab3bf8540d9549612eb026ee9c33d2e14e00243a9"
+      "source_sha256": "f23ade0acf54a2848b7d4b0ca1ad1129f88f6cf8424f94bc06f8c7ec82746278"
     },
     {
       "file": "04_tea.svg",
@@ -415,16 +523,19 @@
       "exists": true,
       "errors": [],
       "warnings": [
-        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif",
+        "Image ../images/stripe_tile.png is 2048x8256 and renders at 0.07x scale in a 140x564 none frame; the source is 22.1 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time",
+        "Image ../images/stripe_tile.png is 2048x8256 and renders at 0.07x scale in a 140x564 none frame; the source is 22.1 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
       ],
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
           "text_elements": 9,
           "images": {
-            "placements": 1,
+            "placements": 3,
             "files": [
-              "s02_tea_hq.jpg"
+              "s02_tea_hq.jpg",
+              "stripe_tile.png"
             ],
             "max_frame_share": 1.0
           },
@@ -440,14 +551,14 @@
               "rect": 2,
               "circle": 0,
               "ellipse": 0,
-              "line": 3,
+              "line": 4,
               "polyline": 0,
               "polygon": 0,
               "path": 0
             },
             "preset_shapes": 0,
             "preset_names": {},
-            "page_frame_elements": 0,
+            "page_frame_elements": 1,
             "marker_uses": {
               "start": 0,
               "mid": 0,
@@ -475,7 +586,7 @@
         }
       },
       "passed": true,
-      "source_sha256": "1e9152500811a4f0c3b75d0081954c2605009ef89a3f4b245af5a33e5a960f5f"
+      "source_sha256": "cb29fdff676958facc82ded216d56da2b9cb56a1280e59fc1011077b62aa7b67"
     },
     {
       "file": "05_samovar.svg",
@@ -483,17 +594,20 @@
       "exists": true,
       "errors": [],
       "warnings": [
-        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (4 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): samovar-facts:font-weight None -> 'bold'; text[8]:font-weight 'bold' -> None; text[10]:font-weight 'bold' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)",
-        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (4 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): samovar-facts:font-weight None -> 'bold'; text[12]:font-weight 'bold' -> None; text[14]:font-weight 'bold' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)",
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif",
+        "Image ../images/stripe_tile.png is 2048x8256 and renders at 0.07x scale in a 146x588 none frame; the source is 22.1 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time",
+        "Image ../images/stripe_tile.png is 2048x8256 and renders at 0.07x scale in a 146x588 none frame; the source is 22.1 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
       ],
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
           "text_elements": 6,
           "images": {
-            "placements": 1,
+            "placements": 3,
             "files": [
-              "s03_samovar_hq.jpg"
+              "s03_samovar_hq.jpg",
+              "stripe_tile.png"
             ],
             "max_frame_share": 1.0
           },
@@ -509,7 +623,7 @@
               "rect": 1,
               "circle": 1,
               "ellipse": 0,
-              "line": 1,
+              "line": 2,
               "polyline": 0,
               "polygon": 0,
               "path": 0
@@ -518,7 +632,7 @@
             "preset_names": {
               "triangle": 1
             },
-            "page_frame_elements": 0,
+            "page_frame_elements": 1,
             "marker_uses": {
               "start": 0,
               "mid": 0,
@@ -546,7 +660,7 @@
         }
       },
       "passed": true,
-      "source_sha256": "935c7a2ace2bf173ea26c90d80117c209e30dc1b86e8353d7f00089a1544103a"
+      "source_sha256": "6074327a2d350e7f7fc0bf142648d04ba6b59bca5356a5e6279de9000361374e"
     },
     {
       "file": "06_hospitality.svg",
@@ -554,16 +668,21 @@
       "exists": true,
       "errors": [],
       "warnings": [
-        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
+        "Noncanonical compact authoring: Authoring SVG contains safely compactable page-space metadata (1 attribute(s)); examples: image[5]:transform 'translate(0 645.0) scale(1 -1)' -> 'translate(0 645) scale(1 -1)' (advisory; normalize with `python3 scripts/compact_svg_coordinates.py <svg_output> --inplace --keep-native-frames`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)",
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif",
+        "Image ../images/stripe_tile.png is 2048x8256 and renders at 0.04x scale in a 80x322 none frame; the source is 22.1 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time",
+        "Image ../images/stripe_tile.png is 2048x8256 and renders at 0.04x scale in a 80x322 none frame; the source is 22.1 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time",
+        "Image ../images/stripe_tile.png is 2048x8256 and renders at 0.04x scale in a 80x322 none frame; the source is 22.1 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
       ],
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
           "text_elements": 5,
           "images": {
-            "placements": 1,
+            "placements": 4,
             "files": [
-              "s04_hospitality_hq.jpg"
+              "s04_hospitality_hq.jpg",
+              "stripe_tile.png"
             ],
             "max_frame_share": 1.0
           },
@@ -579,14 +698,14 @@
               "rect": 1,
               "circle": 0,
               "ellipse": 0,
-              "line": 1,
+              "line": 2,
               "polyline": 0,
               "polygon": 0,
               "path": 0
             },
             "preset_shapes": 0,
             "preset_names": {},
-            "page_frame_elements": 0,
+            "page_frame_elements": 1,
             "marker_uses": {
               "start": 0,
               "mid": 0,
@@ -610,7 +729,7 @@
         "tspan_elements": 3
       },
       "passed": true,
-      "source_sha256": "8a55b8c8df500f1f249d63891a615c606477b33b179cf46eb8d94287e5bf9398"
+      "source_sha256": "48a8846991c006b7e7ae38c410038293688ee7e191a15cf09aee25700ee4fb9a"
     },
     {
       "file": "07_ussr.svg",
@@ -682,29 +801,33 @@
       "exists": true,
       "errors": [],
       "warnings": [
-        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif",
+        "Image ../images/corner_rose.png is 3554x4077 and renders at 0.07x scale in a 260x298 meet frame; the source is 10.7 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time",
+        "Image ../images/corner_rose.png is 3554x4077 and renders at 0.07x scale in a 260x298 meet frame; the source is 10.7 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time",
+        "Image ../images/corner_rose.png is 3554x4077 and renders at 0.07x scale in a 260x298 meet frame; the source is 10.7 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time",
+        "Image ../images/corner_rose.png is 3554x4077 and renders at 0.07x scale in a 260x298 meet frame; the source is 10.7 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
       ],
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
           "text_elements": 5,
           "images": {
-            "placements": 1,
+            "placements": 4,
             "files": [
-              "bg_cherry_hq.jpg"
+              "corner_rose.png"
             ],
-            "max_frame_share": 1.0
+            "max_frame_share": 0.0841
           },
           "icons": 0,
           "effects": {
             "inline_emphasis_runs": 0,
-            "gradient_uses": 0,
+            "gradient_uses": 1,
             "filter_uses": 0,
             "text_effects": 0
           },
           "geometry": {
             "svg_elements": {
-              "rect": 0,
+              "rect": 3,
               "circle": 4,
               "ellipse": 0,
               "line": 2,
@@ -716,7 +839,7 @@
             "preset_names": {
               "plaque": 1
             },
-            "page_frame_elements": 0,
+            "page_frame_elements": 2,
             "marker_uses": {
               "start": 0,
               "mid": 0,
@@ -738,13 +861,15 @@
         "tspan_elements": 0,
         "contextual_values": {
           "colors": [
+            "#650E17",
+            "#A52834",
             "#E8C873",
             "#FFFDF8"
           ]
         }
       },
       "passed": true,
-      "source_sha256": "252276998a8f4e3db155a6ee9144ede6c35ff1335380e540317074eeba9a415a"
+      "source_sha256": "5ec1e6fbba2b29db3a3358779600fa3f092c2b4a35d8d83e8b59475b2ba3c39b"
     },
     {
       "file": "09_qna.svg",
@@ -752,16 +877,19 @@
       "exists": true,
       "errors": [],
       "warnings": [
-        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif",
+        "Image ../images/stripe_tile.png is 2048x8256 and renders at 0.05x scale in a 110x443 none frame; the source is 22.1 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time",
+        "Image ../images/stripe_tile.png is 2048x8256 and renders at 0.05x scale in a 110x443 none frame; the source is 22.1 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
       ],
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
           "text_elements": 3,
           "images": {
-            "placements": 1,
+            "placements": 3,
             "files": [
-              "s_qna_hq.jpg"
+              "s_qna_hq.jpg",
+              "stripe_tile.png"
             ],
             "max_frame_share": 1.0
           },
@@ -777,14 +905,14 @@
               "rect": 0,
               "circle": 1,
               "ellipse": 0,
-              "line": 1,
+              "line": 2,
               "polyline": 0,
               "polygon": 0,
               "path": 0
             },
             "preset_shapes": 0,
             "preset_names": {},
-            "page_frame_elements": 0,
+            "page_frame_elements": 1,
             "marker_uses": {
               "start": 0,
               "mid": 0,
@@ -808,7 +936,7 @@
         "tspan_elements": 0
       },
       "passed": true,
-      "source_sha256": "55908ae7c119270da9831d5b94b052183f31c8166d23e12697f856ffc7669531"
+      "source_sha256": "42422c08d4616bdb3ff54d5bbe1d322ca383f625acd008a8a269eb0252c0c66d"
     },
     {
       "file": "10_thanks.svg",

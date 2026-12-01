@@ -294,3 +294,35 @@ Wide 16:9 presentation slide background: a rich deep cherry red (#8E1B24) velvet
 Wide 16:9 presentation slide background, vintage watercolor and gouache illustration on warm cream paper. The right 45 percent shows a porcelain teapot painted with red roses gently pouring amber tea into a matching cup on a saucer, soft curling steam, a few baranki and a sprig of red roses beside them. It dissolves into plain cream paper toward the left. The left 55 percent is clean empty cream paper for a large title, with a narrow vertical red-and-beige Pavlovo Posad floral border stripe along the far left edge. Light, airy palette of cream, deep red, gold and soft sage green. No text, no letters, no question marks, no watermark.
 
 ---
+
+### Image 19: stripe_tile.png
+
+| Attribute | Value |
+|---|---|
+| Page role | local (legacy default) |
+| Text policy | none |
+| Aspect ratio | 1:4 |
+| Image size | 4K |
+| Status | Generated |
+
+**Prompt**:
+
+A single tall vertical ornamental border strip in the style of a Russian Pavlovo Posad shawl, filling the whole image: on a warm beige ground, a column of large, crisp, highly detailed red roses with dark red shading, small cream and gold flowers and fresh green leaves, framed on both long sides by thin deep red and gold bands. Sharp, clean, print-quality textile design with precise edges and fine detail, rich saturated deep red, cream, gold and green. The top and bottom edges continue the pattern seamlessly. Flat front view, no shadow, no perspective, no text.
+
+---
+
+### Image 20: corner_sheet.png
+
+| Attribute | Value |
+|---|---|
+| Page role | local (legacy default) |
+| Text policy | none |
+| Aspect ratio | 1:1 |
+| Image size | 4K |
+| Status | Generated |
+
+**Prompt**:
+
+One ornate corner ornament for the top-left corner of a frame, in the style of a luxurious Russian Pavlovo Posad shawl: a lush cluster of large crisp cream-gold roses and red flowers with green leaves nestled in the corner, with elegant fine gold baroque scrollwork extending along the top edge and down the left edge and tapering off. Sharp, clean, print-quality, highly detailed. The ornament occupies the top-left area; everything else, including the whole background, is a perfectly flat pure chroma green #00FF00 with no gradient, no shadow, no texture. No text.
+
+---

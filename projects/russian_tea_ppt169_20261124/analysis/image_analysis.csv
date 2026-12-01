@@ -3,26 +3,29 @@ No,Filename,Width,Height,AspectRatio,PixelAspectRatio,SourceDisplayRatio,RatioSo
 2,bg_cherry.png,2752,1536,1.79,1.79,,native,PNG,False,1,,bitmap,True,True,8067.7,Wide landscape
 3,bg_cherry_hq.jpg,2752,1536,1.79,1.79,,native,JPEG,False,1,,bitmap,True,True,1414.2,Wide landscape
 4,bg_content.png,2752,1536,1.79,1.79,,native,PNG,False,1,,bitmap,True,True,5606.6,Wide landscape
-5,cover_samovar.png,2400,1792,1.34,1.34,,native,PNG,False,1,,bitmap,True,True,4644.5,Standard landscape
-6,p03_caravan.png,2400,1792,1.34,1.34,,native,PNG,False,1,,bitmap,True,True,6494.4,Standard landscape
-7,p04_tea_table.png,2400,1792,1.34,1.34,,native,PNG,False,1,,bitmap,True,True,4746.7,Standard landscape
-8,p05_samovar.png,1792,2400,0.75,0.75,,native,PNG,False,1,,bitmap,True,True,4944.6,Portrait
-9,p06_tea_party.png,2400,1792,1.34,1.34,,native,PNG,False,1,,bitmap,True,True,5338.8,Standard landscape
-10,p07_cups.png,2752,1536,1.79,1.79,,native,PNG,False,1,,bitmap,True,True,5230.3,Wide landscape
-11,p09_thanks.png,2752,1536,1.79,1.79,,native,PNG,False,1,,bitmap,True,True,6394.2,Wide landscape
-12,p09_thanks_hq.jpg,2752,1536,1.79,1.79,,native,JPEG,False,1,,bitmap,True,True,826.6,Wide landscape
-13,s00_cover.png,2752,1536,1.79,1.79,,native,PNG,False,1,,bitmap,True,True,5955.2,Wide landscape
-14,s00_cover_hq.jpg,2752,1536,1.79,1.79,,native,JPEG,False,1,,bitmap,True,True,767.7,Wide landscape
-15,s01_history.png,2752,1536,1.79,1.79,,native,PNG,False,1,,bitmap,True,True,6301.5,Wide landscape
-16,s01_history_hq.jpg,2752,1536,1.79,1.79,,native,JPEG,False,1,,bitmap,True,True,841.8,Wide landscape
-17,s02_tea.png,2752,1536,1.79,1.79,,native,PNG,False,1,,bitmap,True,True,6325.3,Wide landscape
-18,s02_tea_hq.jpg,2752,1536,1.79,1.79,,native,JPEG,False,1,,bitmap,True,True,848.7,Wide landscape
-19,s03_samovar.png,2752,1536,1.79,1.79,,native,PNG,False,1,,bitmap,True,True,5844.5,Wide landscape
-20,s03_samovar_hq.jpg,2752,1536,1.79,1.79,,native,JPEG,False,1,,bitmap,True,True,695.5,Wide landscape
-21,s04_hospitality.png,2752,1536,1.79,1.79,,native,PNG,False,1,,bitmap,True,True,6483.8,Wide landscape
-22,s04_hospitality_hq.jpg,2752,1536,1.79,1.79,,native,JPEG,False,1,,bitmap,True,True,919.7,Wide landscape
-23,s05_cups.png,2752,1536,1.79,1.79,,native,PNG,False,1,,bitmap,True,True,5538.9,Wide landscape
-24,s05_cups_hq.jpg,2752,1536,1.79,1.79,,native,JPEG,False,1,,bitmap,True,True,701.4,Wide landscape
-25,s_qna.png,2752,1536,1.79,1.79,,native,PNG,False,1,,bitmap,True,True,5783.4,Wide landscape
-26,s_qna_hq.jpg,2752,1536,1.79,1.79,,native,JPEG,False,1,,bitmap,True,True,714.2,Wide landscape
-27,toc_teapot.png,1792,2400,0.75,0.75,,native,PNG,False,1,,bitmap,True,True,4570.1,Portrait
+5,corner_rose.png,3554,4077,0.87,0.87,,native,PNG,True,1,,bitmap,True,True,10974.6,Near square
+6,corner_sheet.png,4096,4096,1.00,1.00,,native,PNG,False,1,,bitmap,True,True,23205.3,Near square
+7,cover_samovar.png,2400,1792,1.34,1.34,,native,PNG,False,1,,bitmap,True,True,4644.5,Standard landscape
+8,p03_caravan.png,2400,1792,1.34,1.34,,native,PNG,False,1,,bitmap,True,True,6494.4,Standard landscape
+9,p04_tea_table.png,2400,1792,1.34,1.34,,native,PNG,False,1,,bitmap,True,True,4746.7,Standard landscape
+10,p05_samovar.png,1792,2400,0.75,0.75,,native,PNG,False,1,,bitmap,True,True,4944.6,Portrait
+11,p06_tea_party.png,2400,1792,1.34,1.34,,native,PNG,False,1,,bitmap,True,True,5338.8,Standard landscape
+12,p07_cups.png,2752,1536,1.79,1.79,,native,PNG,False,1,,bitmap,True,True,5230.3,Wide landscape
+13,p09_thanks.png,2752,1536,1.79,1.79,,native,PNG,False,1,,bitmap,True,True,6394.2,Wide landscape
+14,p09_thanks_hq.jpg,2752,1536,1.79,1.79,,native,JPEG,False,1,,bitmap,True,True,826.6,Wide landscape
+15,s00_cover.png,2752,1536,1.79,1.79,,native,PNG,False,1,,bitmap,True,True,5955.2,Wide landscape
+16,s00_cover_hq.jpg,2752,1536,1.79,1.79,,native,JPEG,False,1,,bitmap,True,True,767.7,Wide landscape
+17,s01_history.png,2752,1536,1.79,1.79,,native,PNG,False,1,,bitmap,True,True,6301.5,Wide landscape
+18,s01_history_hq.jpg,2752,1536,1.79,1.79,,native,JPEG,False,1,,bitmap,True,True,841.8,Wide landscape
+19,s02_tea.png,2752,1536,1.79,1.79,,native,PNG,False,1,,bitmap,True,True,6325.3,Wide landscape
+20,s02_tea_hq.jpg,2752,1536,1.79,1.79,,native,JPEG,False,1,,bitmap,True,True,848.7,Wide landscape
+21,s03_samovar.png,2752,1536,1.79,1.79,,native,PNG,False,1,,bitmap,True,True,5844.5,Wide landscape
+22,s03_samovar_hq.jpg,2752,1536,1.79,1.79,,native,JPEG,False,1,,bitmap,True,True,695.5,Wide landscape
+23,s04_hospitality.png,2752,1536,1.79,1.79,,native,PNG,False,1,,bitmap,True,True,6483.8,Wide landscape
+24,s04_hospitality_hq.jpg,2752,1536,1.79,1.79,,native,JPEG,False,1,,bitmap,True,True,919.7,Wide landscape
+25,s05_cups.png,2752,1536,1.79,1.79,,native,PNG,False,1,,bitmap,True,True,5538.9,Wide landscape
+26,s05_cups_hq.jpg,2752,1536,1.79,1.79,,native,JPEG,False,1,,bitmap,True,True,701.4,Wide landscape
+27,s_qna.png,2752,1536,1.79,1.79,,native,PNG,False,1,,bitmap,True,True,5783.4,Wide landscape
+28,s_qna_hq.jpg,2752,1536,1.79,1.79,,native,JPEG,False,1,,bitmap,True,True,714.2,Wide landscape
+29,stripe_tile.png,2048,8256,0.25,0.25,,native,PNG,False,1,,bitmap,True,True,22592.4,Portrait
+30,toc_teapot.png,1792,2400,0.75,0.75,,native,PNG,False,1,,bitmap,True,True,4570.1,Portrait
