@@ -4,8 +4,8 @@
   "target": "/home/user/ppt-master/projects/russian_tea_ppt169_20261124",
   "source_fingerprint": {
     "algorithm": "sha256",
-    "digest": "71289517cb7ca17e6ae192a481a4155efe7036de86ab088a1144182e9fcfe717",
-    "file_count": 9,
+    "digest": "59c1d1d8dc0d2b224e12d160b0addc80d5ccffca9c6b8e3aa99cd47058372c63",
+    "file_count": 10,
     "files": [
       {
         "file": "01_cover.svg",
@@ -21,7 +21,7 @@
       },
       {
         "file": "04_tea.svg",
-        "sha256": "5e1669f0c1be0267bca20ba625ccfcdfc691c3599db962b5f78304fe4d3a55cc"
+        "sha256": "49b78f109fc15324fc7dd36d6ecaea93955e12ea88af29793e7e21ca2bbcce7f"
       },
       {
         "file": "05_samovar.svg",
@@ -40,15 +40,19 @@
         "sha256": "f87a83f470634ff2f3a5b8a33b28767115295acfdeed3a5352636ef64f1e075f"
       },
       {
-        "file": "09_thanks.svg",
+        "file": "09_qna.svg",
+        "sha256": "e954fe375de953102e8bb357e90f25d920f0dfbbfdf0f3a444ee131b26fbc212"
+      },
+      {
+        "file": "10_thanks.svg",
         "sha256": "dee619aec31df8628881493effcbb9b6dad764a9a309ee0b3720b8f79ffc63f3"
       }
     ]
   },
   "summary": {
-    "total": 9,
+    "total": 10,
     "passed": 0,
-    "warnings": 9,
+    "warnings": 10,
     "errors": 0
   },
   "issue_types": {},
@@ -58,7 +62,7 @@
       "issues": []
     },
     "introduced": {
-      "count": 12,
+      "count": 13,
       "issues": [
         {
           "file": "01_cover.svg",
@@ -105,7 +109,11 @@
           "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
         },
         {
-          "file": "09_thanks.svg",
+          "file": "09_qna.svg",
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
+        },
+        {
+          "file": "10_thanks.svg",
           "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
         }
       ]
@@ -141,12 +149,12 @@
   },
   "carrier_receipt": {
     "scope": "informational-not-a-quota",
-    "pages": 9,
+    "pages": 10,
     "totals": {
-      "text_elements": 55,
-      "image_placements": 9,
+      "text_elements": 56,
+      "image_placements": 10,
       "icons": 0,
-      "svg_geometry_elements": 37,
+      "svg_geometry_elements": 33,
       "preset_shapes": 2,
       "page_frame_elements": 0,
       "marker_uses": 0,
@@ -156,11 +164,11 @@
       "text_effects": 0
     },
     "pages_with": {
-      "images": 9,
+      "images": 10,
       "icons": 0,
       "presets": 2,
       "charts": 0,
-      "tables": 1,
+      "tables": 0,
       "formulas": 0,
       "inline_emphasis_runs": 1,
       "gradient_uses": 0,
@@ -169,13 +177,13 @@
     },
     "relationship_pages": 7,
     "geometry_elements": {
-      "circle": 11,
+      "circle": 12,
       "ellipse": 0,
-      "line": 18,
+      "line": 17,
       "path": 0,
       "polygon": 0,
       "polyline": 0,
-      "rect": 8
+      "rect": 4
     },
     "preset_names": {
       "plaque": 1,
@@ -186,7 +194,7 @@
       "formula_block": 0,
       "formula_inline": 0,
       "other": 0,
-      "table": 1
+      "table": 0
     },
     "image_page_max_frame_share_range": [
       1.0,
@@ -412,7 +420,7 @@
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
-          "text_elements": 11,
+          "text_elements": 9,
           "images": {
             "placements": 1,
             "files": [
@@ -429,10 +437,10 @@
           },
           "geometry": {
             "svg_elements": {
-              "rect": 6,
+              "rect": 2,
               "circle": 0,
               "ellipse": 0,
-              "line": 5,
+              "line": 3,
               "polyline": 0,
               "polygon": 0,
               "path": 0
@@ -448,7 +456,7 @@
           },
           "native_objects": {
             "chart": 0,
-            "table": 1,
+            "table": 0,
             "formula_block": 0,
             "formula_inline": 0,
             "other": 0
@@ -458,7 +466,7 @@
           "Gowun Batang, serif",
           "Times New Roman, serif"
         ],
-        "text_elements": 11,
+        "text_elements": 9,
         "tspan_elements": 2,
         "contextual_values": {
           "colors": [
@@ -467,7 +475,7 @@
         }
       },
       "passed": true,
-      "source_sha256": "5e1669f0c1be0267bca20ba625ccfcdfc691c3599db962b5f78304fe4d3a55cc"
+      "source_sha256": "49b78f109fc15324fc7dd36d6ecaea93955e12ea88af29793e7e21ca2bbcce7f"
     },
     {
       "file": "05_samovar.svg",
@@ -739,8 +747,72 @@
       "source_sha256": "f87a83f470634ff2f3a5b8a33b28767115295acfdeed3a5352636ef64f1e075f"
     },
     {
-      "file": "09_thanks.svg",
-      "path": "/home/user/ppt-master/projects/russian_tea_ppt169_20261124/svg_output/09_thanks.svg",
+      "file": "09_qna.svg",
+      "path": "/home/user/ppt-master/projects/russian_tea_ppt169_20261124/svg_output/09_qna.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 3,
+          "images": {
+            "placements": 1,
+            "files": [
+              "s_qna.png"
+            ],
+            "max_frame_share": 1.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 0,
+              "circle": 1,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Georgia, serif",
+          "Gowun Batang, serif",
+          "Times New Roman, serif"
+        ],
+        "text_elements": 3,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "e954fe375de953102e8bb357e90f25d920f0dfbbfdf0f3a444ee131b26fbc212"
+    },
+    {
+      "file": "10_thanks.svg",
+      "path": "/home/user/ppt-master/projects/russian_tea_ppt169_20261124/svg_output/10_thanks.svg",
       "exists": true,
       "errors": [],
       "warnings": [

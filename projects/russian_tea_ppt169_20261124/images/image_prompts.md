@@ -278,3 +278,19 @@ Wide 16:9 presentation slide background, vintage watercolor and gouache illustra
 Wide 16:9 presentation slide background: a rich deep cherry red (#8E1B24) velvety field framed on all four edges by an ornate Pavlovo Posad shawl border of cream and gold roses, red flowers and green leaves, like a luxurious Russian shawl; the large center is plain smooth deep cherry red, empty for text. Elegant, refined. No text, no letters, no watermark.
 
 ---
+
+### Image 18: s_qna.png
+
+| Attribute | Value |
+|---|---|
+| Page role | local (legacy default) |
+| Text policy | none |
+| Aspect ratio | 16:9 |
+| Image size | 2K |
+| Status | Generated |
+
+**Prompt**:
+
+Wide 16:9 presentation slide background, vintage watercolor and gouache illustration on warm cream paper. The right 45 percent shows a porcelain teapot painted with red roses gently pouring amber tea into a matching cup on a saucer, soft curling steam, a few baranki and a sprig of red roses beside them. It dissolves into plain cream paper toward the left. The left 55 percent is clean empty cream paper for a large title, with a narrow vertical red-and-beige Pavlovo Posad floral border stripe along the far left edge. Light, airy palette of cream, deep red, gold and soft sage green. No text, no letters, no question marks, no watermark.
+
+---

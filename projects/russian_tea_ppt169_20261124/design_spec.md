@@ -7,7 +7,7 @@
 | --- | --- |
 | Project Name | russian_tea_ppt169_20261124 (러시아의 차 문화 / Чайная культура России) |
 | Canvas Format | PPT 16:9 (1280×720) |
-| Page Count | 9 |
+| Page Count | 10 |
 | Primary Language | ko |
 | Target Audience | Professor and classmates in a Korean university class; Korean-speaking, little prior knowledge of Russia |
 | Communication Intent | Introduce Russian tea culture — history, what tea is drunk, the samovar, tea as communication — with slides supporting a live spoken talk rather than replacing it |
@@ -118,12 +118,6 @@
 | Icon Path | Suitable Scenarios |
 | --- | --- |
 
-## VII. Visualization Reference List
-
-| Page | Family | Template | Usage |
-| --- | --- | --- | --- |
-| P04 | table | record_table | When Russians drink what, and what they add — a small editable record grid |
-
 ## VIII. Image Resource List
 
 | Filename | Dimensions | Ratio | Purpose | Type | Image pattern | Crop Policy | Acquire Via | Status | Reference | text_policy | page_role |
@@ -133,6 +127,7 @@
 | s02_tea.png | 2752x1536 | 16:9 | Section 02 scene background | Background | Full-bleed image as canvas with native text in its empty zone | adaptive | ai | Generated | Tea glass, jam, honey on lace, text zone left | none | hero_page |
 | s03_samovar.png | 2752x1536 | 16:9 | Section 03 scene background | Background | Full-bleed image as canvas with native text in its empty zone | adaptive | ai | Generated | Tall Tula samovar right, text and video zone left | none | hero_page |
 | s04_hospitality.png | 2752x1536 | 16:9 | Section 04 scene background | Background | Full-bleed image as canvas with native text in its empty zone | adaptive | ai | Generated | Family tea party, text zone left | none | hero_page |
+| s_qna.png | 2752x1536 | 16:9 | Q&A scene background | Background | Full-bleed image as canvas with native text in its empty zone | adaptive | ai | Generated | Rose teapot pouring tea into a cup, text zone left | none | hero_page |
 | s05_cups.png | 2752x1536 | 16:9 | Section 05 scene background | Background | Full-bleed image as canvas with native text in its empty zone | adaptive | ai | Generated | Row of tea vessels along the bottom, text zone top | none | hero_page |
 | bg_cherry.png | 2752x1536 | 16:9 | Contents and conclusion field | Background | Full-bleed image as canvas with native text in its empty zone | adaptive | ai | Generated | Deep cherry field with shawl border | none | hero_page |
 | p09_thanks.png | 2752x1536 | 16:9 | Thank-you background | Background | Full-bleed image as canvas with native text in its empty zone | adaptive | ai | Generated | Cream paper, shawl corners, steaming cup | none | hero_page |
@@ -177,9 +172,7 @@
 - **Relationships**: contrast — morning coffee vs tea after meals; membership — lemon, honey, jam
 - **Title**: 02 어떤 차를 마실까?
 - **Core message**: Black tea after meals, with lemon, honey or jam
-- **Content**: Table — 아침: 커피 / 식사 후: 홍차 / 함께: 레몬 · 꿀 · 잼 · Note — 감기 → 라즈베리 잼이나 레몬 넣기 (user wording)
-- **Visualization**: tea-habits table (table/record_table), columns 언제 / 무엇을
-- **Native-ready**: tea-habits=yes
+- **Content**: Three label–value rows on a soft card (revision 4, user: the boxed table did not fit) — 아침: 커피 / 식사 후: 홍차 / 함께: 레몬 · 꿀 · 잼 · Note — 감기 → 라즈베리 잼이나 레몬 넣기 (user wording)
 - **Images**: s02_tea.png full-bleed
 
 #### Slide 05 - 03 Samovar
@@ -221,7 +214,16 @@
 - **Content**: 역사 · 일상 · 소통 · takeaway 차 한잔 = 만나서 가까워지는 기회
 - **Images**: bg_cherry.png full-bleed
 
-#### Slide 09 - Thank you
+#### Slide 09 - Q&A
+
+- **Audience move**: Talk content ends → audience invited to ask questions
+- **Relationships**: none
+- **Title**: Q&A
+- **Core message**: Questions are welcome
+- **Content**: Q&A · 질문 있으신가요? · Вопросы?
+- **Images**: s_qna.png full-bleed
+
+#### Slide 10 - Thank you
 
 - **Audience move**: Talk ends → warm close
 - **Relationships**: none

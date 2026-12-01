@@ -522,3 +522,71 @@ stdout:
     [PPTX] /home/user/ppt-master/projects/russian_tea_ppt169_20261124/exports/russian_tea_20261201_151358_native_charts_tables.pptx
     [REPORT] /home/user/ppt-master/projects/russian_tea_ppt169_20261124/validation/russian_tea_20261201_151358_native_charts_tables.report.json
 === 2026-12-01T15:14:14.809Z END run=56881f75791e elapsed_ms=17762 output_lines=48 retained=7 omitted=41 ===
+
+=== 2026-12-01T15:21:41.519Z PYTHON run=b46f801c9682 ===
+cwd: /home/user/ppt-master/skills/ppt-master
+argv: ["/usr/local/bin/python3", "scripts/image_gen.py", "--manifest", "/home/user/ppt-master/projects/russian_tea_ppt169_20261124/images/image_prompts.json"]
+stderr:
+  Warning: /home/user/ppt-master/projects/russian_tea_ppt169_20261124/images/image_prompts.json: legacy manifest compatibility: 18 item(s) missing page_role (resolved as local)
+stdout:
+    [OK] Chunk #1 received (2.7MB, 15.1s)
+=== 2026-12-01T15:21:59.548Z END run=b46f801c9682 elapsed_ms=18029 output_lines=18 retained=2 omitted=16 ===
+
+=== 2026-12-01T15:22:13.045Z PYTHON run=8756f5f4087b ===
+cwd: /home/user/ppt-master/projects/russian_tea_ppt169_20261124
+argv: ["/usr/local/bin/python3", "/home/user/ppt-master/skills/ppt-master/scripts/project_manager.py", "validate", "/home/user/ppt-master/projects/russian_tea_ppt169_20261124"]
+stdout:
+  [OK] Project structure is complete.
+=== 2026-12-01T15:22:13.783Z END run=8756f5f4087b elapsed_ms=737 output_lines=3 retained=1 omitted=2 ===
+
+=== 2026-12-01T15:22:45.766Z PYTHON run=595cdba40e1d ===
+cwd: /home/user/ppt-master/skills/ppt-master
+argv: ["/usr/local/bin/python3", "scripts/svg_quality_checker.py", "/home/user/ppt-master/projects/russian_tea_ppt169_20261124", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_cover.svg - Passed (with warnings)
+     [WARN] Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif
+  [WARN] 02_contents.svg - Passed (with warnings)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (3 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): agenda:font-size None -> '40'; g[9]:font-size '40' -> None; g[15]:font-size '40' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+  [SUMMARY] Check Summary
+  Total files: 10
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 10 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 13       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 10 | text: 56 | images: 10 | icons: 0
+    Geometry: SVG elements 33 | native presets 2 | page-frame elements 0 | marker uses 0
+  [REPORT] JSON quality report exported: /home/user/ppt-master/projects/russian_tea_ppt169_20261124/validation/svg_quality_report.json
+=== 2026-12-01T15:22:48.857Z END run=595cdba40e1d elapsed_ms=3091 output_lines=67 retained=18 omitted=49 ===
+
+=== 2026-12-01T15:22:57.438Z PYTHON run=86c7654d0fd4 ===
+cwd: /home/user/ppt-master/skills/ppt-master
+argv: ["/usr/local/bin/python3", "scripts/total_md_split.py", "/home/user/ppt-master/projects/russian_tea_ppt169_20261124"]
+stdout:
+  [OK] SVG files and notes have one-to-one correspondence
+  [Done] Successfully generated 10/10 file(s)
+  [Done] Notes splitting complete
+=== 2026-12-01T15:22:57.445Z END run=86c7654d0fd4 elapsed_ms=6 output_lines=19 retained=3 omitted=16 ===
+
+=== 2026-12-01T15:22:57.600Z PYTHON run=647854ead1f5 ===
+cwd: /home/user/ppt-master/skills/ppt-master
+argv: ["/usr/local/bin/python3", "scripts/finalize_svg.py", "/home/user/ppt-master/projects/russian_tea_ppt169_20261124"]
+stdout:
+  [OK] Done!
+=== 2026-12-01T15:24:11.805Z END run=647854ead1f5 elapsed_ms=74205 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-01T15:24:11.970Z PYTHON run=6e511db8ab93 ===
+cwd: /home/user/ppt-master/skills/ppt-master
+argv: ["/usr/local/bin/python3", "scripts/svg_to_pptx.py", "/home/user/ppt-master/projects/russian_tea_ppt169_20261124", "--image-sizing", "display", "--image-max-dimension", "1600", "-t", "fade", "-a", "entrance_fade", "--animation-trigger", "after-previous"]
+stdout:
+  [Done] Saved: /home/user/ppt-master/projects/russian_tea_ppt169_20261124/exports/russian_tea_20261201_152413.pptx
+    [POSTFLIGHT] status=passed-with-warnings quality_gate=passed slides=10 warning_categories=2
+    [POSTFLIGHT][WARNING] quality_introduced_warnings=13
+    [POSTFLIGHT][WARNING] unsafe_exported_font_faces=2
+    [PPTX] /home/user/ppt-master/projects/russian_tea_ppt169_20261124/exports/russian_tea_20261201_152413.pptx
+    [REPORT] /home/user/ppt-master/projects/russian_tea_ppt169_20261124/validation/russian_tea_20261201_152413.report.json
+=== 2026-12-01T15:24:31.363Z END run=6e511db8ab93 elapsed_ms=19393 output_lines=49 retained=6 omitted=43 ===

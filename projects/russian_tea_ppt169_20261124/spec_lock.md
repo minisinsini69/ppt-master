@@ -65,9 +65,7 @@
 - P07: breathing
 - P08: anchor
 - P09: anchor
-
-## page_visualizations
-- P04: table/record_table
+- P10: anchor
 
 ## images
 - s00_cover: images/s00_cover.png | source=ai | crop=adaptive
@@ -77,6 +75,7 @@
 - s04_hospitality: images/s04_hospitality.png | source=ai | crop=adaptive
 - s05_cups: images/s05_cups.png | source=ai | crop=adaptive
 - bg_cherry: images/bg_cherry.png | source=ai | crop=adaptive
+- s_qna: images/s_qna.png | source=ai | crop=adaptive
 - p09_thanks: images/p09_thanks.png | source=ai | crop=adaptive
 
 ## pptx_structure

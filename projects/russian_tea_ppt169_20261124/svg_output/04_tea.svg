@@ -7,61 +7,19 @@
     <line x1="174" y1="320" x2="274" y2="320" stroke="#C79A3B" stroke-width="2"/>
   </g>
 
-  <g id="tea-habits" data-pptx-bounds="170 346 420 248" data-pptx-replace-with="table" data-pptx-fallback-sha256="ba92b5df1f2c189116e371a7f6fb109b18f39f155b072ba7e15477b8ff566508">
-    <metadata type="application/json">
-      {
-        "schema": "ppt-master.semantic-table.v2",
-        "name": "tea-habits",
-        "x": 170, "y": 346, "width": 420, "height": 248,
-        "strict_grid": true,
-        "column_widths": [130, 290],
-        "row_heights": [56, 64, 64, 64],
-        "style": {
-          "font_family": "Gowun Batang",
-          "font_size": 32,
-          "header_font_size": 28,
-          "header_fill": "#8E1B24",
-          "header_text": "#FFFDF8",
-          "body_fill": "#FFFDF8",
-          "body_text": "#6E5E54",
-          "border_color": "#E2D3B8",
-          "border_width": 1,
-          "padding": {"left": 14, "right": 14, "top": 4, "bottom": 4},
-          "valign": "middle"
-        },
-        "columns": [
-          {"text": "언제", "bold": true, "align": "l"},
-          {"text": "무엇을", "bold": true, "align": "l"}
-        ],
-        "rows": [
-          [{"text": "아침", "bold": true, "color": "#8E1B24", "fill": "#FFFDF8"}, {"text": "커피", "bold": true, "fill": "#FFFDF8"}],
-          [{"text": "식사 후", "bold": true, "color": "#8E1B24", "fill": "#F3E7D3"}, {"text": "홍차", "bold": true, "color": "#8E1B24", "fill": "#F3E7D3"}],
-          [{"text": "함께", "bold": true, "color": "#8E1B24", "fill": "#FFFDF8"}, {"text": "레몬 · 꿀 · 잼", "bold": true, "fill": "#FFFDF8"}]
-        ]
-      }
-    </metadata>
-    <rect x="170" y="346" width="420" height="56" fill="#8E1B24"/>
-    <rect x="170" y="402" width="420" height="64" fill="#FFFDF8"/>
-    <rect x="170" y="466" width="420" height="64" fill="#F3E7D3"/>
-    <rect x="170" y="530" width="420" height="64" fill="#FFFDF8"/>
-    <rect x="170" y="346" width="420" height="248" fill="none" stroke="#E2D3B8" stroke-width="1"/>
-    <g stroke="#E2D3B8" stroke-width="1">
-      <line x1="300" y1="346" x2="300" y2="594"/>
-      <line x1="170" y1="402" x2="590" y2="402"/>
-      <line x1="170" y1="466" x2="590" y2="466"/>
-      <line x1="170" y1="530" x2="590" y2="530"/>
+  <g id="tea-habits" data-pptx-bounds="156 340 464 262">
+    <rect x="160" y="346" width="456" height="250" rx="18" fill="#FFFDF8" fill-opacity="0.88" stroke="#C79A3B" stroke-width="1.5"/>
+    <g font-size="34" font-weight="bold">
+      <text x="190" y="410" fill="#8E1B24">아침</text>
+      <text x="330" y="410" fill="#6E5E54">커피</text>
+      <text x="190" y="488" fill="#8E1B24">식사 후</text>
+      <text x="330" y="488" fill="#8E1B24">홍차</text>
+      <text x="190" y="566" fill="#8E1B24">함께</text>
+      <text x="330" y="566" fill="#6E5E54">레몬 · 꿀 · 잼</text>
     </g>
-    <g font-size="28" font-weight="bold" fill="#FFFDF8">
-      <text x="184" y="384">언제</text>
-      <text x="314" y="384">무엇을</text>
-    </g>
-    <g font-size="32" font-weight="bold" fill="#6E5E54">
-      <text x="184" y="445" fill="#8E1B24">아침</text>
-      <text x="314" y="445">커피</text>
-      <text x="184" y="509" fill="#8E1B24">식사 후</text>
-      <text x="314" y="509" fill="#8E1B24">홍차</text>
-      <text x="184" y="573" fill="#8E1B24">함께</text>
-      <text x="314" y="573">레몬 · 꿀 · 잼</text>
+    <g stroke="#C79A3B" stroke-width="1" stroke-opacity="0.6">
+      <line x1="190" y1="440" x2="586" y2="440"/>
+      <line x1="190" y1="518" x2="586" y2="518"/>
     </g>
   </g>
 

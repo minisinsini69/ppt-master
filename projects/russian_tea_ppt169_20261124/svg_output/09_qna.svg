@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Gowun Batang, serif" data-pptx-page-role="ending">
+  <image id="bg" data-pptx-role="background" href="../images/s_qna.png" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
+
+  <g id="qna" data-pptx-bounds="160 180 560 360">
+    <text x="176" y="320" font-family="Times New Roman, serif" font-size="104" font-weight="bold" fill="#8E1B24">Q&amp;A</text>
+    <line x1="180" y1="356" x2="280" y2="356" stroke="#C79A3B" stroke-width="2"/>
+    <circle cx="294" cy="356" r="5" fill="#C79A3B"/>
+    <text x="180" y="430" font-size="56" font-weight="bold" fill="#8E1B24">질문 있으신가요?</text>
+    <text x="182" y="490" font-family="Georgia, serif" font-size="24" letter-spacing="3" fill="#C79A3B">ВОПРОСЫ?</text>
+  </g>
+</svg>
