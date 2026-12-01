@@ -68,15 +68,15 @@
 - P10: anchor
 
 ## images
-- s00_cover: images/s00_cover.png | source=ai | crop=adaptive
-- s01_history: images/s01_history.png | source=ai | crop=adaptive
-- s02_tea: images/s02_tea.png | source=ai | crop=adaptive
-- s03_samovar: images/s03_samovar.png | source=ai | crop=adaptive
-- s04_hospitality: images/s04_hospitality.png | source=ai | crop=adaptive
-- s05_cups: images/s05_cups.png | source=ai | crop=adaptive
-- bg_cherry: images/bg_cherry.png | source=ai | crop=adaptive
-- s_qna: images/s_qna.png | source=ai | crop=adaptive
-- p09_thanks: images/p09_thanks.png | source=ai | crop=adaptive
+- s00_cover: images/s00_cover_hq.jpg | source=ai | crop=adaptive
+- s01_history: images/s01_history_hq.jpg | source=ai | crop=adaptive
+- s02_tea: images/s02_tea_hq.jpg | source=ai | crop=adaptive
+- s03_samovar: images/s03_samovar_hq.jpg | source=ai | crop=adaptive
+- s04_hospitality: images/s04_hospitality_hq.jpg | source=ai | crop=adaptive
+- s05_cups: images/s05_cups_hq.jpg | source=ai | crop=adaptive
+- bg_cherry: images/bg_cherry_hq.jpg | source=ai | crop=adaptive
+- s_qna: images/s_qna_hq.jpg | source=ai | crop=adaptive
+- p09_thanks: images/p09_thanks_hq.jpg | source=ai | crop=adaptive
 
 ## pptx_structure
 - mode: flat

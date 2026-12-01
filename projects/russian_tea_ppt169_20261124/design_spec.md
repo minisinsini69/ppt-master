@@ -122,15 +122,24 @@
 
 | Filename | Dimensions | Ratio | Purpose | Type | Image pattern | Crop Policy | Acquire Via | Status | Reference | text_policy | page_role |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| s00_cover.png | 2752x1536 | 16:9 | Cover scene background | Background | Full-bleed image as canvas with native text in its empty zone | adaptive | ai | Generated | Samovar still life on a shawl, text zone left | none | hero_page |
-| s01_history.png | 2752x1536 | 16:9 | Section 01 scene background | Background | Full-bleed image as canvas with native text in its empty zone | adaptive | ai | Generated | Tea caravan across the steppe, text zone left | none | hero_page |
-| s02_tea.png | 2752x1536 | 16:9 | Section 02 scene background | Background | Full-bleed image as canvas with native text in its empty zone | adaptive | ai | Generated | Tea glass, jam, honey on lace, text zone left | none | hero_page |
-| s03_samovar.png | 2752x1536 | 16:9 | Section 03 scene background | Background | Full-bleed image as canvas with native text in its empty zone | adaptive | ai | Generated | Tall Tula samovar right, text and video zone left | none | hero_page |
-| s04_hospitality.png | 2752x1536 | 16:9 | Section 04 scene background | Background | Full-bleed image as canvas with native text in its empty zone | adaptive | ai | Generated | Family tea party, text zone left | none | hero_page |
-| s_qna.png | 2752x1536 | 16:9 | Q&A scene background | Background | Full-bleed image as canvas with native text in its empty zone | adaptive | ai | Generated | Rose teapot pouring tea into a cup, text zone left | none | hero_page |
-| s05_cups.png | 2752x1536 | 16:9 | Section 05 scene background | Background | Full-bleed image as canvas with native text in its empty zone | adaptive | ai | Generated | Row of tea vessels along the bottom, text zone top | none | hero_page |
-| bg_cherry.png | 2752x1536 | 16:9 | Contents and conclusion field | Background | Full-bleed image as canvas with native text in its empty zone | adaptive | ai | Generated | Deep cherry field with shawl border | none | hero_page |
-| p09_thanks.png | 2752x1536 | 16:9 | Thank-you background | Background | Full-bleed image as canvas with native text in its empty zone | adaptive | ai | Generated | Cream paper, shawl corners, steaming cup | none | hero_page |
+| s00_cover.png | 2752x1536 | 16:9 | Cover scene background | Source | Unplaced canonical source | adaptive | ai | Generated | Samovar still life on a shawl, text zone left | none | hero_page |
+| s00_cover_hq.jpg | 2752x1536 | 16:9 | Cover scene background | Background | Full-bleed image as canvas with native text in its empty zone | adaptive | ai | Generated | Derived from s00_cover.png; treatment=fit 2752x1536 high-quality JPEG for delivery | none | hero_page |
+| s01_history.png | 2752x1536 | 16:9 | Section 01 scene background | Source | Unplaced canonical source | adaptive | ai | Generated | Tea caravan across the steppe, text zone left | none | hero_page |
+| s01_history_hq.jpg | 2752x1536 | 16:9 | Section 01 scene background | Background | Full-bleed image as canvas with native text in its empty zone | adaptive | ai | Generated | Derived from s01_history.png; treatment=fit 2752x1536 high-quality JPEG for delivery | none | hero_page |
+| s02_tea.png | 2752x1536 | 16:9 | Section 02 scene background | Source | Unplaced canonical source | adaptive | ai | Generated | Tea glass, jam, honey on lace, text zone left | none | hero_page |
+| s02_tea_hq.jpg | 2752x1536 | 16:9 | Section 02 scene background | Background | Full-bleed image as canvas with native text in its empty zone | adaptive | ai | Generated | Derived from s02_tea.png; treatment=fit 2752x1536 high-quality JPEG for delivery | none | hero_page |
+| s03_samovar.png | 2752x1536 | 16:9 | Section 03 scene background | Source | Unplaced canonical source | adaptive | ai | Generated | Tall Tula samovar right, text and video zone left | none | hero_page |
+| s03_samovar_hq.jpg | 2752x1536 | 16:9 | Section 03 scene background | Background | Full-bleed image as canvas with native text in its empty zone | adaptive | ai | Generated | Derived from s03_samovar.png; treatment=fit 2752x1536 high-quality JPEG for delivery | none | hero_page |
+| s04_hospitality.png | 2752x1536 | 16:9 | Section 04 scene background | Source | Unplaced canonical source | adaptive | ai | Generated | Family tea party, text zone left | none | hero_page |
+| s04_hospitality_hq.jpg | 2752x1536 | 16:9 | Section 04 scene background | Background | Full-bleed image as canvas with native text in its empty zone | adaptive | ai | Generated | Derived from s04_hospitality.png; treatment=fit 2752x1536 high-quality JPEG for delivery | none | hero_page |
+| s_qna.png | 2752x1536 | 16:9 | Q&A scene background | Source | Unplaced canonical source | adaptive | ai | Generated | Rose teapot pouring tea into a cup, text zone left | none | hero_page |
+| s_qna_hq.jpg | 2752x1536 | 16:9 | Q&A scene background | Background | Full-bleed image as canvas with native text in its empty zone | adaptive | ai | Generated | Derived from s_qna.png; treatment=fit 2752x1536 high-quality JPEG for delivery | none | hero_page |
+| s05_cups.png | 2752x1536 | 16:9 | Section 05 scene background | Source | Unplaced canonical source | adaptive | ai | Generated | Row of tea vessels along the bottom, text zone top | none | hero_page |
+| s05_cups_hq.jpg | 2752x1536 | 16:9 | Section 05 scene background | Background | Full-bleed image as canvas with native text in its empty zone | adaptive | ai | Generated | Derived from s05_cups.png; treatment=fit 2752x1536 high-quality JPEG for delivery | none | hero_page |
+| bg_cherry.png | 2752x1536 | 16:9 | Contents and conclusion field | Source | Unplaced canonical source | adaptive | ai | Generated | Deep cherry field with shawl border | none | hero_page |
+| bg_cherry_hq.jpg | 2752x1536 | 16:9 | Contents and conclusion field | Background | Full-bleed image as canvas with native text in its empty zone | adaptive | ai | Generated | Derived from bg_cherry.png; treatment=fit 2752x1536 high-quality JPEG for delivery | none | hero_page |
+| p09_thanks.png | 2752x1536 | 16:9 | Thank-you background | Source | Unplaced canonical source | adaptive | ai | Generated | Cream paper, shawl corners, steaming cup | none | hero_page |
+| p09_thanks_hq.jpg | 2752x1536 | 16:9 | Thank-you background | Background | Full-bleed image as canvas with native text in its empty zone | adaptive | ai | Generated | Derived from p09_thanks.png; treatment=fit 2752x1536 high-quality JPEG for delivery | none | hero_page |
 
 ## IX. Content Outline
 

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Gowun Batang, serif" data-pptx-page-role="content">
-  <image id="bg" data-pptx-role="background" href="../images/s02_tea.png" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
+  <image id="bg" data-pptx-role="background" href="../images/s02_tea_hq.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
 
   <g id="header" data-pptx-bounds="160 70 440 260">
     <text x="170" y="170" font-family="Times New Roman, serif" font-size="104" font-weight="bold" fill="#C79A3B">02</text>

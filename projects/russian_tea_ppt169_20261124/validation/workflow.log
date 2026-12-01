@@ -590,3 +590,117 @@ stdout:
     [PPTX] /home/user/ppt-master/projects/russian_tea_ppt169_20261124/exports/russian_tea_20261201_152413.pptx
     [REPORT] /home/user/ppt-master/projects/russian_tea_ppt169_20261124/validation/russian_tea_20261201_152413.report.json
 === 2026-12-01T15:24:31.363Z END run=6e511db8ab93 elapsed_ms=19393 output_lines=49 retained=6 omitted=43 ===
+
+=== 2026-12-01T15:27:17.063Z PYTHON run=73eb0b7c09a9 ===
+cwd: /home/user/ppt-master/skills/ppt-master
+argv: ["/usr/local/bin/python3", "scripts/svg_to_pptx.py", "/home/user/ppt-master/projects/russian_tea_ppt169_20261124", "--no-image-optimize", "-t", "fade", "-a", "entrance_fade", "--animation-trigger", "after-previous"]
+stdout:
+  [Done] Saved: /home/user/ppt-master/projects/russian_tea_ppt169_20261124/exports/russian_tea_20261201_152718.pptx
+    [POSTFLIGHT] status=passed-with-warnings quality_gate=passed slides=10 warning_categories=2
+    [POSTFLIGHT][WARNING] quality_introduced_warnings=13
+    [POSTFLIGHT][WARNING] unsafe_exported_font_faces=2
+    [PPTX] /home/user/ppt-master/projects/russian_tea_ppt169_20261124/exports/russian_tea_20261201_152718.pptx
+    [REPORT] /home/user/ppt-master/projects/russian_tea_ppt169_20261124/validation/russian_tea_20261201_152718.report.json
+=== 2026-12-01T15:27:22.408Z END run=73eb0b7c09a9 elapsed_ms=5344 output_lines=49 retained=6 omitted=43 ===
+
+=== 2026-12-01T15:27:46.952Z PYTHON run=031cca0a05c6 ===
+cwd: /home/user/ppt-master/skills/ppt-master
+argv: ["/usr/local/bin/python3", "scripts/image_treat.py", "/home/user/ppt-master/projects/russian_tea_ppt169_20261124", "s00_cover.png", "--output", "s00_cover_hq.jpg", "--fit", "2752x1536"]
+=== 2026-12-01T15:27:47.205Z END run=031cca0a05c6 elapsed_ms=252 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-01T15:27:47.370Z PYTHON run=8b89519d345c ===
+cwd: /home/user/ppt-master/skills/ppt-master
+argv: ["/usr/local/bin/python3", "scripts/image_treat.py", "/home/user/ppt-master/projects/russian_tea_ppt169_20261124", "s01_history.png", "--output", "s01_history_hq.jpg", "--fit", "2752x1536"]
+=== 2026-12-01T15:27:47.626Z END run=8b89519d345c elapsed_ms=255 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-01T15:27:47.806Z PYTHON run=e23c0ad92bf4 ===
+cwd: /home/user/ppt-master/skills/ppt-master
+argv: ["/usr/local/bin/python3", "scripts/image_treat.py", "/home/user/ppt-master/projects/russian_tea_ppt169_20261124", "s02_tea.png", "--output", "s02_tea_hq.jpg", "--fit", "2752x1536"]
+=== 2026-12-01T15:27:48.099Z END run=e23c0ad92bf4 elapsed_ms=292 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-01T15:27:48.245Z PYTHON run=9a51e8ddc79b ===
+cwd: /home/user/ppt-master/skills/ppt-master
+argv: ["/usr/local/bin/python3", "scripts/image_treat.py", "/home/user/ppt-master/projects/russian_tea_ppt169_20261124", "s03_samovar.png", "--output", "s03_samovar_hq.jpg", "--fit", "2752x1536"]
+=== 2026-12-01T15:27:48.503Z END run=9a51e8ddc79b elapsed_ms=258 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-01T15:27:48.682Z PYTHON run=6103dad50394 ===
+cwd: /home/user/ppt-master/skills/ppt-master
+argv: ["/usr/local/bin/python3", "scripts/image_treat.py", "/home/user/ppt-master/projects/russian_tea_ppt169_20261124", "s04_hospitality.png", "--output", "s04_hospitality_hq.jpg", "--fit", "2752x1536"]
+=== 2026-12-01T15:27:48.983Z END run=6103dad50394 elapsed_ms=300 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-01T15:27:49.168Z PYTHON run=c87b08d8605b ===
+cwd: /home/user/ppt-master/skills/ppt-master
+argv: ["/usr/local/bin/python3", "scripts/image_treat.py", "/home/user/ppt-master/projects/russian_tea_ppt169_20261124", "s05_cups.png", "--output", "s05_cups_hq.jpg", "--fit", "2752x1536"]
+=== 2026-12-01T15:27:49.441Z END run=c87b08d8605b elapsed_ms=273 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-01T15:27:49.638Z PYTHON run=57dbb2dd3835 ===
+cwd: /home/user/ppt-master/skills/ppt-master
+argv: ["/usr/local/bin/python3", "scripts/image_treat.py", "/home/user/ppt-master/projects/russian_tea_ppt169_20261124", "bg_cherry.png", "--output", "bg_cherry_hq.jpg", "--fit", "2752x1536"]
+=== 2026-12-01T15:27:49.958Z END run=57dbb2dd3835 elapsed_ms=320 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-01T15:27:50.101Z PYTHON run=552710c791b0 ===
+cwd: /home/user/ppt-master/skills/ppt-master
+argv: ["/usr/local/bin/python3", "scripts/image_treat.py", "/home/user/ppt-master/projects/russian_tea_ppt169_20261124", "s_qna.png", "--output", "s_qna_hq.jpg", "--fit", "2752x1536"]
+=== 2026-12-01T15:27:50.365Z END run=552710c791b0 elapsed_ms=263 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-01T15:27:50.511Z PYTHON run=84f57e49ff10 ===
+cwd: /home/user/ppt-master/skills/ppt-master
+argv: ["/usr/local/bin/python3", "scripts/image_treat.py", "/home/user/ppt-master/projects/russian_tea_ppt169_20261124", "p09_thanks.png", "--output", "p09_thanks_hq.jpg", "--fit", "2752x1536"]
+=== 2026-12-01T15:27:50.753Z END run=84f57e49ff10 elapsed_ms=241 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-01T15:28:01.028Z PYTHON run=4d6f31dee33b ===
+cwd: /home/user/ppt-master/skills/ppt-master
+argv: ["/usr/local/bin/python3", "scripts/project_manager.py", "validate", "/home/user/ppt-master/projects/russian_tea_ppt169_20261124"]
+stdout:
+  [OK] Project structure is complete.
+=== 2026-12-01T15:28:01.694Z END run=4d6f31dee33b elapsed_ms=665 output_lines=3 retained=1 omitted=2 ===
+
+=== 2026-12-01T15:28:01.894Z PYTHON run=e0dc85459d46 ===
+cwd: /home/user/ppt-master/skills/ppt-master
+argv: ["/usr/local/bin/python3", "scripts/analyze_images.py", "/home/user/ppt-master/projects/russian_tea_ppt169_20261124/images"]
+stdout:
+  [REPORT] Image analysis CSV: /home/user/ppt-master/projects/russian_tea_ppt169_20261124/analysis/image_analysis.csv
+=== 2026-12-01T15:28:05.410Z END run=e0dc85459d46 elapsed_ms=3515 output_lines=53 retained=1 omitted=52 ===
+
+=== 2026-12-01T15:28:05.519Z PYTHON run=dae4c02a0ba2 ===
+cwd: /home/user/ppt-master/skills/ppt-master
+argv: ["/usr/local/bin/python3", "scripts/svg_quality_checker.py", "/home/user/ppt-master/projects/russian_tea_ppt169_20261124", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_cover.svg - Passed (with warnings)
+     [WARN] Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif
+  [WARN] 02_contents.svg - Passed (with warnings)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (3 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): agenda:font-size None -> '40'; g[9]:font-size '40' -> None; g[15]:font-size '40' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+  [SUMMARY] Check Summary
+  Total files: 10
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 10 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 13       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 10 | text: 56 | images: 10 | icons: 0
+    Geometry: SVG elements 33 | native presets 2 | page-frame elements 0 | marker uses 0
+  [REPORT] JSON quality report exported: /home/user/ppt-master/projects/russian_tea_ppt169_20261124/validation/svg_quality_report.json
+=== 2026-12-01T15:28:07.142Z END run=dae4c02a0ba2 elapsed_ms=1623 output_lines=67 retained=18 omitted=49 ===
+
+=== 2026-12-01T15:28:13.867Z PYTHON run=4adf8802dcfb ===
+cwd: /home/user/ppt-master/skills/ppt-master
+argv: ["/usr/local/bin/python3", "scripts/finalize_svg.py", "/home/user/ppt-master/projects/russian_tea_ppt169_20261124"]
+stdout:
+  [OK] Done!
+=== 2026-12-01T15:28:16.593Z END run=4adf8802dcfb elapsed_ms=2726 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-12-01T15:28:16.780Z PYTHON run=eca55bce538c ===
+cwd: /home/user/ppt-master/skills/ppt-master
+argv: ["/usr/local/bin/python3", "scripts/svg_to_pptx.py", "/home/user/ppt-master/projects/russian_tea_ppt169_20261124", "--no-image-optimize", "-t", "fade", "-a", "entrance_fade", "--animation-trigger", "after-previous"]
+stdout:
+  [Done] Saved: /home/user/ppt-master/projects/russian_tea_ppt169_20261124/exports/russian_tea_20261201_152817.pptx
+    [POSTFLIGHT] status=passed-with-warnings quality_gate=passed slides=10 warning_categories=2
+    [POSTFLIGHT][WARNING] quality_introduced_warnings=13
+    [POSTFLIGHT][WARNING] unsafe_exported_font_faces=2
+    [PPTX] /home/user/ppt-master/projects/russian_tea_ppt169_20261124/exports/russian_tea_20261201_152817.pptx
+    [REPORT] /home/user/ppt-master/projects/russian_tea_ppt169_20261124/validation/russian_tea_20261201_152817.report.json
+=== 2026-12-01T15:28:19.335Z END run=eca55bce538c elapsed_ms=2555 output_lines=49 retained=6 omitted=43 ===

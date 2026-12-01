@@ -4,48 +4,48 @@
   "target": "/home/user/ppt-master/projects/russian_tea_ppt169_20261124",
   "source_fingerprint": {
     "algorithm": "sha256",
-    "digest": "59c1d1d8dc0d2b224e12d160b0addc80d5ccffca9c6b8e3aa99cd47058372c63",
+    "digest": "924e1ba5698eee8bac3787f6bddb041491cba046518f640f3ed97fd93843d261",
     "file_count": 10,
     "files": [
       {
         "file": "01_cover.svg",
-        "sha256": "c53697d1e97dca99b47fbc273642de04a123fd42b7e8cf421f65ba0abe1d0a8a"
+        "sha256": "4533b1effdd3d858fcc5b03cd938754b3a167ec37520aa7b60fba27470cbd8d3"
       },
       {
         "file": "02_contents.svg",
-        "sha256": "972b256fb9f8b80da5c681f4af630ba6375d1ba1bb23bce4af1607740b837f9e"
+        "sha256": "095f30c03fe3bd4034514b8d35b9b0971f0d5877c4199a68ad80c63d499d3540"
       },
       {
         "file": "03_history.svg",
-        "sha256": "d71d01ccb26859e30a2f43603f1a94a230a93999405fcb9dffd597c22cc9be93"
+        "sha256": "e4730fdf83c6cbe199594c9ab3bf8540d9549612eb026ee9c33d2e14e00243a9"
       },
       {
         "file": "04_tea.svg",
-        "sha256": "49b78f109fc15324fc7dd36d6ecaea93955e12ea88af29793e7e21ca2bbcce7f"
+        "sha256": "1e9152500811a4f0c3b75d0081954c2605009ef89a3f4b245af5a33e5a960f5f"
       },
       {
         "file": "05_samovar.svg",
-        "sha256": "c767d9254e353acc972505e9f3604faa7084267835172c10f296db269a43fd2f"
+        "sha256": "935c7a2ace2bf173ea26c90d80117c209e30dc1b86e8353d7f00089a1544103a"
       },
       {
         "file": "06_hospitality.svg",
-        "sha256": "1d33719604c47dfa7c7fa24ef8e5a86508f8ca492ae91a84401a986ab27b49df"
+        "sha256": "8a55b8c8df500f1f249d63891a615c606477b33b179cf46eb8d94287e5bf9398"
       },
       {
         "file": "07_ussr.svg",
-        "sha256": "49c9e0f97c39e59724b1844c47d66fbefc85faddb930a6f9b7af042d500dfceb"
+        "sha256": "0016b3e2965be5c3af87ae004beaa5a212acced89d33d69cf6250c1cb232d0f0"
       },
       {
         "file": "08_conclusion.svg",
-        "sha256": "f87a83f470634ff2f3a5b8a33b28767115295acfdeed3a5352636ef64f1e075f"
+        "sha256": "252276998a8f4e3db155a6ee9144ede6c35ff1335380e540317074eeba9a415a"
       },
       {
         "file": "09_qna.svg",
-        "sha256": "e954fe375de953102e8bb357e90f25d920f0dfbbfdf0f3a444ee131b26fbc212"
+        "sha256": "55908ae7c119270da9831d5b94b052183f31c8166d23e12697f856ffc7669531"
       },
       {
         "file": "10_thanks.svg",
-        "sha256": "dee619aec31df8628881493effcbb9b6dad764a9a309ee0b3720b8f79ffc63f3"
+        "sha256": "3f252cacf83ef757bf0994b12c034296b1472a4abf101c63dc5e4b8e9cc471fa"
       }
     ]
   },
@@ -224,7 +224,7 @@
           "images": {
             "placements": 1,
             "files": [
-              "s00_cover.png"
+              "s00_cover_hq.jpg"
             ],
             "max_frame_share": 1.0
           },
@@ -270,7 +270,7 @@
         "tspan_elements": 1
       },
       "passed": true,
-      "source_sha256": "c53697d1e97dca99b47fbc273642de04a123fd42b7e8cf421f65ba0abe1d0a8a"
+      "source_sha256": "4533b1effdd3d858fcc5b03cd938754b3a167ec37520aa7b60fba27470cbd8d3"
     },
     {
       "file": "02_contents.svg",
@@ -288,7 +288,7 @@
           "images": {
             "placements": 1,
             "files": [
-              "bg_cherry.png"
+              "bg_cherry_hq.jpg"
             ],
             "max_frame_share": 1.0
           },
@@ -339,7 +339,7 @@
         }
       },
       "passed": true,
-      "source_sha256": "972b256fb9f8b80da5c681f4af630ba6375d1ba1bb23bce4af1607740b837f9e"
+      "source_sha256": "095f30c03fe3bd4034514b8d35b9b0971f0d5877c4199a68ad80c63d499d3540"
     },
     {
       "file": "03_history.svg",
@@ -356,7 +356,7 @@
           "images": {
             "placements": 1,
             "files": [
-              "s01_history.png"
+              "s01_history_hq.jpg"
             ],
             "max_frame_share": 1.0
           },
@@ -407,7 +407,7 @@
         }
       },
       "passed": true,
-      "source_sha256": "d71d01ccb26859e30a2f43603f1a94a230a93999405fcb9dffd597c22cc9be93"
+      "source_sha256": "e4730fdf83c6cbe199594c9ab3bf8540d9549612eb026ee9c33d2e14e00243a9"
     },
     {
       "file": "04_tea.svg",
@@ -424,7 +424,7 @@
           "images": {
             "placements": 1,
             "files": [
-              "s02_tea.png"
+              "s02_tea_hq.jpg"
             ],
             "max_frame_share": 1.0
           },
@@ -475,7 +475,7 @@
         }
       },
       "passed": true,
-      "source_sha256": "49b78f109fc15324fc7dd36d6ecaea93955e12ea88af29793e7e21ca2bbcce7f"
+      "source_sha256": "1e9152500811a4f0c3b75d0081954c2605009ef89a3f4b245af5a33e5a960f5f"
     },
     {
       "file": "05_samovar.svg",
@@ -493,7 +493,7 @@
           "images": {
             "placements": 1,
             "files": [
-              "s03_samovar.png"
+              "s03_samovar_hq.jpg"
             ],
             "max_frame_share": 1.0
           },
@@ -546,7 +546,7 @@
         }
       },
       "passed": true,
-      "source_sha256": "c767d9254e353acc972505e9f3604faa7084267835172c10f296db269a43fd2f"
+      "source_sha256": "935c7a2ace2bf173ea26c90d80117c209e30dc1b86e8353d7f00089a1544103a"
     },
     {
       "file": "06_hospitality.svg",
@@ -563,7 +563,7 @@
           "images": {
             "placements": 1,
             "files": [
-              "s04_hospitality.png"
+              "s04_hospitality_hq.jpg"
             ],
             "max_frame_share": 1.0
           },
@@ -610,7 +610,7 @@
         "tspan_elements": 3
       },
       "passed": true,
-      "source_sha256": "1d33719604c47dfa7c7fa24ef8e5a86508f8ca492ae91a84401a986ab27b49df"
+      "source_sha256": "8a55b8c8df500f1f249d63891a615c606477b33b179cf46eb8d94287e5bf9398"
     },
     {
       "file": "07_ussr.svg",
@@ -628,7 +628,7 @@
           "images": {
             "placements": 1,
             "files": [
-              "s05_cups.png"
+              "s05_cups_hq.jpg"
             ],
             "max_frame_share": 1.0
           },
@@ -674,7 +674,7 @@
         "tspan_elements": 0
       },
       "passed": true,
-      "source_sha256": "49c9e0f97c39e59724b1844c47d66fbefc85faddb930a6f9b7af042d500dfceb"
+      "source_sha256": "0016b3e2965be5c3af87ae004beaa5a212acced89d33d69cf6250c1cb232d0f0"
     },
     {
       "file": "08_conclusion.svg",
@@ -691,7 +691,7 @@
           "images": {
             "placements": 1,
             "files": [
-              "bg_cherry.png"
+              "bg_cherry_hq.jpg"
             ],
             "max_frame_share": 1.0
           },
@@ -744,7 +744,7 @@
         }
       },
       "passed": true,
-      "source_sha256": "f87a83f470634ff2f3a5b8a33b28767115295acfdeed3a5352636ef64f1e075f"
+      "source_sha256": "252276998a8f4e3db155a6ee9144ede6c35ff1335380e540317074eeba9a415a"
     },
     {
       "file": "09_qna.svg",
@@ -761,7 +761,7 @@
           "images": {
             "placements": 1,
             "files": [
-              "s_qna.png"
+              "s_qna_hq.jpg"
             ],
             "max_frame_share": 1.0
           },
@@ -808,7 +808,7 @@
         "tspan_elements": 0
       },
       "passed": true,
-      "source_sha256": "e954fe375de953102e8bb357e90f25d920f0dfbbfdf0f3a444ee131b26fbc212"
+      "source_sha256": "55908ae7c119270da9831d5b94b052183f31c8166d23e12697f856ffc7669531"
     },
     {
       "file": "10_thanks.svg",
@@ -825,7 +825,7 @@
           "images": {
             "placements": 1,
             "files": [
-              "p09_thanks.png"
+              "p09_thanks_hq.jpg"
             ],
             "max_frame_share": 1.0
           },
@@ -871,7 +871,7 @@
         "tspan_elements": 0
       },
       "passed": true,
-      "source_sha256": "dee619aec31df8628881493effcbb9b6dad764a9a309ee0b3720b8f79ffc63f3"
+      "source_sha256": "3f252cacf83ef757bf0994b12c034296b1472a4abf101c63dc5e4b8e9cc471fa"
     }
   ]
 }

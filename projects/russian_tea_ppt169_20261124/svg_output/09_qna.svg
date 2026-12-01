@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Gowun Batang, serif" data-pptx-page-role="ending">
-  <image id="bg" data-pptx-role="background" href="../images/s_qna.png" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
+  <image id="bg" data-pptx-role="background" href="../images/s_qna_hq.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
 
   <g id="qna" data-pptx-bounds="160 180 560 360">
     <text x="176" y="320" font-family="Times New Roman, serif" font-size="104" font-weight="bold" fill="#8E1B24">Q&amp;A</text>

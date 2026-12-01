@@ -1,0 +1,281 @@
+{
+  "schema": "ppt-master.pptx-postflight-report.v1",
+  "status": "passed-with-warnings",
+  "output": {
+    "path": "/home/user/ppt-master/projects/russian_tea_ppt169_20261124/exports/russian_tea_20261201_152817.pptx",
+    "bytes": 7966214
+  },
+  "source": {
+    "svg_slide_count": 10,
+    "layout_definition_count": 0,
+    "fingerprint": {
+      "algorithm": "sha256",
+      "digest": "924e1ba5698eee8bac3787f6bddb041491cba046518f640f3ed97fd93843d261",
+      "file_count": 10,
+      "files": [
+        {
+          "file": "01_cover.svg",
+          "sha256": "4533b1effdd3d858fcc5b03cd938754b3a167ec37520aa7b60fba27470cbd8d3"
+        },
+        {
+          "file": "02_contents.svg",
+          "sha256": "095f30c03fe3bd4034514b8d35b9b0971f0d5877c4199a68ad80c63d499d3540"
+        },
+        {
+          "file": "03_history.svg",
+          "sha256": "e4730fdf83c6cbe199594c9ab3bf8540d9549612eb026ee9c33d2e14e00243a9"
+        },
+        {
+          "file": "04_tea.svg",
+          "sha256": "1e9152500811a4f0c3b75d0081954c2605009ef89a3f4b245af5a33e5a960f5f"
+        },
+        {
+          "file": "05_samovar.svg",
+          "sha256": "935c7a2ace2bf173ea26c90d80117c209e30dc1b86e8353d7f00089a1544103a"
+        },
+        {
+          "file": "06_hospitality.svg",
+          "sha256": "8a55b8c8df500f1f249d63891a615c606477b33b179cf46eb8d94287e5bf9398"
+        },
+        {
+          "file": "07_ussr.svg",
+          "sha256": "0016b3e2965be5c3af87ae004beaa5a212acced89d33d69cf6250c1cb232d0f0"
+        },
+        {
+          "file": "08_conclusion.svg",
+          "sha256": "252276998a8f4e3db155a6ee9144ede6c35ff1335380e540317074eeba9a415a"
+        },
+        {
+          "file": "09_qna.svg",
+          "sha256": "55908ae7c119270da9831d5b94b052183f31c8166d23e12697f856ffc7669531"
+        },
+        {
+          "file": "10_thanks.svg",
+          "sha256": "3f252cacf83ef757bf0994b12c034296b1472a4abf101c63dc5e4b8e9cc471fa"
+        }
+      ]
+    },
+    "authoring_roundtrip": null
+  },
+  "package": {
+    "zip_integrity": "passed",
+    "corrupt_member": null,
+    "slides": 10,
+    "notes": 10,
+    "masters": 1,
+    "layouts": 1
+  },
+  "checks": {
+    "zip_integrity": "passed",
+    "slide_count": "passed",
+    "internal_relationships": "enforced-at-build",
+    "structured_package": "not-applicable",
+    "transitions": "enforced-at-build",
+    "animations": "enforced-at-build",
+    "project_svg_contract": "enforced-at-build",
+    "compatibility_normalization": "not-applicable",
+    "authoring_roundtrip": "not-applicable",
+    "quality_gate": "passed",
+    "quality_warnings": "warning",
+    "template_tokens": "passed",
+    "external_images": "passed",
+    "font_portability": "warning"
+  },
+  "quality": {
+    "status": "loaded",
+    "path": "/home/user/ppt-master/projects/russian_tea_ppt169_20261124/validation/svg_quality_report.json",
+    "schema": "ppt-master.svg-quality-report.v1",
+    "stage": "final",
+    "source_match": "passed",
+    "source_fingerprint": {
+      "algorithm": "sha256",
+      "digest": "924e1ba5698eee8bac3787f6bddb041491cba046518f640f3ed97fd93843d261",
+      "file_count": 10,
+      "files": [
+        {
+          "file": "01_cover.svg",
+          "sha256": "4533b1effdd3d858fcc5b03cd938754b3a167ec37520aa7b60fba27470cbd8d3"
+        },
+        {
+          "file": "02_contents.svg",
+          "sha256": "095f30c03fe3bd4034514b8d35b9b0971f0d5877c4199a68ad80c63d499d3540"
+        },
+        {
+          "file": "03_history.svg",
+          "sha256": "e4730fdf83c6cbe199594c9ab3bf8540d9549612eb026ee9c33d2e14e00243a9"
+        },
+        {
+          "file": "04_tea.svg",
+          "sha256": "1e9152500811a4f0c3b75d0081954c2605009ef89a3f4b245af5a33e5a960f5f"
+        },
+        {
+          "file": "05_samovar.svg",
+          "sha256": "935c7a2ace2bf173ea26c90d80117c209e30dc1b86e8353d7f00089a1544103a"
+        },
+        {
+          "file": "06_hospitality.svg",
+          "sha256": "8a55b8c8df500f1f249d63891a615c606477b33b179cf46eb8d94287e5bf9398"
+        },
+        {
+          "file": "07_ussr.svg",
+          "sha256": "0016b3e2965be5c3af87ae004beaa5a212acced89d33d69cf6250c1cb232d0f0"
+        },
+        {
+          "file": "08_conclusion.svg",
+          "sha256": "252276998a8f4e3db155a6ee9144ede6c35ff1335380e540317074eeba9a415a"
+        },
+        {
+          "file": "09_qna.svg",
+          "sha256": "55908ae7c119270da9831d5b94b052183f31c8166d23e12697f856ffc7669531"
+        },
+        {
+          "file": "10_thanks.svg",
+          "sha256": "3f252cacf83ef757bf0994b12c034296b1472a4abf101c63dc5e4b8e9cc471fa"
+        }
+      ]
+    },
+    "summary": {
+      "total": 10,
+      "passed": 0,
+      "warnings": 10,
+      "errors": 0
+    },
+    "categories": {
+      "blocking": {
+        "count": 0,
+        "issues": []
+      },
+      "introduced": {
+        "count": 13,
+        "issues": [
+          {
+            "file": "01_cover.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
+          },
+          {
+            "file": "02_contents.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (3 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): agenda:font-size None -> '40'; g[9]:font-size '40' -> None; g[15]:font-size '40' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "02_contents.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
+          },
+          {
+            "file": "03_history.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
+          },
+          {
+            "file": "04_tea.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
+          },
+          {
+            "file": "05_samovar.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (4 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): samovar-facts:font-weight None -> 'bold'; text[8]:font-weight 'bold' -> None; text[10]:font-weight 'bold' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "05_samovar.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
+          },
+          {
+            "file": "06_hospitality.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
+          },
+          {
+            "file": "07_ussr.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (3 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): shared-message:font-weight None -> 'bold'; text[8]:font-weight 'bold' -> None; text[9]:font-weight 'bold' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "07_ussr.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
+          },
+          {
+            "file": "08_conclusion.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
+          },
+          {
+            "file": "09_qna.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
+          },
+          {
+            "file": "10_thanks.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Gowun Batang): Gowun Batang, serif"
+          }
+        ]
+      },
+      "inherited": {
+        "count": 0,
+        "issues": []
+      },
+      "source-import": {
+        "count": 0,
+        "summary": {
+          "warning_count": 0,
+          "by_code": {}
+        }
+      }
+    }
+  },
+  "resources": {
+    "unresolved_template_tokens": [],
+    "fonts": {
+      "stacks": [
+        "Georgia, serif",
+        "Gowun Batang, serif",
+        "Times New Roman, serif",
+        "VeryBerry, serif"
+      ],
+      "generic_only_stacks": [],
+      "unsafe_exported_faces": [
+        {
+          "stack": "Gowun Batang, serif",
+          "role": "latin",
+          "typeface": "Gowun Batang"
+        },
+        {
+          "stack": "VeryBerry, serif",
+          "role": "latin",
+          "typeface": "VeryBerry"
+        }
+      ]
+    },
+    "images": {
+      "data_uri": 0,
+      "local": 10,
+      "external": 0,
+      "external_references": []
+    }
+  },
+  "export_policy": {
+    "project_svg_contract": "strict",
+    "dangerous_normalization_count": 0
+  },
+  "deck_motion": {
+    "transition": {
+      "effect": "fade",
+      "effect_options": {},
+      "duration": 0.4,
+      "auto_advance": null,
+      "sound": null
+    },
+    "animation": {
+      "effect": "entrance_fade",
+      "effect_request": "entrance_fade",
+      "duration": 0.4,
+      "stagger": 0.5,
+      "trigger": "after-previous"
+    },
+    "cli_overrides": {
+      "transition": true,
+      "transition_duration": false,
+      "auto_advance": false,
+      "transition_sound": false,
+      "animation": true,
+      "animation_duration": false,
+      "animation_stagger": false,
+      "animation_trigger": true
+    },
+    "narration_timings": false
+  },
+  "backup_path": "/home/user/ppt-master/projects/russian_tea_ppt169_20261124/backup/20261201_152817/svg_output",
+  "conversion_trace_path": null
+}

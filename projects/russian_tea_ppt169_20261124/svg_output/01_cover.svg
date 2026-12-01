@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Gowun Batang, serif" data-pptx-page-role="cover">
-  <image id="bg" data-pptx-role="background" href="../images/s00_cover.png" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
+  <image id="bg" data-pptx-role="background" href="../images/s00_cover_hq.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
 
   <g id="cover-title" data-pptx-bounds="100 170 500 430">
     <text x="112" y="214" font-family="Georgia, serif" font-size="24" letter-spacing="2" fill="#C79A3B">ЧАЙНАЯ КУЛЬТУРА РОССИИ</text>
