@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><title>3과 — практика (макет)</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #d9d9d9; font-family: "Noto Sans CJK KR", "Noto Sans", sans-serif; color: #222; }
+.page { width: 794px; height: 1123px; background: #fff; margin: 24px auto; padding: 40px 64px 44px 52px;
+  position: relative; overflow: hidden; display: flex; flex-direction: column; gap: 14px; }
+.topbar { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #222;
+  padding-bottom: 8px; font-size: 12px; color: #666; letter-spacing: .04em; }
+.topbar b { color: #222; font-size: 13px; }
+.pnum { position: absolute; bottom: 16px; right: 64px; font-size: 12px; color: #888; }
+.sect { display: flex; align-items: center; gap: 12px; }
+.sect .chip { background: #222; color: #fff; font-weight: 800; font-size: 15px; padding: 5px 14px; border-radius: 999px; white-space: nowrap; }
+.sect h2 { font-size: 26px; font-weight: 900; }
+.track { position: absolute; right: 0; width: 46px; background: #222; color: #fff; border-radius: 10px 0 0 10px;
+  text-align: center; padding: 8px 0 8px 4px; font-weight: 900; font-size: 20px; line-height: 1; }
+.track small { display: block; font-size: 9px; font-weight: 700; letter-spacing: .08em; color: #bbb; margin-bottom: 4px; }
+.prompt { font-size: 15px; font-weight: 700; background: #f2f2f2; border-radius: 8px; padding: 9px 14px; }
+.ph { border: 2px dashed #999; border-radius: 10px; background: repeating-linear-gradient(45deg,#f7f7f7 0 10px,#efefef 10px 20px);
+  display: flex; flex-direction: column; align-items: center; justify-content: center; color: #666; font-size: 12px; text-align: center; gap: 3px; padding: 6px; }
+.ph b { font-size: 15px; color: #333; }
+.ph.opt { border-color: #c7c7c7; color: #999; background: #fafafa; }
+.ph.opt b { color: #999; }
+.dlg { display: grid; grid-template-columns: 56px 1fr; row-gap: 6px; font-size: 16px; line-height: 1.5; }
+.dlg .n { font-weight: 800; color: #666; }
+.box { background: #f2f2f2; border-radius: 10px; padding: 10px 16px; font-size: 15px; line-height: 1.7; }
+.box .lbl { font-size: 11px; color: #888; letter-spacing: .05em; display: block; }
+.row { display: flex; gap: 14px; align-items: flex-start; }
+.task { display: flex; flex-direction: column; gap: 8px; }
+.task h3 { font-size: 18px; font-weight: 800; display: flex; gap: 8px; align-items: center; }
+.task h3 .l { display: inline-block; min-width: 26px; height: 26px; border-radius: 50%; background: #222; color: #fff;
+  font-size: 14px; text-align: center; line-height: 26px; }
+.task h3 .tag { font-size: 11px; font-weight: 700; background: #888; color: #fff; padding: 2px 8px; border-radius: 4px; }
+ol.q { padding-left: 22px; font-size: 15px; line-height: 1.7; }
+ul.b { padding-left: 18px; font-size: 15px; line-height: 1.7; }
+.read { display: grid; grid-template-columns: 30px 1fr; gap: 10px; align-items: start; }
+.read .num { font-weight: 900; font-size: 18px; background: #e4e4e4; text-align: center; border-radius: 6px; padding: 2px 0; }
+.read .txt { font-size: 14.5px; line-height: 1.65; border: 1px solid #ddd; border-radius: 8px; padding: 8px 12px; }
+.name { text-align: right; font-size: 14px; margin-top: 2px; }
+.name span { display: inline-block; width: 130px; border-bottom: 1px solid #555; }
+.fn { font-size: 11.5px; color: #777; margin-top: auto; }
+.pairs { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 14px; }
+.pic { display: flex; flex-direction: column; gap: 5px; }
+.pic .cap { font-size: 14.5px; text-align: center; }
+.who { font-weight: 900; font-size: 15px; grid-column: 1 / -1; margin-top: 6px; border-bottom: 1px solid #ddd; padding-bottom: 2px; }
+.match { display: grid; grid-template-columns: 1fr 70px 1fr; font-size: 15px; line-height: 1.85; }
+.match .dot { text-align: center; color: #999; }
+.blank { display: inline-block; min-width: 90px; border-bottom: 1px solid #555; }
+.lines div { border-bottom: 1px dashed #bbb; height: 30px; }
+.vocab { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; }
+.vocab .col { background: #f4f4f4; border-radius: 10px; padding: 10px 14px; }
+.vocab h4 { font-size: 18px; font-weight: 900; margin-bottom: 6px; }
+.vocab li { list-style: none; font-size: 15px; line-height: 1.75; }
+.mk { display: inline-block; width: 18px; color: #555; }
+.legend { display: flex; gap: 18px; font-size: 14px; flex-wrap: wrap; }
+.bubble { background: #f2f2f2; border-radius: 14px; padding: 8px 14px; font-size: 15px; font-weight: 700; display: inline-block; }
+.cards { display: flex; flex-wrap: wrap; gap: 8px; }
+.cards span { border: 1px solid #bbb; border-radius: 6px; padding: 4px 12px; font-size: 15px; font-weight: 700; }
+body { background: #2a2238; color: #1d1630; }
+.page { padding: 34px 66px 60px 46px;
+  background:
+    radial-gradient(520px 380px at 88% 6%, rgba(255,255,255,.55), transparent 70%),
+    radial-gradient(460px 420px at 0% 55%, rgba(201,180,255,.55), transparent 70%),
+    radial-gradient(560px 420px at 100% 100%, rgba(255,214,196,.85), transparent 70%),
+    linear-gradient(172deg, #b8a3ec 0%, #cdb9f0 28%, #e6cdea 58%, #f7dcd6 82%, #fbe6d2 100%); }
+.page > * { position: relative; z-index: 1; }
+.page > .track { position: absolute; z-index: 2; }
+.page > .pnum { position: absolute; }
+.gem { position: absolute !important; z-index: 0 !important; transform: rotate(45deg); border-radius: 3px; }
+.gem.g { background: linear-gradient(135deg,#b9ffd8 0%,#2fd07f 35%,#0b7a43 70%,#5df0a6 100%); box-shadow: 0 0 10px rgba(60,230,140,.55); }
+.gem.y { background: linear-gradient(135deg,#fff6d6 0%,#f0c35a 40%,#b4802a 75%,#ffe39a 100%); box-shadow: 0 0 8px rgba(255,210,120,.6); }
+.orb { position: absolute !important; z-index: 0 !important; border-radius: 50%;
+  background: radial-gradient(circle at 32% 28%, rgba(255,255,255,.95), rgba(255,255,255,.25) 30%, rgba(214,190,255,.25) 60%, rgba(255,200,220,.45) 100%);
+  border: 1.5px solid rgba(255,255,255,.75); box-shadow: inset -6px -8px 18px rgba(190,150,255,.35); }
+.topbar { padding: 9px 12px 9px 18px; border-radius: 999px; color: #4b3f66; letter-spacing: .1em; }
+.topbar b { font-size: 16px; font-weight: 900; display:flex; align-items:center; gap:10px; }
+.topbar b::before { content:""; width:18px; height:18px; border-radius:6px; transform: rotate(45deg) scale(.8);
+  background: linear-gradient(135deg,#b9ffd8,#2fd07f 40%,#0b7a43); box-shadow: 0 0 8px rgba(60,230,140,.6); }
+.topbar span { background:#16121f; color:#fff; padding:6px 16px; border-radius:999px; font-weight:700; font-size:12px; }
+.topbar, .prompt, .box, .read .txt, .vocab .col, .imgcard, .bubble, .cards span, .pnum {
+  border: 1.5px solid transparent !important;
+  background:
+    linear-gradient(155deg, rgba(255,255,255,.72), rgba(255,255,255,.38)) padding-box,
+    linear-gradient(135deg, rgba(255,255,255,.95), #f3c6a8 30%, #c8b4ff 60%, #ffffff 85%, #f0c2a0) border-box !important;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.95), inset 0 -10px 24px rgba(255,205,225,.25), 0 8px 22px rgba(95,70,150,.15);
+}
+.prompt, .box { border-radius: 16px; }
+.box .lbl { color: #7b6a99; font-weight: 700; }
+.cards span { border-radius: 999px; padding: 5px 14px; }
+.sect .chip { background:#16121f; box-shadow: 0 4px 12px rgba(20,10,40,.25); }
+.sect h2 { font-size: 30px; letter-spacing: -.01em; }
+.task h3 { font-size: 19px; }
+.task h3 .l { background:#16121f; box-shadow: 0 4px 10px rgba(20,10,40,.25); }
+.task h3 .tag { background: linear-gradient(135deg,#8a6fd0,#c58fd0); }
+.dlg .n { color: #8a6fd0; font-weight: 900; }
+.read .num { background:#16121f; color:#fff; border-radius: 50%; width:30px; height:30px; line-height:30px; padding:0; font-size:16px; }
+.read .txt { border-radius: 16px; }
+.name span { border-bottom-color: #8a6fd0; }
+.blank { border-bottom: 1.5px solid #8a6fd0; }
+.who { color:#1d1630; border-bottom: 1.5px solid rgba(138,111,208,.35); }
+.track { background: #16121f; box-shadow: -4px 6px 16px rgba(20,10,40,.25); }
+.track small { color: #b9ffd8; }
+.imgcard { border-radius: 18px; padding: 6px; overflow: hidden; }
+.imgcard img { width: 100%; height: 100%; object-fit: cover; border-radius: 13px; display: block; }
+.lines div { border-bottom: 1.5px dashed rgba(138,111,208,.45); }
+.vocab .col { border-radius: 18px; }
+.mk, .match .dot { color:#8a6fd0; }
+.fn { color: #6b5a8a; }
+.pnum { left: 50%; right: auto !important; transform: translateX(-50%); bottom: 14px; width: 32px; height: 32px; line-height: 29px; text-align: center; border-radius: 50%; color:#1d1630 !important; font-weight: 800; }
+.vocab li { font-size: 17px; line-height: 2.1; }
+.vocab h4 { font-size: 21px; }
+.legend { font-size: 15px; }
+</style></head><body>
+<section class="page"><i class="gem g" style="width:18px;height:18px;top:90px;right:20px"></i><i class="gem y" style="width:10px;height:10px;top:140px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:700px;left:16px"></i><i class="gem y" style="width:9px;height:9px;top:420px;left:20px"></i><i class="orb" style="width:90px;height:90px;bottom:-30px;right:-30px"></i>
+  <div class="topbar"><b>3과 · 반말</b><span>말하기</span></div>
+  <div class="track" style="top:96px"><small>AUDIO</small>17</div><div class="track" style="top:560px"><small>AUDIO</small>18</div>
+  
+<div class="sect"><span class="chip">3과 말하기 · 대화2</span><h2>약속하기</h2></div>
+<div class="prompt">친구하고 같이 밖에 나가고 싶어서 친구한테 전화합니다. 어떻게 말합니까?</div>
+<div class="dlg"><span class="n">미나</span><span>여보세요.</span><span class="n">민수</span><span>미나야? 나 민수야. 오늘 바빠?</span><span class="n">미나</span><span>아니, 왜?</span><span class="n">민수</span><span>유리가 오늘 대학로에 가자고 했어. 같이 갈 수 있어?</span><span class="n">미나</span><span>어. 어디에서 만날까?</span><span class="n">민수</span><span>지하철역에서 만나자.</span></div>
+<div class="row"><div style="flex:1"><div class="box" style="padding:8px 14px"><span class="lbl">ЗАМЕНИТЕ</span><div class="cards" style="margin-top:4px"><span>대학로에 가다</span><span>영화를 보다</span><span>사진 전시회에 가다</span><span>공연을 보다</span><span>저녁을 먹다</span></div></div></div>
+<div class="box" style="width:170px;padding:8px 14px"><span class="lbl">ПРОИЗНОШЕНИЕ</span>대학로 <b>[대항노]</b></div></div>
+<div style="height:10px"></div>
+<div class="sect"><span class="chip">3과 말하기 · 대화3</span><h2>권유하기</h2></div>
+<div class="prompt">친구와 어떤 것을 했습니다. 그런데 다른 친구하고도<sup>1)</sup> 같이 가고 싶으면 어떻게 말합니까?</div>
+<div class="dlg"><span class="n">민수</span><span>현우야, 지금 뭐 해?</span><span class="n">현우</span><span>그냥 텔레비전 보고 있어.</span><span class="n">민수</span><span>유리가 대학로에 가자고 했어. 같이 가자.</span><span class="n">현우</span><span>대학로에 가서 뭐 할 거야?</span><span class="n">민수</span><span>글쎄, 연극 보는 게 어때?</span><span class="n">현우</span><span>지금 가면 자리가 없을 것 같아.</span><span class="n">민수</span><span>괜찮을 거야. 가자.</span></div>
+<div class="box" style="padding:8px 14px"><span class="lbl">ЗАМЕНИТЕ</span><div class="cards" style="margin-top:4px"><span>연극을 보다</span><span>영화를 보다</span><span>같이 저녁을 먹다</span><span>거리를 구경하다</span><span>공원에서 놀다</span></div></div>
+<div class="box" style="padding:8px 14px"><span class="lbl">ЗАМЕНИТЕ</span><div class="cards" style="margin-top:4px"><span>자리가 없다</span><span>표가 없다</span><span>복잡하다</span><span>길이 막히다</span><span>사람이 많다</span></div></div>
+<div class="fn">1) -하고도</div>
+
+  <div class="pnum">5</div>
+</section>
+<section class="page"><i class="gem g" style="width:18px;height:18px;top:127px;right:20px"></i><i class="gem y" style="width:10px;height:10px;top:193px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:741px;left:16px"></i><i class="gem y" style="width:9px;height:9px;top:449px;left:20px"></i><i class="orb" style="width:97px;height:97px;bottom:-30px;left:-30px"></i>
+  <div class="topbar"><b>3과 · 반말</b><span>읽고말하기</span></div>
+  
+  <div class="sect"><span class="chip">3과 읽고말하기</span></div><div class="pairs"><div class="who">소리</div><div class="pic"><div class="imgcard" style="height:235px;width:100%"><img src="file:///home/user/ppt-master/projects/banmal_lesson/images/IMG-01.png"></div><div class="cap">시험 준비할 때 공부를 한 것은</div></div><div class="pic"><div class="imgcard" style="height:235px;width:100%"><img src="file:///home/user/ppt-master/projects/banmal_lesson/images/IMG-02.png"></div><div class="cap">시험에 안 나와.</div></div><div class="who">지훈</div><div class="pic"><div class="imgcard" style="height:235px;width:100%"><img src="file:///home/user/ppt-master/projects/banmal_lesson/images/IMG-03.png"></div><div class="cap">우산을 가지고 나오면 비가 안 오고</div></div><div class="pic"><div class="imgcard" style="height:235px;width:100%"><img src="file:///home/user/ppt-master/projects/banmal_lesson/images/IMG-04.png"></div><div class="cap">우산을 안 가지고 나오면 비가 와.</div></div><div class="who">현우</div><div class="pic"><div class="imgcard" style="height:235px;width:100%"><img src="file:///home/user/ppt-master/projects/banmal_lesson/images/IMG-05.png"></div><div class="cap">오랜만에 세차하면</div></div><div class="pic"><div class="imgcard" style="height:235px;width:100%"><img src="file:///home/user/ppt-master/projects/banmal_lesson/images/IMG-06.png"></div><div class="cap">조금 후에 비가 와.</div></div></div>
+  <div class="pnum">6</div>
+</section>
+<section class="page"><i class="gem g" style="width:18px;height:18px;top:164px;right:20px"></i><i class="gem y" style="width:10px;height:10px;top:246px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:782px;left:16px"></i><i class="gem y" style="width:9px;height:9px;top:478px;left:20px"></i><i class="orb" style="width:104px;height:104px;bottom:-30px;right:-30px"></i>
+  <div class="topbar"><b>3과 · 반말</b><span>읽고말하기</span></div>
+  
+  <div class="sect"><span class="chip">3과 읽고말하기</span></div><div class="pairs"><div class="who">유리</div><div class="pic"><div class="imgcard" style="height:235px;width:100%"><img src="file:///home/user/ppt-master/projects/banmal_lesson/images/IMG-07.png"></div><div class="cap">오랜만에 쇼핑을 하면</div></div><div class="pic"><div class="imgcard" style="height:235px;width:100%"><img src="file:///home/user/ppt-master/projects/banmal_lesson/images/IMG-08.png"></div><div class="cap">다음 날 그 가게가 세일을 해.</div></div><div class="who">민수</div><div class="pic"><div class="imgcard" style="height:235px;width:100%"><img src="file:///home/user/ppt-master/projects/banmal_lesson/images/IMG-09.png"></div><div class="cap">빨리 계산할 수 있을 것 같아서 짧은 줄에 서면</div></div><div class="pic"><div class="imgcard" style="height:235px;width:100%"><img src="file:///home/user/ppt-master/projects/banmal_lesson/images/IMG-10.png"></div><div class="cap">그 줄이 제일 느려.</div></div><div class="who">미나</div><div class="pic"><div class="imgcard" style="height:235px;width:100%"><img src="file:///home/user/ppt-master/projects/banmal_lesson/images/IMG-11.png"></div><div class="cap">버스를 기다리면 버스가 안 오고</div></div><div class="pic"><div class="imgcard" style="height:235px;width:100%"><img src="file:///home/user/ppt-master/projects/banmal_lesson/images/IMG-12.png"></div><div class="cap">버스가 안 와서 그냥 가면 그때 버스가 지나가.</div></div></div>
+  <div class="pnum">7</div>
+</section>
+<section class="page"><i class="gem g" style="width:18px;height:18px;top:201px;right:20px"></i><i class="gem y" style="width:10px;height:10px;top:299px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:823px;left:16px"></i><i class="gem y" style="width:9px;height:9px;top:507px;left:20px"></i><i class="orb" style="width:111px;height:111px;bottom:-30px;left:-30px"></i>
+  <div class="topbar"><b>3과 · 반말</b><span>읽고말하기</span></div>
+  <div class="track" style="top:96px"><small>AUDIO</small>19</div>
+  <div class="sect"><span class="chip">3과 읽고말하기</span></div>
+<div class="prompt">소라와 소라 친구들이 어떤 얘기를 했어요? 글을 읽고 알맞은 그림을 찾으세요.</div>
+<div class="task" style="gap:10px"><div class="read"><div class="num">1</div><div><div class="txt">정말 이상해. 시험을 준비할 때 공부한 것은 시험에 하나도<sup>2)</sup> 안 나와. 그리고 공부하지 않은 것은 항상 시험에 나와. 그래서 시험을 볼 때마다 열심히 공부하지만 성적이 나빠. 정말 운이 없지?</div><div class="name">이름 : <span></span></div></div></div><div class="read"><div class="num">2</div><div><div class="txt">나도 비슷해. 내가 오랜만에 쇼핑을 하면 항상 다음 날 그 가게가 세일을 해. 지난주에도 백화점에서 10만원짜리 가방을 샀어. 그런데 그 다음날부터 백화점이 세일을 해서 지금은 그 가방을 7만원에 팔아. 정말 속상해.</div><div class="name">이름 : <span></span></div></div></div><div class="read"><div class="num">3</div><div><div class="txt">내 얘기도 들어 봐. 슈퍼마켓에서 빨리 계산할 수 있을 것 같아서 짧은 줄에 서면 그 줄이 제일 느려. 어제도 빨리 계산하려고 짧은 줄에 섰지만 내가 그 줄에 선 다음부터 오래 기다려야 했어.</div><div class="name">이름 : <span></span></div></div></div><div class="read"><div class="num">4</div><div><div class="txt">나도 이상한 일이 있어. 우산을 가지고 나오면 비가 안 오고, 우산을 안 가지고 나오면 비가 와. 어제 아침에도 비가 올 것 같아서 우산을 가지고 나왔어. 그런데 저녁 때까지 비가 안 와서 우산이 필요 없었어. 집에 돌아갈 때까지 우산을 가지고 다녀야 해서 불편했어.</div><div class="name">이름 : <span></span></div></div></div><div class="read"><div class="num">5</div><div><div class="txt">나는 버스를 탈 때 운이 없어. 내가 버스를 타려고 기다리면 그 버스가 오지 않아. 그런데 버스가 안 와서 걸어가기 시작하면<sup>3)</sup> 그때 그 버스가 지나가. 이상해.</div><div class="name">이름 : <span></span></div></div></div><div class="read"><div class="num">6</div><div><div class="txt">나도 그래. 오랜만에 세차하면 조금 후에 비가 와. 지난 주말에도 그랬어. 차가 더러워서 오랜만에 세차를 했어. 그때에는 비가 안 올 것 같았어. 그런데 오후 늦게 갑자기 비가 왔어. 그때 정말 속상했어.</div><div class="name">이름 : <span></span></div></div></div></div>
+<div class="fn">2) 하나도 안 &nbsp;&nbsp; 3) -기 시작하다</div>
+  <div class="pnum">8</div>
+</section>
+<section class="page"><i class="gem g" style="width:18px;height:18px;top:238px;right:20px"></i><i class="gem y" style="width:10px;height:10px;top:352px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:864px;left:16px"></i><i class="gem y" style="width:9px;height:9px;top:536px;left:20px"></i><i class="orb" style="width:118px;height:118px;bottom:-30px;right:-30px"></i>
+  <div class="topbar"><b>3과 · 반말</b><span>읽고말하기</span></div>
+  
+  <div class="sect"><span class="chip">3과 읽고말하기</span></div>
+<div class="task"><h3><span class="l">가</span>알맞은 것을 찾아서 줄을 그으십시오. 누구 이야기예요?</h3><div class="match"><span>1. 세차하면 &nbsp;•</span><span class="dot"></span><span>• 그 줄이 제일 느려.</span><span>2. 버스를 기다리면 &nbsp;•</span><span class="dot"></span><span>• 버스가 오지 않아.</span><span>3. 시험 준비할 때 공부한 것은 &nbsp;•</span><span class="dot"></span><span>• 조금 후에 비가 와.</span><span>4. 짧은 줄에 서면 &nbsp;•</span><span class="dot"></span><span>• 다음날 그 가게가 세일을 해.</span><span>5. 오랜만에 쇼핑을 하면 &nbsp;•</span><span class="dot"></span><span>• 그날 비가 오지 않아.</span><span>6. 우산을 가지고 나오면 &nbsp;•</span><span class="dot"></span><span>• 시험에 안 나와.</span></div></div>
+<div class="task"><h3><span class="l">나</span>묻고 대답하십시오.</h3><ol class="q"><li>지훈이는<sup>4)</sup> 어떤 얘기를 했어?</li><li>현우는 지난주에 왜 속상했다고 했어?</li><li>소라는 시험을 볼 때 왜 운이 없다고 했어?</li><li>유리가 속상한 이유가 뭐야?</li><li>민수는 뭐가 이상하다고 했어?</li></ol></div>
+<div class="task"><h3><span class="l">다</span>소리 내서 읽으십시오. <span class="tag">끊어 읽기</span></h3><ul class="b"><li>내가 오랜만에 쇼핑을 하면 항상 다음날 그 가게가 세일을 해.</li><li>우산을 가지고 나오면 비가 안 오고, 우산을 안 가지고 나오면 비가 와.</li><li>버스가 안 와서 걸어가기 시작하면 그때 그 버스가 지나가.</li></ul></div>
+<div class="task"><h3><span class="l">라</span>다음을 이용해서 내용을 요약하십시오.</h3><div class="dlg"><span class="n">지훈</span><span>우산 / 가지다 / 나오다 / 항상 / 비 / 오다</span><span class="n">현우</span><span>오랜만 / 세차하다 / 항상 / 비 / 오다</span><span class="n">소라</span><span>시험 / 준비하다 / 공부하다 / 시험 / 나오다</span><span class="n">유리</span><span>오랜만 / 쇼핑하다 / 항상 / 다음날 / 그 / 가게 / 세일하다</span><span class="n">민수</span><span>빨리 / 계산하다 / 짧은 줄 / 서다 / 그 줄 / 제일 / 느리다</span><span class="n">미나</span><span>버스 / 타다 / 기다리다 / 버스 / 오다</span></div></div>
+<div class="row" style="gap:20px;align-items:flex-start">
+<div style="flex:1"><div class="task"><h3><span class="l">마</span>해 봅시다.</h3><p style="font-size:15px">여러분도 비슷한 경험이 있으세요? 얘기해 보세요.</p><div class="bubble">친구를 식당에 데리고 갔어.<br>그런데 식당이 휴일이었어.</div></div></div>
+<div style="flex:1"><div class="task"><h3><span class="l">바</span>써 봅시다.</h3><p style="font-size:15px">'마'에서 얘기한 것을 써 보세요.</p><div class="lines"><div></div><div></div><div></div><div></div></div></div></div>
+</div>
+<div class="fn">4) -이는</div>
+  <div class="pnum">9</div>
+</section>
+<section class="page"><i class="gem g" style="width:18px;height:18px;top:275px;right:20px"></i><i class="gem y" style="width:10px;height:10px;top:405px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:905px;left:16px"></i><i class="gem y" style="width:9px;height:9px;top:565px;left:20px"></i><i class="orb" style="width:125px;height:125px;bottom:-30px;left:-30px"></i>
+  <div class="topbar"><b>3과 · 반말</b><span>듣고말하기</span></div>
+  <div class="track" style="top:200px"><small>AUDIO</small>20</div>
+  <div class="sect"><span class="chip">3과 듣고말하기</span><h2>소라한테는 비밀로 하자</h2></div>
+<div class="prompt">기억에 남는 생일 파티가 있으세요? 기억에 남는 선물을 받아 봤어요?</div>
+<div class="prompt">누구하고 누가 얘기하고 있을까요?</div>
+<div class="cards" style="justify-content:center;gap:22px"><span style="border:none;font-weight:400;font-size:16px">☐ 민수</span><span style="border:none;font-weight:400;font-size:16px">☐ 소라</span><span style="border:none;font-weight:400;font-size:16px">☐ 미나</span><span style="border:none;font-weight:400;font-size:16px">☐ 유리</span><span style="border:none;font-weight:400;font-size:16px">☐ 지훈</span></div>
+<div style="height:8px"></div>
+<div class="task"><h3><span class="l">가</span>알맞은 것을 찾아서 줄을 그으십시오. 누가 무엇을 준비하기로 했습니까?</h3><div style="display:flex;flex-direction:column;gap:14px;width:86%"><div class="row" style="align-items:center;gap:10px"><div class="imgcard" style="height:140px;width:150px"><img src="file:///home/user/ppt-master/projects/banmal_lesson/images/IMG-13.png"></div><span style="font-size:16px;width:60px">유리 •</span><span style="flex:1"></span><span style="font-size:16px">•</span><div class="imgcard" style="height:140px;width:170px"><img src="file:///home/user/ppt-master/projects/banmal_lesson/images/IMG-17.png"></div></div><div class="row" style="align-items:center;gap:10px"><div class="imgcard" style="height:140px;width:150px"><img src="file:///home/user/ppt-master/projects/banmal_lesson/images/IMG-14.png"></div><span style="font-size:16px;width:60px">미나 •</span><span style="flex:1"></span><span style="font-size:16px">•</span><div class="imgcard" style="height:140px;width:170px"><img src="file:///home/user/ppt-master/projects/banmal_lesson/images/IMG-18.png"></div></div><div class="row" style="align-items:center;gap:10px"><div class="imgcard" style="height:140px;width:150px"><img src="file:///home/user/ppt-master/projects/banmal_lesson/images/IMG-15.png"></div><span style="font-size:16px;width:60px">민수 •</span><span style="flex:1"></span><span style="font-size:16px">•</span><div class="imgcard" style="height:140px;width:170px"><img src="file:///home/user/ppt-master/projects/banmal_lesson/images/IMG-19.png"></div></div><div class="row" style="align-items:center;gap:10px"><div class="imgcard" style="height:140px;width:150px"><img src="file:///home/user/ppt-master/projects/banmal_lesson/images/IMG-16.png"></div><span style="font-size:16px;width:60px">지훈 •</span><span style="flex:1"></span><span style="font-size:16px">•</span><div class="imgcard" style="height:140px;width:170px"><img src="file:///home/user/ppt-master/projects/banmal_lesson/images/IMG-20.png"></div></div></div></div>
+
+  <div class="pnum">10</div>
+</section>
+<section class="page"><i class="gem g" style="width:18px;height:18px;top:312px;right:20px"></i><i class="gem y" style="width:10px;height:10px;top:178px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:946px;left:16px"></i><i class="gem y" style="width:9px;height:9px;top:594px;left:20px"></i><i class="orb" style="width:92px;height:92px;bottom:-30px;right:-30px"></i>
+  <div class="topbar"><b>3과 · 반말</b><span>듣고말하기</span></div>
+  <div class="track" style="top:300px"><small>AUDIO</small>21</div><div class="track" style="top:580px"><small>AUDIO</small>22</div>
+  <div class="sect"><span class="chip">3과 듣고말하기</span></div>
+<div class="task"><h3><span class="l">나</span>묻고 대답하십시오.</h3><ol class="q"><li>민수와 유리가 무슨 얘기를 하고 있어?</li><li>유리가 왜 자기 집에서 파티를 하자고 했어?</li><li>민수와 유리가 파티 준비를 어떻게 하기로 했어?</li><li>유리가 소라를 파티에 어떻게 데려오겠다고 했어?</li><li>두 사람이 소라한테 어떤 생일 선물을 하기로 했어?</li></ol></div>
+<div class="task"><h3><span class="l">다</span>잘 듣고 빈칸을 채우십시오.</h3><div class="dlg"><span class="n">민수 :</span><span>파티는 몇 시에 시작할까?</span><span class="n">유리 :</span><span>6시쯤이 어때?</span><span class="n">민수 :</span><span>그래. 6시에 시작하자.</span><span class="n">유리 :</span><span>그리고 소라한테 ① <span class='blank'></span> 선물을 해 주자.<br>앨범을 만들어 주는 게 어때?</span><span class="n">민수 :</span><span>앨범?</span><span class="n">유리 :</span><span>우리들하고 같이 ② <span class='blank'></span> 사진으로 앨범을 만들자.</span><span class="n">민수 :</span><span>좋은 ③ <span class='blank'></span>.</span></div></div>
+<div class="task"><h3><span class="l">라</span>잘 듣고 따라하십시오. <span class="tag">끊어 말하기</span></h3><ul class="b"><li>소라 하숙집에서 하면 좀 불편할 것 같아.</li><li>우리 집이 크니까 우리 집에서 하자.</li></ul></div>
+<div class="task"><h3><span class="l">마</span>다음 요약문을 완성하십시오.</h3><div class="box" style="line-height:2">이번 주 토요일이 소라 (ㅅ <span class="blank"></span>)이야. 그래서 유리와 민수가 소라 생일 파티를 준비하기로 했어. 그런데 소라한테는 (ㅂ <span class="blank"></span>)로 할 거야. 유리 집이 크니까 거기에서 하기로 했어. 민수는 케이크를 (ㅈ <span class="blank"></span>)겠다고 했어. 지훈이한테는 음료수를 (ㅂ <span class="blank"></span>) 거야. 유리가 6시에 소라를 집에 (ㄷ <span class="blank"></span>) 거야. 그리고 소라한테 앨범을 선물하기로 했어. 같이 찍은 사진으로 앨범을 만들어 줄 거야.</div></div>
+
+  <div class="pnum">11</div>
+</section>
+<section class="page"><i class="gem g" style="width:18px;height:18px;top:349px;right:20px"></i><i class="gem y" style="width:10px;height:10px;top:231px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:737px;left:16px"></i><i class="gem y" style="width:9px;height:9px;top:423px;left:20px"></i><i class="orb" style="width:99px;height:99px;bottom:-30px;left:-30px"></i>
+  <div class="topbar"><b>3과 · 반말</b><span>듣고말하기</span></div>
+  
+  <div class="sect"><span class="chip">3과 듣고말하기</span></div>
+<div class="task"><h3><span class="l">바</span>해 봅시다.</h3><p style="font-size:15px">계획을 세워 보세요. 반말로 말하세요.</p><div class="cards"><span>재미있는 선물 준비</span><span>재미있는 파티 프로그램</span><span>파티 준비</span><span>주말 약속</span></div></div>
+<div class="task"><h3><span class="l">사</span>써 봅시다.</h3><p style="font-size:15px">친구한테 생일 축하 카드를 써 보세요.</p><div class="box" style="line-height:1.75"><span class="lbl">ОБРАЗЕЦ ОТКРЫТКИ · 축 생일</span>소라야,<br>생일 축하해!<br>우리가 오늘 네 생일 선물로 앨범을 만들었어. 만들 때 우리도 옛날 일이 생각나서 재미있었어. 오늘 파티는 우리한테도 기억에 남는 일이 될 거야.<br><div style="text-align:right">사랑하는 친구들이</div></div></div>
+<div class="box" style="flex:1;display:flex;flex-direction:column"><span class="lbl">МОЯ ОТКРЫТКА</span><div style="font-size:16px;margin:8px 0 2px">________ 야 / 아,</div><div class="lines" style="flex:1;display:flex;flex-direction:column;justify-content:space-evenly"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div><div style="text-align:right;font-size:16px;margin-top:8px">________ 이/가</div></div>
+
+  <div class="pnum">12</div>
+</section>
+<section class="page"><i class="gem g" style="width:18px;height:18px;top:386px;right:20px"></i><i class="gem y" style="width:10px;height:10px;top:284px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:778px;left:16px"></i><i class="gem y" style="width:9px;height:9px;top:452px;left:20px"></i><i class="orb" style="width:106px;height:106px;bottom:-30px;right:-30px"></i>
+  <div class="topbar"><b>3과 · 반말</b><span>단어 · 표현</span></div>
+  
+  <div class="sect"><span class="chip">단어 · 표현</span></div>
+<div class="legend"><span>■ 동사</span><span>▲ 형용사</span><span>● 명사</span><span>◆ 부사</span><span>□ 기타/표현</span></div>
+<div class="vocab"><div class="col"><h4>대화</h4><ul><li><span class="mk">●</span>공연</li><li><span class="mk">●</span>사진 전시회</li><li><span class="mk">●</span>연극</li><li><span class="mk">●</span>표</li><li><span class="mk">□</span>거리를 구경하다</li><li><span class="mk">□</span>바람이 불다</li><li><span class="mk">□</span>밖이 덥다</li><li><span class="mk">□</span>밖이 춥다</li><li><span class="mk">□</span>자리가 없다</li><li><span class="mk">□</span>그냥 텔레비전 보고 있어.</li><li><span class="mk">□</span>비가 오면 어때?</li><li><span class="mk">□</span>아니.</li><li><span class="mk">□</span>어.</li></ul></div><div class="col"><h4>읽고 말하기</h4><ul><li><span class="mk">■</span>계산하다</li><li><span class="mk">■</span>세일하다</li><li><span class="mk">■</span>세차하다</li><li><span class="mk">■</span>지나가다</li><li><span class="mk">■</span>팔다</li><li><span class="mk">▲</span>느리다</li><li><span class="mk">▲</span>더럽다</li><li><span class="mk">▲</span>비슷하다</li><li><span class="mk">▲</span>속상하다</li><li><span class="mk">▲</span>(-이/가) 필요없다</li><li><span class="mk">□</span>가지고 나오다</li><li><span class="mk">□</span>가지고 다니다</li><li><span class="mk">□</span>버스가 지나가다</li><li><span class="mk">□</span>성적이 나쁘다</li><li><span class="mk">□</span>시험에 나오다</li><li><span class="mk">□</span>시험을 보다</li><li><span class="mk">□</span>10만원짜리</li><li><span class="mk">□</span>오랜만에</li><li><span class="mk">□</span>운이 없다</li><li><span class="mk">□</span>줄에 서다</li></ul></div><div class="col"><h4>듣고 말하기</h4><ul><li><span class="mk">■</span>데려오다</li><li><span class="mk">●</span>비밀</li><li><span class="mk">●</span>앨범</li><li><span class="mk">●</span>음료수</li><li><span class="mk">●</span>케이크</li><li><span class="mk">□</span>기억에 남다</li><li><span class="mk">□</span>그게 좋을 것 같아.</li><li><span class="mk">□</span>좋은 생각이야!</li></ul></div></div>
+
+  <div class="pnum">13</div>
+</section>
+</body></html>

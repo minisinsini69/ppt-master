@@ -1,5 +1,8 @@
 import html
-OUT = '/home/user/ppt-master/projects/banmal_lesson/practice_layout.html'
+import os
+DESIGN = os.environ.get('DESIGN') == '1'
+OUT = '/home/user/ppt-master/projects/banmal_lesson/' + ('practice_design.html' if DESIGN else 'practice_layout.html')
+IMG_DIR = '/home/user/ppt-master/projects/banmal_lesson/images'
 
 CSS = '''
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -64,14 +67,23 @@ pages = []
 def page(body, track=None, track_top=None, label='', tracks=()):
     tracks = list(tracks) + ([(track, track_top)] if track else [])
     t = ''.join(f'<div class="track" style="top:{tp}px"><small>AUDIO</small>{n}</div>' for n,tp in tracks)
-    pages.append(f'''<section class="page">
+    deco = ''
+    if DESIGN:
+        k = len(pages)
+        spots = [('g',18,90+k*37%300,'right',20),('y',10,140+k*53%280,'right',52),('g',12,700+k*41%250,'left',16),('y',9,420+k*29%200,'left',20)]
+        deco = ''.join(f'<i class="gem {c}" style="width:{w}px;height:{w}px;top:{t}px;{side}:{v}px"></i>' for c,w,t,side,v in spots)
+        deco += f'<i class="orb" style="width:{90+k*7%40}px;height:{90+k*7%40}px;{"bottom:-30px;left:-30px" if k%2 else "bottom:-30px;right:-30px"}"></i>'
+    pages.append(f'''<section class="page">{deco}
   <div class="topbar"><b>3과 · 반말</b><span>{label}</span></div>
   {t}
   {body}
-  <div class="pnum">{len(pages)+1}</div>
+  <div class="pnum">{len(pages)+1+int(os.environ.get("PAGE_OFFSET","0"))}</div>
 </section>''')
 
 def ph(code, text, h, opt=False, w='100%'):
+    f = f'{IMG_DIR}/{code}.png'
+    if DESIGN and os.path.exists(f):
+        return f'<div class="imgcard" style="height:{h}px;width:{w}"><img src="file://{f}"></div>'
     c = 'ph opt' if opt else 'ph'
     return f'<div class="{c}" style="height:{h}px;width:{w}"><b>{code}</b>{text}</div>'
 
@@ -158,13 +170,13 @@ names = ["유리","미나","민수","지훈"]
 items = ["еда (салат)","торт","шарики / украшения","напитки (банки колы)"]
 mrows = ''
 for i,(nm,it) in enumerate(zip(names,items)):
-    mrows += f'<div class="row" style="align-items:center;gap:10px">{ph(f"IMG-{13+i:02d}", nm, 92, w="100px")}<span style="font-size:16px;width:60px">{nm} •</span><span style="flex:1"></span><span style="font-size:16px">•</span>{ph(f"IMG-{17+i:02d}", it, 92, w="124px")}</div>'
+    mrows += f'<div class="row" style="align-items:center;gap:10px">{ph(f"IMG-{13+i:02d}", nm, 140, w="150px")}<span style="font-size:16px;width:60px">{nm} •</span><span style="flex:1"></span><span style="font-size:16px">•</span>{ph(f"IMG-{17+i:02d}", it, 140, w="170px")}</div>'
 page(f"""{sect("3과 듣고말하기", "소라한테는 비밀로 하자")}
 <div class="prompt">기억에 남는 생일 파티가 있으세요? 기억에 남는 선물을 받아 봤어요?</div>
 <div class="prompt">누구하고 누가 얘기하고 있을까요?</div>
 {chk}
 <div style="height:8px"></div>
-{task("가","알맞은 것을 찾아서 줄을 그으십시오. 누가 무엇을 준비하기로 했습니까?", '<div style="display:flex;flex-direction:column;gap:10px;width:80%">' + mrows + '</div>')}
+{task("가","알맞은 것을 찾아서 줄을 그으십시오. 누가 무엇을 준비하기로 했습니까?", '<div style="display:flex;flex-direction:column;gap:14px;width:86%">' + mrows + '</div>')}
 """, track=20, track_top=200, label='듣고말하기')
 
 summary = '이번 주 토요일이 소라 (ㅅ <span class="blank"></span>)이야. 그래서 유리와 민수가 소라 생일 파티를 준비하기로 했어. 그런데 소라한테는 (ㅂ <span class="blank"></span>)로 할 거야. 유리 집이 크니까 거기에서 하기로 했어. 민수는 케이크를 (ㅈ <span class="blank"></span>)겠다고 했어. 지훈이한테는 음료수를 (ㅂ <span class="blank"></span>) 거야. 유리가 6시에 소라를 집에 (ㄷ <span class="blank"></span>) 거야. 그리고 소라한테 앨범을 선물하기로 했어. 같이 찍은 사진으로 앨범을 만들어 줄 거야.'
@@ -180,6 +192,7 @@ card = '<div class="box" style="line-height:1.75"><span class="lbl">ОБРАЗЕ
 page(f"""{sect("3과 듣고말하기")}
 {task("바","해 봅시다.", '<p style="font-size:15px">계획을 세워 보세요. 반말로 말하세요.</p><div class="cards"><span>재미있는 선물 준비</span><span>재미있는 파티 프로그램</span><span>파티 준비</span><span>주말 약속</span></div>')}
 {task("사","써 봅시다.", '<p style="font-size:15px">친구한테 생일 축하 카드를 써 보세요.</p>' + card)}
+<div class="box" style="flex:1;display:flex;flex-direction:column"><span class="lbl">МОЯ ОТКРЫТКА</span><div style="font-size:16px;margin:8px 0 2px">________ 야 / 아,</div><div class="lines" style="flex:1;display:flex;flex-direction:column;justify-content:space-evenly"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div><div style="text-align:right;font-size:16px;margin-top:8px">________ 이/가</div></div>
 """, label='듣고말하기')
 
 # ---------- 11. 단어 표현 ----------
@@ -194,5 +207,6 @@ page(f'''{sect("단어 · 표현")}
 <div class="vocab">{c1}{c2}{c3}</div>
 ''', label='단어 · 표현')
 
+CSS = CSS + (open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'design.css')).read() if DESIGN else '')
 open(OUT,'w',encoding='utf-8').write(f'<!DOCTYPE html>\n<html lang="ru"><head><meta charset="utf-8"><title>3과 — практика (макет)</title><style>{CSS}</style></head><body>\n' + '\n'.join(pages) + '\n</body></html>\n')
 print(len(pages), 'pages')
