@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>반말 — макет урока</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #2a2238; font-family: "Noto Sans CJK KR", "Noto Sans", sans-serif; color: #1d1630; }
+  .page {
+    width: 794px; height: 1123px;
+    margin: 24px auto; padding: 34px 46px 64px;
+    position: relative; overflow: hidden;
+    display: flex; flex-direction: column; justify-content: space-between;
+    background:
+      radial-gradient(520px 380px at 88% 6%, rgba(255,255,255,.55), transparent 70%),
+      radial-gradient(460px 420px at 0% 55%, rgba(201,180,255,.55), transparent 70%),
+      radial-gradient(560px 420px at 100% 100%, rgba(255,214,196,.85), transparent 70%),
+      linear-gradient(172deg, #b8a3ec 0%, #cdb9f0 28%, #e6cdea 58%, #f7dcd6 82%, #fbe6d2 100%);
+  }
+  .page > * { position: relative; z-index: 1; }
+
+  /* floating gems */
+  .gem { position: absolute; z-index: 0; transform: rotate(45deg); border-radius: 3px; }
+  .gem.g { background: linear-gradient(135deg, #b9ffd8 0%, #2fd07f 35%, #0b7a43 70%, #5df0a6 100%);
+           box-shadow: 0 0 10px rgba(60,230,140,.55), inset 0 0 3px rgba(255,255,255,.8); }
+  .gem.y { background: linear-gradient(135deg, #fff6d6 0%, #f0c35a 40%, #b4802a 75%, #ffe39a 100%);
+           box-shadow: 0 0 8px rgba(255,210,120,.6); }
+  .orb { position: absolute; z-index: 0; border-radius: 50%;
+         background: radial-gradient(circle at 32% 28%, rgba(255,255,255,.95), rgba(255,255,255,.25) 30%, rgba(214,190,255,.25) 60%, rgba(255,200,220,.45) 100%);
+         border: 1.5px solid rgba(255,255,255,.75);
+         box-shadow: inset -6px -8px 18px rgba(190,150,255,.35), 0 8px 24px rgba(110,80,170,.18); }
+
+  /* top bar = glass nav pill */
+  .topbar { display: flex; justify-content: space-between; align-items: center;
+    padding: 10px 12px 10px 18px; border-radius: 999px; font-size: 12px; letter-spacing: .12em; color: #4b3f66; }
+  .topbar b { font-size: 17px; font-weight: 900; letter-spacing: 0; color: #1d1630; display:flex; align-items:center; gap:10px; }
+  .topbar b::before { content: ""; width: 22px; height: 22px; border-radius: 7px; transform: rotate(45deg) scale(.8);
+    background: linear-gradient(135deg, #b9ffd8, #2fd07f 40%, #0b7a43); box-shadow: 0 0 8px rgba(60,230,140,.6); }
+  .topbar span { background: #16121f; color: #fff; padding: 7px 16px; border-radius: 999px; font-weight: 700; }
+  .pnum { position: absolute; bottom: 14px; left: 50%; transform: translateX(-50%); font-size: 13px; font-weight: 800;
+    width: 34px; height: 34px; line-height: 30px; text-align: center; border-radius: 50%; color: #1d1630; }
+
+  /* glass */
+  .glass, .topbar, .card, .tbl, .pnum, .conv > span {
+    border: 1.5px solid transparent;
+    background:
+      linear-gradient(155deg, rgba(255,255,255,.72), rgba(255,255,255,.38)) padding-box,
+      linear-gradient(135deg, rgba(255,255,255,.95), #f3c6a8 30%, #c8b4ff 60%, #ffffff 85%, #f0c2a0) border-box;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.95), inset 0 -10px 24px rgba(255,205,225,.28), 0 10px 26px rgba(95,70,150,.16);
+  }
+
+  h1 { font-size: 44px; font-weight: 900; line-height: 1.05; letter-spacing: -.02em; }
+  h2 { font-size: 32px; font-weight: 900; line-height: 1.1; letter-spacing: -.015em; }
+  h3 { font-size: 21px; font-weight: 800; line-height: 1.25; display: flex; gap: 10px; align-items: center; }
+  h3 .n { display: inline-block; min-width: 32px; height: 32px; border-radius: 999px; background: #16121f; color: #fff;
+    font-size: 16px; text-align: center; line-height: 32px; flex: none; box-shadow: 0 4px 10px rgba(20,10,40,.25); }
+  p, li { font-size: 16.5px; line-height: 1.6; }
+  ol { padding-left: 24px; }
+  .intro { border-radius: 22px; padding: 16px 22px; display: flex; flex-direction: column; gap: 6px; }
+
+  .block { display: flex; flex-direction: column; gap: 11px; }
+  .conv { display: flex; flex-wrap: wrap; gap: 8px 10px; font-size: 17px; }
+  .conv > span { padding: 6px 16px; border-radius: 999px; }
+  .conv span b { font-weight: 900; }
+  .conv .arrow { color: #8a6fd0; margin: 0 6px; font-weight: 900; padding:0; border:none; background:none; box-shadow:none; }
+
+  .ex { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .ex.one { grid-template-columns: 1fr; }
+  .card { border-radius: 18px; padding: 12px 16px; font-size: 16.5px; line-height: 1.65; }
+  .card .who { display: inline-block; width: 22px; font-weight: 900; color: #8a6fd0; }
+  .card .tag { font-size: 13px; color: #7b6a99; font-weight: 700; }
+
+  .tbl { border-radius: 18px; padding: 4px; overflow: hidden; }
+  table { border-collapse: separate; border-spacing: 0; font-size: 16.5px; width: 100%; }
+  th, td { padding: 9px 12px; text-align: center; border-bottom: 1px solid rgba(140,110,200,.2); }
+  tr:last-child td { border-bottom: none; }
+  th { font-weight: 800; color: #fff; background: #16121f; }
+  th:first-child { border-top-left-radius: 14px; } th:last-child { border-top-right-radius: 14px; }
+  td.rowh { font-weight: 800; text-align: left; white-space: nowrap; color: #4b3f66; font-size: 15px; }
+  .tables { display: flex; flex-direction: column; gap: 14px; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; }
+  hr { display: none; }
+  .sec { display: flex; flex-direction: column; gap: 16px; }
+  .dense .card { font-size: 15.5px; padding: 9px 15px; line-height: 1.55; }
+  .dense .conv { font-size: 16px; } .dense .conv > span { padding: 4px 14px; }
+  .dense h2 { font-size: 29px; } .dense h3 { font-size: 19.5px; } .dense .sec { gap: 12px; } .dense .block { gap: 9px; }
+</style>
+</head>
+<body>
+<section class="page">
+  <i class="orb" style="width:130px;height:130px;top:150px;right:-40px"></i><i class="gem g" style="width:22px;height:22px;top:170px;right:70px"></i><i class="gem y" style="width:11px;height:11px;top:215px;right:125px"></i><i class="gem y" style="width:9px;height:9px;top:900px;left:14px"></i>
+  <div class="topbar"><b>반말</b><span>НЕФОРМАЛЬНЫЙ СТИЛЬ РЕЧИ</span></div>
+  <div class="sec">
+    <h1>Что такое 반말?</h1>
+    <div class="glass intro">
+      <p><b>반말</b> — это стиль речи проще и менее вежливый, чем <b>-아/어요</b>.</p>
+      <p><b>С кем говорят на 반말:</b></p>
+      <ol><li>С друзьями-ровесниками или близкими друзьями примерно того же возраста</li><li>С теми, кто младше по возрасту или по положению</li><li>С детьми</li></ol>
+    </div>
+  </div>
+  <div class="sec">
+    <h2>1) Утверждение и вопрос</h2>
+    <div class="block">
+      <h3><span class="n">①</span>Убираем 요 из формы -아/어요</h3>
+      <div class="tbl" style="width:68%"><table><tr><th></th><th>현재 (настоящее)</th><th>과거 (прошедшее)</th></tr><tr><td class="rowh">좋다</td><td>좋아</td><td>좋았어</td></tr><tr><td class="rowh">마시다</td><td>마셔</td><td>마셨어</td></tr></table></div>
+      <div class="ex"><div class="card"><span class="who">A</span>오늘 영화 볼까?<br><span class="who">B</span>좋아.</div><div class="card"><span class="who">A</span>하루에 커피 몇 잔 마셔?<br><span class="who">B</span>두 잔 마셔.</div><div class="card"><span class="who">A</span>앤디하고 통화했어?<br><span class="who">B</span>어, 조금 전에 했어.</div><div class="card"><span class="who">A</span>오늘 투안 봤어?<br><span class="who">B</span>아니, 못 봤어.</div></div>
+    </div>
+  </div>
+  <div class="block">
+    <h3><span class="n">②</span>-이다 → -이야, 아니다 → 아니야</h3>
+    <div class="conv"><span>친구예요<span class="arrow">→</span><b>친구야</b></span><span>동생이에요<span class="arrow">→</span><b>동생이야</b></span><span>아니에요<span class="arrow">→</span><b>아니야</b></span></div>
+    <div class="ex"><div class="card"><span class="who">A</span>저 사람이 누구야?<br><span class="who">B</span>파울로 친구야.</div><div class="card"><span class="who">A</span>저 사람이 누구야?<br><span class="who">B</span>미나 동생이야.</div></div>
+    <div class="ex one"><div class="card"><span class="who">A</span>렌핑 책이야?<br><span class="who">B</span>이건 렌핑 책이 아니야. 투안 책이야.</div></div>
+  </div>
+  <div class="pnum">1</div>
+</section>
+<section class="page">
+  <i class="orb" style="width:100px;height:100px;top:250px;right:-30px"></i><i class="gem g" style="width:18px;height:18px;top:560px;right:22px"></i><i class="gem y" style="width:10px;height:10px;top:600px;right:58px"></i><i class="gem g" style="width:12px;height:12px;top:1040px;left:20px"></i><i class="gem y" style="width:9px;height:9px;top:120px;left:14px"></i>
+  <div class="topbar"><b>반말</b><span>НЕФОРМАЛЬНЫЙ СТИЛЬ РЕЧИ</span></div>
+  <div class="block">
+    <h3><span class="n">③</span>Будущее время: -을 거예요 → -을 거야</h3>
+    <div class="conv"><span>찍을 거예요<span class="arrow">→</span><b>찍을 거야</b></span><span>갈 거예요<span class="arrow">→</span><b>갈 거야</b></span></div>
+    <div class="ex"><div class="card">여행 가서 사진을 많이 찍을 거야.</div><div class="card">내일 영화 보러 갈 거야.</div></div>
+  </div>
+  <div class="block">
+    <h3><span class="n">④</span>«Да» и «нет»</h3>
+    <div class="conv"><span>네<span class="arrow">→</span><b>어 / 응</b></span><span>아니요<span class="arrow">→</span><b>아니</b></span></div>
+    <div class="ex"><div class="card"><span class="who">A</span>소라한테 전화했어?<br><span class="who">B</span>어.</div><div class="card"><span class="who">A</span>오늘이 15일이야?<br><span class="who">B</span>응.</div></div>
+    <div class="ex one"><div class="card"><span class="who">A</span>숙제 다 했어?<br><span class="who">B</span>아니, 조금 더 해야 돼.</div></div>
+  </div>
+  <div class="sec">
+    <h2>Summary</h2>
+    <div class="tables">
+      <div class="tbl"><table><tr><th></th><th>가다</th><th>좋다</th></tr><tr><td class="rowh">현재 (настоящее)</td><td>가</td><td>좋아</td></tr><tr><td class="rowh">과거 (прошедшее)</td><td>갔어</td><td>좋았어</td></tr><tr><td class="rowh">미래 / 추측 (будущее / предположение)</td><td>갈 거야</td><td>좋을 거야</td></tr></table></div>
+      <div class="tbl"><table><tr><th></th><th>친구이다</th><th>동생이다</th><th>아니다</th></tr><tr><td class="rowh">현재 (настоящее)</td><td>친구야</td><td>동생이야</td><td>아니야</td></tr><tr><td class="rowh">과거 (прошедшее)</td><td>친구였어</td><td>동생이었어</td><td>아니었어</td></tr><tr><td class="rowh">미래 / 추측<br>(будущее / предположение)</td><td>친구일 거야</td><td>동생일 거야</td><td>아닐 거야</td></tr></table></div>
+    </div>
+  </div>
+  <div class="pnum">2</div>
+</section>
+<section class="page dense">
+  <i class="gem g" style="width:20px;height:20px;top:96px;right:22px"></i><i class="gem y" style="width:13px;height:13px;top:130px;right:62px"></i><i class="gem g" style="width:10px;height:10px;top:560px;left:16px"></i><i class="orb" style="width:80px;height:80px;bottom:-20px;right:-20px"></i>
+  <div class="topbar"><b>반말</b><span>НЕФОРМАЛЬНЫЙ СТИЛЬ РЕЧИ</span></div>
+  <div class="sec">
+    <h2>2) Просьба и приказ</h2>
+    <div class="block">
+      <h3><span class="n">①</span>Как и утверждение: убираем 요 из -아/어요</h3>
+      <div class="conv"><span>앉으세요<span class="arrow">→</span><b>앉아</b></span><span>오세요<span class="arrow">→</span><b>와</b></span></div>
+      <div class="ex"><div class="card"><span class="who">A</span>다리 아파.<br><span class="who">B</span>그럼, 여기 앉아.</div><div class="card"><span class="who">A</span>내일 학교에 일찍 와.<br><span class="who">B</span>어, 알았어.</div></div>
+    </div>
+    <div class="block">
+      <h3><span class="n">②</span>«Не делай»: -지 마</h3>
+      <div class="conv"><span>먹지 마세요<span class="arrow">→</span><b>먹지 마</b></span><span>나가지 마세요<span class="arrow">→</span><b>나가지 마</b></span></div>
+      <div class="ex one"><div class="card"><span class="who">A</span>샌드위치 맛있어?<br><span class="who">B</span>아니, 이 샌드위치는 맛이 없으니까 먹지 마.</div><div class="card"><span class="who">A</span>이 영화 어때? 재미있어?<br><span class="who">B</span>아니, 재미없어. 보지 마.</div></div>
+    </div>
+  </div>
+  <div class="sec">
+    <h2>3) Предложение («давай…»)</h2>
+    <div class="block">
+      <h3><span class="n">①</span>К основе глагола добавляем -자</h3>
+      <div class="conv"><span>먹다<span class="arrow">→</span><b>먹자</b></span><span>나가다<span class="arrow">→</span><b>나가자</b></span></div>
+      <div class="ex"><div class="card">점심 시간이야. 밥 먹자.</div><div class="card">심심하니까 밖에 나가자.</div></div>
+    </div>
+    <div class="block">
+      <h3><span class="n">②</span>«Давай не будем…»: -지 말자</h3>
+      <div class="conv"><span>먹지 맙시다<span class="arrow">→</span><b>먹지 말자</b></span><span>나가지 맙시다<span class="arrow">→</span><b>나가지 말자</b></span></div>
+      <div class="ex one"><div class="card"><span class="tag">[식당]</span><br><span class="who">A</span>갈비 먹을까?<br><span class="who">B</span>그건 비싸니까 다른 거 먹자. 불고기 어때?<br><span class="who">A</span>어, 좋아.</div><div class="card"><span class="who">A</span>운동하러 나갈까?<br><span class="who">B</span>날씨가 안 좋으니까 나가지 말자.</div></div>
+    </div>
+  </div>
+  <div class="pnum">3</div>
+</section>
+<section class="page">
+  <i class="orb" style="width:120px;height:120px;bottom:-30px;left:-30px"></i><i class="gem y" style="width:10px;height:10px;top:112px;right:40px"></i><i class="gem g" style="width:20px;height:20px;top:600px;right:18px"></i><i class="gem y" style="width:11px;height:11px;top:640px;right:54px"></i><i class="gem g" style="width:12px;height:12px;top:170px;left:16px"></i>
+  <div class="topbar"><b>반말</b><span>НЕФОРМАЛЬНЫЙ СТИЛЬ РЕЧИ</span></div>
+  <div class="sec">
+    <h2>Местоимения в 반말</h2>
+    <p>В 반말 личные местоимения меняются.</p>
+    <div class="two">
+      <div class="tbl"><table><tr><th>«Я»: вежливо</th><th>«Я»: 반말</th><th>«Ты»: 반말</th></tr><tr><td>저는</td><td><b>나는</b></td><td><b>너는</b></td></tr><tr><td>제가</td><td><b>내가</b></td><td><b>네가</b></td></tr><tr><td>저를</td><td><b>나를</b></td><td><b>너를</b></td></tr><tr><td>저도</td><td><b>나도</b></td><td><b>너도</b></td></tr><tr><td>저한테</td><td><b>나한테</b></td><td><b>너한테</b></td></tr><tr><td>제</td><td><b>내</b></td><td><b>네</b></td></tr></table></div>
+      <div class="ex one"><div class="card">나는 앤디 전화번호를 몰라.</div><div class="card">내가 도와줄게.</div><div class="card">나를 봐.</div><div class="card">나도 매운 음식을 좋아해.</div><div class="card">내 책이야.</div><div class="card">너한테 히로미 사전을 줄게.<br>히로미한테 좀 전해 줘.</div></div>
+    </div>
+  </div>
+  <div class="sec">
+    <h2>Как окликнуть по имени: -아 / -야</h2>
+    <p>Чтобы позвать человека или привлечь его внимание, к имени добавляют <b>-아 / -야</b>.</p>
+    <div class="conv" style="flex-direction:column; align-items:flex-start">
+      <span><b>-아</b> — имя заканчивается на согласную: 지훈<span class="arrow">→</span><b>지훈아</b></span>
+      <span><b>-야</b> — имя заканчивается на гласную: 미나<span class="arrow">→</span><b>미나야</b></span>
+    </div>
+    <div class="ex one"><div class="card"><span class="who">A</span>지훈아, 오늘 날씨 어때?<br><span class="who">B</span>좋아. 날씨가 좋으니까 공원에 가서 운동 좀 하자.</div><div class="card"><span class="who">A</span>미나야, 지금 뭐 해?<br><span class="who">B</span>이메일 읽고 있어. 왜?</div></div>
+  </div>
+  <div class="pnum">4</div>
+</section>
+</body>
+</html>
