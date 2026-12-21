@@ -118,37 +118,36 @@ def lines(n, h=32):
 
 # --- 1. 문법3 + 대화2
 page(f'''{sect("말하기 · 문법3", "-(으)려고 해요")}
-{prompt("FOCUS", "Посмотрите, как говорят о планах.")}
 {dlg([("A", "올해 어떤 계획이 있어요?"), ("B", "매일 운동을 <b>하려고 해요</b>.")])}
-{prompt("PRACTICE", "Задавайте вопросы и отвечайте.")}
+{prompt("PRACTICE", "묻고 대답하십시오.")}
 <div class="row" style="gap:10px;align-items:center"><span class="bubble">A: 이번 방학 때 뭐 할 거예요?</span><span class="bubble">B: 여행을 가려고 해요.</span></div>
 {chips(["① 여행을 가다", "② 책을 많이 읽다", "③ 열심히 공부하다", "④ 아르바이트를 하다"])}
-{prompt("ACTIVITY", "Поговорите с одноклассниками.")}
+{prompt("ACTIVITY", "친구들과 이야기해 보십시오.")}
 {chips(["내일 뭐 해요?", "주말에 뭐 할 거예요?", "내년에도 한국어 공부를 하려고 해요?"])}
 <div style="height:12px"></div>
 {sect("말하기 · 대화2", "운동을 하려고 해요")}
-{prompt("LET'S TALK", "Расскажите знакомому, что вы решили начать заниматься спортом.")}
+{prompt("LET'S TALK", "내일부터 운동을 하려고 해요. 친구한테 말해 보십시오.")}
 {dlg([("앤디", "내일부터 아침 운동을 하려고 해요."), ("미나", "왜요?"), ("앤디", "요즘 건강이 안 좋아서요."), ("미나", "그래요? 그럼 내일부터 운동을 꼭 하세요.")])}
-<div class="box"><span class="lbl">ПОВТОРИТЕ ДИАЛОГ, ЗАМЕНЯЯ РЕПЛИКИ 앤디 СЛОВАМИ НИЖЕ</span>
+<div class="box"><span class="lbl">앤디 씨의 말을 아래 단어로 바꿔서 연습하십시오</span>
 <div class="row" style="margin-top:6px"><div style="flex:1">{chips(["아침 운동을 하다", "다이어트를 하다", "중국어를 배우다", "공부를 열심히 하다", "아르바이트를 하다"])}</div><div style="flex:1">{chips(["요즘 건강이 안 좋다", "살이 많이 찌다", "중국에 가고 싶다", "다음 주에 시험이 있다", "돈이 필요하다"])}</div></div></div>
-{prompt("LET'S TRY", "Расскажите одноклассникам о своих планах и о том, почему вы так решили.")}
+{prompt("LET'S TRY", "친구들한테 자기 계획과 그 이유를 이야기해 보십시오.")}
 ''', '말하기', tracks=[(48, 560)])
 
 # --- 2. 대화3 + 과제 intro
 page(f'''{sect("말하기 · 대화3", "시간이 없어서 못 만들었어요")}
-{prompt("LET'S TALK", "Объясните коллеге, почему вы ещё не сделали документы.")}
+{prompt("LET'S TALK", "서류를 아직 못 만든 이유를 동료한테 설명해 보십시오.")}
 {dlg([("동료", "수잔 씨, 서류를 만들었어요?"), ("수잔", "아니요, 아직 못 만들었어요."), ("동료", "왜요?"), ("수잔", "시간이 없어서 못 만들었어요."), ("동료", "그럼 언제 만들 거예요?"), ("수잔", "오늘 세 시까지 만들려고 해요.")])}
-<div class="box"><span class="lbl">ПОВТОРИТЕ ДИАЛОГ, ЗАМЕНЯЯ РЕПЛИКИ 수잔 И КОЛЛЕГИ СЛОВАМИ НИЖЕ</span>
+<div class="box"><span class="lbl">수잔 씨와 동료의 말을 아래 단어로 바꿔서 연습하십시오</span>
 <div class="row" style="margin-top:6px"><div style="flex:1">{chips(["서류를 만들다", "이메일을 보내다", "일을 끝내다", "번역을 끝내다"])}</div><div style="flex:1">{chips(["시간이 없다", "바쁘다", "다른 일이 있다", "너무 많다"])}</div></div></div>
-{prompt("LET'S TRY", "Разыграйте похожий диалог.")}
+{prompt("LET'S TRY", "위의 대화처럼 역할극을 해 보십시오.")}
 <div style="height:14px"></div>
-{sect("과제", "연극을 해 보세요", "Разыграйте сценку")}
-<div class="box"><span class="lbl">ПОДГОТОВКА</span>Посмотрите на картинки.</div>
-<div class="box"><span class="lbl">ЗАДАНИЕ</span>
-<b>1.</b> ① В группе придумайте историю 앤디.<br>&nbsp;&nbsp;&nbsp;&nbsp;② Подготовьте выступление.<br>&nbsp;&nbsp;&nbsp;&nbsp;③ Расскажите историю 앤디 одноклассникам.<br>
-<b>2.</b> ① Выберите самую интересную историю и подготовьте по ней сценку.<br>&nbsp;&nbsp;&nbsp;&nbsp;② Разыграйте сценку.</div>
-<div class="prompt">Что делает 앤디 на каждой картинке? Запишите под картинками.</div>
-<div class="bubble" style="align-self:flex-start">Пример: «앤디 씨가 방학 때 제주도에 여행을 갔어요.»</div>
+{sect("과제", "연극을 해 보세요")}
+<div class="box"><span class="lbl">준비</span>그림을 보십시오.</div>
+<div class="box"><span class="lbl">활동</span>
+<b>1.</b> ① 그룹으로 앤디 씨의 이야기를 만드십시오.<br>&nbsp;&nbsp;&nbsp;&nbsp;② 발표를 준비하십시오.<br>&nbsp;&nbsp;&nbsp;&nbsp;③ 반 친구들한테 앤디 씨의 이야기를 발표하십시오.<br>
+<b>2.</b> ① 가장 재미있는 이야기를 골라서 연극을 준비하십시오.<br>&nbsp;&nbsp;&nbsp;&nbsp;② 연극을 하십시오.</div>
+<div class="prompt">그림에서 앤디 씨가 무엇을 해요? 메모하십시오.</div>
+<div class="bubble" style="align-self:flex-start">예: “앤디 씨가 방학 때 제주도에 여행을 갔어요.”</div>
 ''', '말하기 · 과제', tracks=[(49, 96)])
 
 
@@ -164,7 +163,7 @@ page(f'''{sect("과제", "앤디 씨의 이야기")}
 <div class="frames">{"".join(frame(i) for i in range(1, 7))}</div>''', '과제')
 page(f'''{sect("과제", "앤디 씨의 이야기")}
 <div class="frames">{"".join(frame(i) for i in (7, 8, 9, 10))}</div>
-<div class="box" style="flex:1;display:flex;flex-direction:column"><span class="lbl">ПОСЛЕ ЗАДАНИЯ · ЗАПИШИТЕ НОВЫЕ ВЫРАЖЕНИЯ</span>
+<div class="box" style="flex:1;display:flex;flex-direction:column"><span class="lbl">정리 · 새로운 표현을 정리하십시오</span>
 <div class="lines" style="flex:1;display:flex;flex-direction:column;justify-content:space-evenly">{"<div></div>" * 7}</div></div>''', '과제')
 
 # --- 읽고말하기
@@ -189,29 +188,29 @@ fill = ('한스 씨는 축구 ㄱ <span class="blank"></span>를 보고 싶어�
         '“정말 죄송합니다. 다른 일이 많아서 여섯 시까지 갈 수 없어요.”<br>'
         '하지만 한스 씨는 축구 경기를 볼 수 있었습니다. 한스 씨는 독일 팀이 ㅇ <span class="blank"></span>서 기분이 아주 좋았습니다.')
 page(f'''{sect("읽고말하기")}
-{task("가", "Отметьте: верно — O, неверно — X.", ox(["한스 씨는 오늘 저녁에 축구 경기를 했습니다.", "한스 씨는 한국하고 독일 경기를 보고 싶었습니다.", "한스 씨는 텔레비전을 고치러 A/S센터에 갔습니다.", "A/S센터 아저씨는 텔레비전을 빨리 고쳤습니다.", "한스 씨는 텔레비전이 고장이 나서 축구 경기를 볼 수 없었습니다."]))}
-{task("나", "Задавайте вопросы и отвечайте.", ql(["한스 씨는 오늘 왜 일찍 집에 갔습니까?", "한스 씨는 오늘 텔레비전에서 어떤 프로그램을 보고 싶었습니까?", "한스 씨는 왜 A/S센터에 전화했습니까?", "왜 A/S센터 아저씨는 한스 씨한테 전화했습니까?", "A/S센터 아저씨는 오늘 저녁에 무엇을 하려고 합니까?"]))}
-{task("다", "Внимательно послушайте и повторите.", '<div class="box">' + ql(["오늘 저녁 일곱 시에 텔레비전에서 축구 경기를 합니다.", "그런데 다섯 시 반에 A/S센터 아저씨한테서 전화가 왔습니다."]) + '</div>')}
-{task("라", "Вставьте подходящие слова.", f'<div class="box" style="line-height:2.1;font-size:16px">{fill}</div>')}
+{task("가", "맞으면 O, 틀리면 X 하십시오.", ox(["한스 씨는 오늘 저녁에 축구 경기를 했습니다.", "한스 씨는 한국하고 독일 경기를 보고 싶었습니다.", "한스 씨는 텔레비전을 고치러 A/S센터에 갔습니다.", "A/S센터 아저씨는 텔레비전을 빨리 고쳤습니다.", "한스 씨는 텔레비전이 고장이 나서 축구 경기를 볼 수 없었습니다."]))}
+{task("나", "묻고 대답하십시오.", ql(["한스 씨는 오늘 왜 일찍 집에 갔습니까?", "한스 씨는 오늘 텔레비전에서 어떤 프로그램을 보고 싶었습니까?", "한스 씨는 왜 A/S센터에 전화했습니까?", "왜 A/S센터 아저씨는 한스 씨한테 전화했습니까?", "A/S센터 아저씨는 오늘 저녁에 무엇을 하려고 합니까?"]))}
+{task("다", "잘 듣고 따라하십시오.", '<div class="box">' + ql(["오늘 저녁 일곱 시에 텔레비전에서 축구 경기를 합니다.", "그런데 다섯 시 반에 A/S센터 아저씨한테서 전화가 왔습니다."]) + '</div>')}
+{task("라", "빈칸에 알맞은 말을 쓰십시오.", f'<div class="box" style="line-height:2.1;font-size:16px">{fill}</div>')}
 ''', '읽고말하기', tracks=[(51, 680)], cls='spread')
 
 page(f'''{sect("읽고말하기", "After Reading")}
-{task("가", "Как 한스 смог посмотреть матч? Придумайте его историю.", '<div class="prompt">한스 씨가 축구 경기를 봤어요? 어디에서 봤어요?</div><div class="box">' + lines(9, 36) + '</div>')}
-{task("나", "Напишите диалог 한스 и мастера (아저씨).", '<div class="box" style="font-size:16.5px;line-height:2"><span style="color:#1e8c86;font-weight:900">아저씨 :</span> 여보세요. A/S센터입니다. 한스 씨, 정말 죄송합니다.<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;다른 일이 많아서 여섯 시까지 갈 수 없어요.' + ''.join(f'<div style="display:flex;gap:10px;align-items:flex-end;height:46px"><span style="color:#1e8c86;font-weight:900;width:62px">{w} :</span><div style="flex:1;border-bottom:1.5px dashed rgba(30,140,134,.5);height:34px"></div></div>' for w in ["한스", "아저씨", "한스", "아저씨", "한스"]) + '</div>')}
+{task("가", "한스 씨는 어떻게 축구 경기를 볼 수 있었습니까? 이야기를 만들어 보십시오.", '<div class="prompt">한스 씨가 축구 경기를 봤어요? 어디에서 봤어요?</div><div class="box">' + lines(9, 36) + '</div>')}
+{task("나", "한스 씨와 A/S센터 아저씨의 대화를 써 보십시오.", '<div class="box" style="font-size:16.5px;line-height:2"><span style="color:#1e8c86;font-weight:900">아저씨 :</span> 여보세요. A/S센터입니다. 한스 씨, 정말 죄송합니다.<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;다른 일이 많아서 여섯 시까지 갈 수 없어요.' + ''.join(f'<div style="display:flex;gap:10px;align-items:flex-end;height:46px"><span style="color:#1e8c86;font-weight:900;width:62px">{w} :</span><div style="flex:1;border-bottom:1.5px dashed rgba(30,140,134,.5);height:34px"></div></div>' for w in ["한스", "아저씨", "한스", "아저씨", "한스"]) + '</div>')}
 ''', '읽고말하기')
 
 # --- 듣고말하기
 page(f'''{sect("듣고말하기", "Listening")}
 <div class="prompt">앤디 씨가 왜 늦었어요?</div>
 {img("L-01", 540)}
-{task("가", "Отметьте: верно — O, неверно — X.", ox(["앤디 씨가 일이 많아서 약속에 늦었어요.", "앤디 씨는 버스 정류장이 가까워서 보통 버스를 타요.", "앤디 씨는 핸드폰이 없어서 전화를 못 했어요.", "앤디 씨는 미나 씨 생일 파티에 갔어요.", "앤디 씨는 미나 씨한테 생일 카드를 줬어요."]))}
+{task("가", "맞으면 O, 틀리면 X 하십시오.", ox(["앤디 씨가 일이 많아서 약속에 늦었어요.", "앤디 씨는 버스 정류장이 가까워서 보통 버스를 타요.", "앤디 씨는 핸드폰이 없어서 전화를 못 했어요.", "앤디 씨는 미나 씨 생일 파티에 갔어요.", "앤디 씨는 미나 씨한테 생일 카드를 줬어요."]))}
 ''', '듣고말하기', tracks=[('52<br>53', 96)])
 
 page(f'''{sect("듣고말하기")}
-{task("나", "Задавайте вопросы и отвечайте.", ql(["앤디 씨는 약속 장소에 일찍 도착했어요?", "앤디 씨는 왜 자주 버스를 타요?", "앤디 씨는 왜 전화를 못 했어요?", "앤디 씨는 왜 미나 씨 생일 파티에 못 갔어요?", "앤디 씨는 오늘 왜 선물을 안 가지고 왔어요?"]))}
-{task("다", "Внимательно послушайте и заполните пропуски.", '<div class="box">' + dlg([("미나 :", ' 앤디 씨, <span class="blank"></span> 오후에는 차가 많아요.<br>왜 지하철을 안 탔어요?'), ("앤디 :", '<span class="blank" style="min-width:150px"></span>이 집에서 가까워서<br>저는 보통 버스를 타요.')]) + '</div>')}
-{task("라", "Внимательно послушайте и повторите.", '<div class="box">' + ql(["그럼 왜 전화를 안 했어요?", "괜찮아요, 앤디 씨."]) + '</div>')}
-{task("마", "Прочитайте краткое содержание, найдите и исправьте 3 ошибки.", '<div class="box" style="font-size:16.5px;line-height:1.95">&nbsp;&nbsp;오늘 앤디 씨는 미나 씨하고 약속이 있었어요. 그런데 배가 아파서 늦게 도착했어요. 앤디 씨는 공중전화가 없어서 미나 씨한테 전화할 수 없었어요. 그리고 생일 선물을 못 사서 선물도 줄 수 없었어요. 앤디 씨는 다음에 미나 씨한테 생일 선물을 주려고 해요.</div>' + ''.join(f'<div style="display:flex;gap:10px;align-items:flex-end;font-size:16px;font-weight:800;color:#1e8c86">{i}.<div style="flex:1;border-bottom:1.5px dashed rgba(30,140,134,.5);height:40px"></div><span>→</span><div style="flex:1;border-bottom:1.5px dashed rgba(30,140,134,.5);height:40px"></div></div>' for i in (1, 2, 3)))}
+{task("나", "묻고 대답하십시오.", ql(["앤디 씨는 약속 장소에 일찍 도착했어요?", "앤디 씨는 왜 자주 버스를 타요?", "앤디 씨는 왜 전화를 못 했어요?", "앤디 씨는 왜 미나 씨 생일 파티에 못 갔어요?", "앤디 씨는 오늘 왜 선물을 안 가지고 왔어요?"]))}
+{task("다", "잘 듣고 빈칸을 채우십시오.", '<div class="box">' + dlg([("미나 :", ' 앤디 씨, <span class="blank"></span> 오후에는 차가 많아요.<br>왜 지하철을 안 탔어요?'), ("앤디 :", '<span class="blank" style="min-width:150px"></span>이 집에서 가까워서<br>저는 보통 버스를 타요.')]) + '</div>')}
+{task("라", "잘 듣고 따라하십시오.", '<div class="box">' + ql(["그럼 왜 전화를 안 했어요?", "괜찮아요, 앤디 씨."]) + '</div>')}
+{task("마", "다음 요약문을 읽고 틀린 것 3개를 찾아서 고치십시오.", '<div class="box" style="font-size:16.5px;line-height:1.95">&nbsp;&nbsp;오늘 앤디 씨는 미나 씨하고 약속이 있었어요. 그런데 배가 아파서 늦게 도착했어요. 앤디 씨는 공중전화가 없어서 미나 씨한테 전화할 수 없었어요. 그리고 생일 선물을 못 사서 선물도 줄 수 없었어요. 앤디 씨는 다음에 미나 씨한테 생일 선물을 주려고 해요.</div>' + ''.join(f'<div style="display:flex;gap:10px;align-items:flex-end;font-size:16px;font-weight:800;color:#1e8c86">{i}.<div style="flex:1;border-bottom:1.5px dashed rgba(30,140,134,.5);height:40px"></div><span>→</span><div style="flex:1;border-bottom:1.5px dashed rgba(30,140,134,.5);height:40px"></div></div>' for i in (1, 2, 3)))}
 ''', '듣고말하기', tracks=[(54, 380), (55, 640)], cls='spread')
 
 # --- 단어
@@ -222,10 +221,10 @@ def col(title, ru, items):
     return f'<div class="col"><h4>{title}<small>{ru}</small></h4><ul>' + ''.join(f'<li><span class="mk">{M[k]}</span>{w}</li>' for k, w in items) + '</ul></div>'
 
 
-c1 = col("이유", "причины", [("d", "감기에 걸려서"), ("d", "건강이 안 좋아서"), ("d", "너무 피곤해서"), ("d", "다른 약속이 있어서"), ("d", "머리가 아파서"), ("d", "바빠서"), ("d", "배가 아파서"), ("d", "숙제가 많아서"), ("d", "시간이 없어서"), ("d", "시험이 있어서"), ("d", "일이 생겨서")])
-c2 = col("대화", "диалоги", [("n", "돈"), ("n", "번역"), ("n", "서류"), ("n", "표"), ("v", "끝내다"), ("v", "쉬다"), ("a", "필요하다"), ("d", "꼭"), ("d", "다이어트를 하다"), ("d", "살이 찌다")])
-c3 = col("읽고말하기", "чтение", [("n", "경기"), ("n", "아저씨"), ("n", "축구"), ("n", "팀"), ("n", "A/S센터"), ("v", "고치다"), ("v", "돌아오다"), ("v", "이기다"), ("d", "일찍"), ("d", "고장이 나다"), ("d", "기분이 좋다"), ("e", "죄송합니다."), ("e", "여섯 시까지 가겠습니다.")])
-c4 = col("듣고말하기", "аудирование", [("n", "공중전화"), ("n", "길"), ("n", "동전"), ("n", "생일 카드"), ("a", "늦다"), ("d", "가지고 오다"), ("d", "길이 막히다"), ("d", "보통"), ("d", "차가 많다"), ("e", "그래서, 뭐요?"), ("e", "그런데요?")])
+c1 = col("이유", "", [("d", "감기에 걸려서"), ("d", "건강이 안 좋아서"), ("d", "너무 피곤해서"), ("d", "다른 약속이 있어서"), ("d", "머리가 아파서"), ("d", "바빠서"), ("d", "배가 아파서"), ("d", "숙제가 많아서"), ("d", "시간이 없어서"), ("d", "시험이 있어서"), ("d", "일이 생겨서")])
+c2 = col("대화", "", [("n", "돈"), ("n", "번역"), ("n", "서류"), ("n", "표"), ("v", "끝내다"), ("v", "쉬다"), ("a", "필요하다"), ("d", "꼭"), ("d", "다이어트를 하다"), ("d", "살이 찌다")])
+c3 = col("읽고말하기", "", [("n", "경기"), ("n", "아저씨"), ("n", "축구"), ("n", "팀"), ("n", "A/S센터"), ("v", "고치다"), ("v", "돌아오다"), ("v", "이기다"), ("d", "일찍"), ("d", "고장이 나다"), ("d", "기분이 좋다"), ("e", "죄송합니다."), ("e", "여섯 시까지 가겠습니다.")])
+c4 = col("듣고말하기", "", [("n", "공중전화"), ("n", "길"), ("n", "동전"), ("n", "생일 카드"), ("a", "늦다"), ("d", "가지고 오다"), ("d", "길이 막히다"), ("d", "보통"), ("d", "차가 많다"), ("e", "그래서, 뭐요?"), ("e", "그런데요?")])
 page(f'''{sect("단어 · 표현")}
 <div class="legend"><span><span class="mk">■</span>동사</span><span><span class="mk">▲</span>형용사</span><span><span class="mk">●</span>명사</span><span><span class="mk">◆</span>표현 · 부사</span><span><span class="mk">□</span>기타</span></div>
 <div class="vocab">{c1}{c2}{c3}{c4}</div>''', '단어 · 표현')
