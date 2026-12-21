@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><title>6과 — практика</title><style>* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #12302f; font-family: "Noto Sans CJK KR", "Noto Sans", sans-serif; color: #10262a; }
+.page { width: 794px; height: 1123px; margin: 24px auto; padding: 34px 66px 60px 46px;
+  position: relative; overflow: hidden; display: flex; flex-direction: column; gap: 14px;
+  background:
+    radial-gradient(520px 380px at 88% 6%, rgba(255,255,255,.6), transparent 70%),
+    radial-gradient(460px 420px at 0% 55%, rgba(150,215,245,.5), transparent 70%),
+    radial-gradient(560px 420px at 100% 100%, rgba(200,245,222,.9), transparent 70%),
+    linear-gradient(172deg, #8ed2c8 0%, #a8dfd8 26%, #c4eae6 55%, #d6eef6 80%, #e8f6f6 100%); }
+.page.g { padding: 34px 46px 60px; justify-content: space-between; gap: 0; }
+.page > * { position: relative; z-index: 1; }
+.page > .track { position: absolute; z-index: 2; }
+.page > .pnum { position: absolute; }
+
+/* decor */
+.gem { position: absolute !important; z-index: 0 !important; transform: rotate(45deg); border-radius: 3px; }
+.gem.g { background: linear-gradient(135deg,#b9ffd8 0%,#2fd07f 35%,#0b7a43 70%,#5df0a6 100%); box-shadow: 0 0 10px rgba(60,230,140,.55); }
+.gem.b { background: linear-gradient(135deg,#e6f8ff 0%,#6cc8f0 38%,#1c6fa8 72%,#a8e4ff 100%); box-shadow: 0 0 9px rgba(90,190,250,.6); }
+.orb { position: absolute !important; z-index: 0 !important; border-radius: 50%;
+  background: radial-gradient(circle at 32% 28%, rgba(255,255,255,.95), rgba(255,255,255,.25) 30%, rgba(170,225,255,.25) 60%, rgba(180,245,215,.5) 100%);
+  border: 1.5px solid rgba(255,255,255,.75); box-shadow: inset -6px -8px 18px rgba(90,180,200,.3), 0 8px 24px rgba(30,100,110,.15); }
+
+/* glass */
+.glass, .topbar, .card, .tbl, .pnum, .conv > span, .prompt, .box, .vocab .col, .imgcard, .bubble, .cards span, .ox, .q9 {
+  border: 1.5px solid transparent;
+  background:
+    linear-gradient(155deg, rgba(255,255,255,.74), rgba(255,255,255,.4)) padding-box,
+    linear-gradient(135deg, rgba(255,255,255,.95), #a6e8d2 30%, #9fd0f2 60%, #ffffff 85%, #b6ead8) border-box;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.95), inset 0 -10px 24px rgba(170,232,222,.28), 0 9px 24px rgba(30,100,110,.15);
+}
+
+.topbar { display: flex; justify-content: space-between; align-items: center; padding: 9px 12px 9px 18px;
+  border-radius: 999px; font-size: 12px; letter-spacing: .1em; color: #2f5a5c; }
+.topbar b { font-size: 16px; font-weight: 900; letter-spacing: 0; color: #10262a; display: flex; align-items: center; gap: 10px; }
+.topbar b::before { content: ""; width: 18px; height: 18px; border-radius: 6px; transform: rotate(45deg) scale(.8);
+  background: linear-gradient(135deg,#b9ffd8,#2fd07f 40%,#0b7a43); box-shadow: 0 0 8px rgba(60,230,140,.6); }
+.topbar span { background: #0f1f22; color: #fff; padding: 6px 16px; border-radius: 999px; font-weight: 700; font-size: 12px; }
+.pnum { left: 50%; transform: translateX(-50%); bottom: 14px; width: 32px; height: 32px; line-height: 29px;
+  text-align: center; border-radius: 50%; font-size: 13px; font-weight: 800; color: #10262a; }
+
+/* grammar */
+h1 { font-size: 46px; font-weight: 900; line-height: 1.05; letter-spacing: -.02em; }
+h1 small { display: block; font-size: 21px; font-weight: 700; color: #1e7f7a; letter-spacing: 0; margin-top: 8px; }
+h2 { font-size: 30px; font-weight: 900; line-height: 1.1; letter-spacing: -.015em; }
+h3 { font-size: 20px; font-weight: 800; line-height: 1.3; display: flex; gap: 10px; align-items: center; }
+h3 .n { display: inline-block; min-width: 32px; height: 32px; border-radius: 999px; background: #0f1f22; color: #fff;
+  font-size: 16px; text-align: center; line-height: 32px; flex: none; box-shadow: 0 4px 10px rgba(10,40,40,.25); }
+.intro { border-radius: 22px; padding: 14px 22px; display: flex; flex-direction: column; gap: 4px; }
+.intro p, .intro li { font-size: 16.5px; line-height: 1.6; }
+.intro ul { padding-left: 20px; }
+.sec { display: flex; flex-direction: column; gap: 12px; }
+.block { display: flex; flex-direction: column; gap: 10px; }
+.conv { display: flex; flex-wrap: wrap; gap: 8px 10px; font-size: 17px; }
+.conv > span { padding: 6px 16px; border-radius: 999px; }
+.conv b { font-weight: 900; }
+.conv .arrow { color: #1e8c86; margin: 0 6px; font-weight: 900; }
+.conv .p { color: #1e8c86; font-weight: 800; }
+.ex { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.card { border-radius: 18px; padding: 11px 16px; font-size: 17px; line-height: 1.5; }
+.card .tr { display: block; font-size: 14.5px; color: #3d6466; margin-top: 2px; }
+.card b, .hl { color: #0d6f6a; font-weight: 900; }
+.tbl { border-radius: 18px; padding: 4px; overflow: hidden; }
+table { border-collapse: separate; border-spacing: 0; font-size: 16.5px; width: 100%; }
+th, td { padding: 8px 12px; text-align: center; border-bottom: 1px solid rgba(40,140,140,.2); }
+tr:last-child td { border-bottom: none; }
+th { font-weight: 800; color: #fff; background: #0f1f22; }
+th:first-child { border-top-left-radius: 14px; } th:last-child { border-top-right-radius: 14px; }
+td.rowh { font-weight: 800; color: #2f5a5c; }
+td.sep { border-left: 1.5px solid rgba(40,140,140,.25); }
+
+/* practice */
+.sect { display: flex; align-items: center; gap: 12px; }
+.sect .chip { background: #0f1f22; color: #fff; font-weight: 800; font-size: 15px; padding: 5px 14px; border-radius: 999px; white-space: nowrap; box-shadow: 0 4px 12px rgba(10,40,40,.25); }
+.sect h2 { font-size: 29px; }
+.sect .ru { font-size: 15px; color: #2f5a5c; font-weight: 700; }
+.track { position: absolute; right: 0; width: 48px; background: #0f1f22; color: #fff; border-radius: 12px 0 0 12px;
+  text-align: center; padding: 8px 0 8px 4px; font-weight: 900; font-size: 19px; line-height: 1.1; box-shadow: -4px 6px 16px rgba(10,40,40,.25); }
+.track small { display: block; font-size: 9px; font-weight: 700; letter-spacing: .08em; color: #b9ffd8; margin-bottom: 4px; }
+.prompt { font-size: 15.5px; font-weight: 700; border-radius: 16px; padding: 9px 16px; line-height: 1.5; }
+.prompt .k { display: inline-block; font-size: 11px; font-weight: 800; letter-spacing: .08em; color: #fff; background: linear-gradient(135deg,#1e9c92,#3f9fd6); border-radius: 6px; padding: 1px 8px; margin-right: 8px; vertical-align: 2px; }
+.dlg { display: grid; grid-template-columns: 58px 1fr; row-gap: 5px; font-size: 16.5px; line-height: 1.5; padding: 0 6px; }
+.dlg .n { font-weight: 900; color: #1e8c86; }
+.box { border-radius: 16px; padding: 10px 16px; font-size: 15.5px; line-height: 1.7; }
+.box .lbl { font-size: 11.5px; color: #2f6a6a; font-weight: 800; letter-spacing: .05em; display: block; }
+.row { display: flex; gap: 14px; align-items: stretch; }
+.task { display: flex; flex-direction: column; gap: 8px; }
+.task h3 { font-size: 18.5px; }
+.task h3 .l { display: inline-block; min-width: 28px; height: 28px; border-radius: 50%; background: #0f1f22; color: #fff;
+  font-size: 14px; text-align: center; line-height: 28px; box-shadow: 0 4px 10px rgba(10,40,40,.25); flex: none; }
+ol.q { padding-left: 24px; font-size: 16px; line-height: 1.75; }
+ul.b { padding-left: 20px; font-size: 16px; line-height: 1.75; }
+.cards { display: flex; flex-wrap: wrap; gap: 8px; }
+.cards span { border-radius: 999px; padding: 4px 14px; font-size: 15.5px; font-weight: 700; }
+.bubble { border-radius: 16px; padding: 8px 16px; font-size: 16px; font-weight: 700; display: inline-block; }
+.blank { display: inline-block; min-width: 110px; border-bottom: 1.5px solid #1e8c86; }
+.lines div { border-bottom: 1.5px dashed rgba(30,140,134,.45); height: 32px; }
+.ox { border-radius: 16px; padding: 6px 16px; }
+.ox div { display: flex; justify-content: space-between; font-size: 16px; line-height: 2; gap: 12px; }
+.ox div i { font-style: normal; color: #1e8c86; font-weight: 800; white-space: nowrap; }
+.imgcard { border-radius: 18px; padding: 6px; overflow: hidden; position: relative; }
+.imgcard img { width: 100%; height: 100%; object-fit: cover; border-radius: 13px; display: block; }
+.imgcard .no { position: absolute; top: 12px; left: 12px; width: 30px; height: 30px; border-radius: 50%; background: #0f1f22; color: #fff;
+  font-weight: 900; font-size: 15px; text-align: center; line-height: 30px; box-shadow: 0 3px 8px rgba(0,0,0,.25); }
+.frames { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 14px; }
+.frame { display: flex; flex-direction: column; gap: 4px; }
+.frame .note { border-bottom: 1.5px dashed rgba(30,140,134,.5); height: 30px; }
+.q9 { border-radius: 18px; display: flex; align-items: center; justify-content: center; position: relative; }
+.q9 span { font-size: 130px; font-weight: 900; background: linear-gradient(135deg,#1e9c92,#3f9fd6); -webkit-background-clip: text; color: transparent; }
+.fn { font-size: 12px; color: #3d6466; }
+.vocab { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.vocab .col { border-radius: 18px; padding: 12px 18px; }
+.vocab h4 { font-size: 21px; font-weight: 900; margin-bottom: 4px; }
+.vocab h4 small { font-size: 13px; color: #2f6a6a; font-weight: 700; margin-left: 6px; }
+.vocab ul { columns: 2; column-gap: 14px; }
+.vocab li { list-style: none; font-size: 17px; line-height: 2.05; break-inside: avoid; }
+.mk { display: inline-block; width: 20px; color: #1e8c86; }
+.legend { display: flex; gap: 18px; font-size: 15px; flex-wrap: wrap; }
+.legend .mk { width: auto; margin-right: 4px; }
+.page.spread { justify-content: space-between; }
+.vocab { grid-template-columns: 1fr; gap: 12px; }
+.vocab ul { columns: 3; column-gap: 16px; }
+.vocab li { line-height: 1.95; }
+</style></head><body>
+<section class="page "><i class="gem g" style="width:18px;height:18px;top:90px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:140px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:700px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:420px;left:20px"></i><i class="orb" style="width:90px;height:90px;bottom:-30px;right:-30px"></i>
+  <div class="topbar"><b>6과 · -(으)려고 하다</b><span>말하기</span></div>
+  <div class="track" style="top:560px"><small>AUDIO</small>48</div>
+  <div class="sect"><span class="chip">말하기 · 문법3</span><h2>-(으)려고 해요</h2></div>
+<div class="prompt"><span class="k">FOCUS</span>Посмотрите, как говорят о планах.</div>
+<div class="dlg"><span class="n">A</span><span>올해 어떤 계획이 있어요?</span><span class="n">B</span><span>매일 운동을 <b>하려고 해요</b>.</span></div>
+<div class="prompt"><span class="k">PRACTICE</span>Задавайте вопросы и отвечайте.</div>
+<div class="row" style="gap:10px;align-items:center"><span class="bubble">A: 이번 방학 때 뭐 할 거예요?</span><span class="bubble">B: 여행을 가려고 해요.</span></div>
+<div class="cards"><span>① 여행을 가다</span><span>② 책을 많이 읽다</span><span>③ 열심히 공부하다</span><span>④ 아르바이트를 하다</span></div>
+<div class="prompt"><span class="k">ACTIVITY</span>Поговорите с одноклассниками.</div>
+<div class="cards"><span>내일 뭐 해요?</span><span>주말에 뭐 할 거예요?</span><span>내년에도 한국어 공부를 하려고 해요?</span></div>
+<div style="height:12px"></div>
+<div class="sect"><span class="chip">말하기 · 대화2</span><h2>운동을 하려고 해요</h2></div>
+<div class="prompt"><span class="k">LET'S TALK</span>Расскажите знакомому, что вы решили начать заниматься спортом.</div>
+<div class="dlg"><span class="n">앤디</span><span>내일부터 아침 운동을 하려고 해요.</span><span class="n">미나</span><span>왜요?</span><span class="n">앤디</span><span>요즘 건강이 안 좋아서요.</span><span class="n">미나</span><span>그래요? 그럼 내일부터 운동을 꼭 하세요.</span></div>
+<div class="box"><span class="lbl">ПОВТОРИТЕ ДИАЛОГ, ЗАМЕНЯЯ РЕПЛИКИ 앤디 СЛОВАМИ НИЖЕ</span>
+<div class="row" style="margin-top:6px"><div style="flex:1"><div class="cards"><span>아침 운동을 하다</span><span>다이어트를 하다</span><span>중국어를 배우다</span><span>공부를 열심히 하다</span><span>아르바이트를 하다</span></div></div><div style="flex:1"><div class="cards"><span>요즘 건강이 안 좋다</span><span>살이 많이 찌다</span><span>중국에 가고 싶다</span><span>다음 주에 시험이 있다</span><span>돈이 필요하다</span></div></div></div></div>
+<div class="prompt"><span class="k">LET'S TRY</span>Расскажите одноклассникам о своих планах и о том, почему вы так решили.</div>
+
+  <div class="pnum">2</div>
+</section>
+<section class="page "><i class="gem g" style="width:18px;height:18px;top:127px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:193px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:741px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:449px;left:20px"></i><i class="orb" style="width:97px;height:97px;bottom:-30px;left:-30px"></i>
+  <div class="topbar"><b>6과 · -(으)려고 하다</b><span>말하기 · 과제</span></div>
+  <div class="track" style="top:96px"><small>AUDIO</small>49</div>
+  <div class="sect"><span class="chip">말하기 · 대화3</span><h2>시간이 없어서 못 만들었어요</h2></div>
+<div class="prompt"><span class="k">LET'S TALK</span>Объясните коллеге, почему вы ещё не сделали документы.</div>
+<div class="dlg"><span class="n">동료</span><span>수잔 씨, 서류를 만들었어요?</span><span class="n">수잔</span><span>아니요, 아직 못 만들었어요.</span><span class="n">동료</span><span>왜요?</span><span class="n">수잔</span><span>시간이 없어서 못 만들었어요.</span><span class="n">동료</span><span>그럼 언제 만들 거예요?</span><span class="n">수잔</span><span>오늘 세 시까지 만들려고 해요.</span></div>
+<div class="box"><span class="lbl">ПОВТОРИТЕ ДИАЛОГ, ЗАМЕНЯЯ РЕПЛИКИ 수잔 И КОЛЛЕГИ СЛОВАМИ НИЖЕ</span>
+<div class="row" style="margin-top:6px"><div style="flex:1"><div class="cards"><span>서류를 만들다</span><span>이메일을 보내다</span><span>일을 끝내다</span><span>번역을 끝내다</span></div></div><div style="flex:1"><div class="cards"><span>시간이 없다</span><span>바쁘다</span><span>다른 일이 있다</span><span>너무 많다</span></div></div></div></div>
+<div class="prompt"><span class="k">LET'S TRY</span>Разыграйте похожий диалог.</div>
+<div style="height:14px"></div>
+<div class="sect"><span class="chip">과제</span><h2>연극을 해 보세요</h2><span class="ru">Разыграйте сценку</span></div>
+<div class="box"><span class="lbl">ПОДГОТОВКА</span>Посмотрите на картинки.</div>
+<div class="box"><span class="lbl">ЗАДАНИЕ</span>
+<b>1.</b> ① В группе придумайте историю 앤디.<br>&nbsp;&nbsp;&nbsp;&nbsp;② Подготовьте выступление.<br>&nbsp;&nbsp;&nbsp;&nbsp;③ Расскажите историю 앤디 одноклассникам.<br>
+<b>2.</b> ① Выберите самую интересную историю и подготовьте по ней сценку.<br>&nbsp;&nbsp;&nbsp;&nbsp;② Разыграйте сценку.</div>
+<div class="prompt">Что делает 앤디 на каждой картинке? Запишите под картинками.</div>
+<div class="bubble" style="align-self:flex-start">Пример: «앤디 씨가 방학 때 제주도에 여행을 갔어요.»</div>
+
+  <div class="pnum">3</div>
+</section>
+<section class="page "><i class="gem g" style="width:18px;height:18px;top:164px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:246px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:782px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:478px;left:20px"></i><i class="orb" style="width:104px;height:104px;bottom:-30px;right:-30px"></i>
+  <div class="topbar"><b>6과 · -(으)려고 하다</b><span>과제</span></div>
+  
+  <div class="sect"><span class="chip">과제</span><h2>앤디 씨의 이야기</h2></div>
+<div class="frames"><div class="frame"><div class="imgcard" style="height:236px;width:100%"><img src="file:///home/user/ppt-master/projects/ryeogo_lesson/images/T-01.png"><span class="no">1</span></div><div class="note"></div></div><div class="frame"><div class="imgcard" style="height:236px;width:100%"><img src="file:///home/user/ppt-master/projects/ryeogo_lesson/images/T-02.png"><span class="no">2</span></div><div class="note"></div></div><div class="frame"><div class="imgcard" style="height:236px;width:100%"><img src="file:///home/user/ppt-master/projects/ryeogo_lesson/images/T-03.png"><span class="no">3</span></div><div class="note"></div></div><div class="frame"><div class="imgcard" style="height:236px;width:100%"><img src="file:///home/user/ppt-master/projects/ryeogo_lesson/images/T-04.png"><span class="no">4</span></div><div class="note"></div></div><div class="frame"><div class="imgcard" style="height:236px;width:100%"><img src="file:///home/user/ppt-master/projects/ryeogo_lesson/images/T-05.png"><span class="no">5</span></div><div class="note"></div></div><div class="frame"><div class="imgcard" style="height:236px;width:100%"><img src="file:///home/user/ppt-master/projects/ryeogo_lesson/images/T-06.png"><span class="no">6</span></div><div class="note"></div></div></div>
+  <div class="pnum">4</div>
+</section>
+<section class="page "><i class="gem g" style="width:18px;height:18px;top:201px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:299px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:823px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:507px;left:20px"></i><i class="orb" style="width:111px;height:111px;bottom:-30px;left:-30px"></i>
+  <div class="topbar"><b>6과 · -(으)려고 하다</b><span>과제</span></div>
+  
+  <div class="sect"><span class="chip">과제</span><h2>앤디 씨의 이야기</h2></div>
+<div class="frames"><div class="frame"><div class="imgcard" style="height:236px;width:100%"><img src="file:///home/user/ppt-master/projects/ryeogo_lesson/images/T-07.png"><span class="no">7</span></div><div class="note"></div></div><div class="frame"><div class="imgcard" style="height:236px;width:100%"><img src="file:///home/user/ppt-master/projects/ryeogo_lesson/images/T-08.png"><span class="no">8</span></div><div class="note"></div></div><div class="frame"><div class="q9" style="height:236px"><span>?</span><span class="no" style="position:absolute;top:12px;left:12px;width:30px;height:30px;border-radius:50%;background:#0f1f22;color:#fff;font-size:15px;line-height:30px;text-align:center;-webkit-background-clip:border-box">9</span></div><div class="note"></div></div><div class="frame"><div class="imgcard" style="height:236px;width:100%"><img src="file:///home/user/ppt-master/projects/ryeogo_lesson/images/T-10.png"><span class="no">10</span></div><div class="note"></div></div></div>
+<div class="box" style="flex:1;display:flex;flex-direction:column"><span class="lbl">ПОСЛЕ ЗАДАНИЯ · ЗАПИШИТЕ НОВЫЕ ВЫРАЖЕНИЯ</span>
+<div class="lines" style="flex:1;display:flex;flex-direction:column;justify-content:space-evenly"><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div></div>
+  <div class="pnum">5</div>
+</section>
+<section class="page "><i class="gem g" style="width:18px;height:18px;top:238px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:352px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:864px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:536px;left:20px"></i><i class="orb" style="width:118px;height:118px;bottom:-30px;right:-30px"></i>
+  <div class="topbar"><b>6과 · -(으)려고 하다</b><span>읽고말하기</span></div>
+  <div class="track" style="top:700px"><small>AUDIO</small>50</div>
+  <div class="sect"><span class="chip">읽고말하기</span><h2>Reading</h2></div>
+<div class="prompt">텔레비전이 고장이 났습니다. 그래서 한스 씨는 어떻게 했습니까?</div>
+<div class="imgcard" style="height:440px;width:100%"><img src="file:///home/user/ppt-master/projects/ryeogo_lesson/images/R-01.png"></div>
+<div class="box" style="font-size:16px;line-height:1.85;padding:14px 20px;text-indent:0">&nbsp;&nbsp;한스 씨는 오늘 일찍 집에 돌아왔습니다. 오늘 저녁 일곱 시에 텔레비전에서 축구 경기를 합니다. 한국하고 독일 경기입니다. 한스 씨는 축구를 좋아해서 꼭 보고 싶었습니다. 그런데 한스 씨 텔레비전이 고장이 났습니다. 한스 씨는 A/S센터에 전화했습니다.<br>
+&nbsp;&nbsp;“아저씨, 텔레비전이 고장났어요. 오늘 저녁 여섯 시까지 텔레비전을 고치러 올 수 있어요?”<br>
+&nbsp;&nbsp;“네, 여섯 시까지 가겠습니다.”<br>
+&nbsp;&nbsp;한스 씨는 기분이 정말 좋았습니다. 그런데 다섯 시 반에 A/S센터 아저씨한테서 전화가 왔습니다.<br>
+&nbsp;&nbsp;“여보세요. A/S센터입니다. 한스 씨, 정말 죄송합니다. 다른 일이 많아서 여섯 시까지 갈 수 없어요.”<br>
+&nbsp;&nbsp;“네? 어떻게 해요? 제가 오늘 저녁에 축구 경기를 꼭 보고 싶어요. 독일하고 한국 축구 경기예요.”<br>
+&nbsp;&nbsp;“저도 오늘 저녁에 그 축구 경기를 보려고 해요.”<br>
+<div style="text-align:center;letter-spacing:.3em">……</div>
+&nbsp;&nbsp;한스 씨는 축구 경기를 볼 수 있었습니다. 한스 씨는 독일 팀이 이겨서 기분이 아주 좋았습니다.</div>
+
+  <div class="pnum">6</div>
+</section>
+<section class="page spread"><i class="gem g" style="width:18px;height:18px;top:275px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:405px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:905px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:565px;left:20px"></i><i class="orb" style="width:125px;height:125px;bottom:-30px;left:-30px"></i>
+  <div class="topbar"><b>6과 · -(으)려고 하다</b><span>읽고말하기</span></div>
+  <div class="track" style="top:680px"><small>AUDIO</small>51</div>
+  <div class="sect"><span class="chip">읽고말하기</span></div>
+<div class="task"><h3><span class="l">가</span>Отметьте: верно — O, неверно — X.</h3><div class="ox"><div><span>1. 한스 씨는 오늘 저녁에 축구 경기를 했습니다.</span><i>(&nbsp;&nbsp;&nbsp;&nbsp;)</i></div><div><span>2. 한스 씨는 한국하고 독일 경기를 보고 싶었습니다.</span><i>(&nbsp;&nbsp;&nbsp;&nbsp;)</i></div><div><span>3. 한스 씨는 텔레비전을 고치러 A/S센터에 갔습니다.</span><i>(&nbsp;&nbsp;&nbsp;&nbsp;)</i></div><div><span>4. A/S센터 아저씨는 텔레비전을 빨리 고쳤습니다.</span><i>(&nbsp;&nbsp;&nbsp;&nbsp;)</i></div><div><span>5. 한스 씨는 텔레비전이 고장이 나서 축구 경기를 볼 수 없었습니다.</span><i>(&nbsp;&nbsp;&nbsp;&nbsp;)</i></div></div></div>
+<div class="task"><h3><span class="l">나</span>Задавайте вопросы и отвечайте.</h3><ol class="q"><li>한스 씨는 오늘 왜 일찍 집에 갔습니까?</li><li>한스 씨는 오늘 텔레비전에서 어떤 프로그램을 보고 싶었습니까?</li><li>한스 씨는 왜 A/S센터에 전화했습니까?</li><li>왜 A/S센터 아저씨는 한스 씨한테 전화했습니까?</li><li>A/S센터 아저씨는 오늘 저녁에 무엇을 하려고 합니까?</li></ol></div>
+<div class="task"><h3><span class="l">다</span>Внимательно послушайте и повторите.</h3><div class="box"><ol class="q"><li>오늘 저녁 일곱 시에 텔레비전에서 축구 경기를 합니다.</li><li>그런데 다섯 시 반에 A/S센터 아저씨한테서 전화가 왔습니다.</li></ol></div></div>
+<div class="task"><h3><span class="l">라</span>Вставьте подходящие слова.</h3><div class="box" style="line-height:2.1;font-size:16px">한스 씨는 축구 ㄱ <span class="blank"></span>를 보고 싶어서 일찍 집에 돌아왔습니다. 그런데 텔레비전이 ㄱ <span class="blank"></span>서 A/S센터에 전화했습니다. A/S센터 아저씨가 말했습니다. “여섯 시까지 가겠습니다.”<br>그런데 다섯 시 반에 A/S센터 아저씨한테서 전화가 ㅇ <span class="blank"></span>. “정말 죄송합니다. 다른 일이 많아서 여섯 시까지 갈 수 없어요.”<br>하지만 한스 씨는 축구 경기를 볼 수 있었습니다. 한스 씨는 독일 팀이 ㅇ <span class="blank"></span>서 기분이 아주 좋았습니다.</div></div>
+
+  <div class="pnum">7</div>
+</section>
+<section class="page "><i class="gem g" style="width:18px;height:18px;top:312px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:178px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:946px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:594px;left:20px"></i><i class="orb" style="width:92px;height:92px;bottom:-30px;right:-30px"></i>
+  <div class="topbar"><b>6과 · -(으)려고 하다</b><span>읽고말하기</span></div>
+  
+  <div class="sect"><span class="chip">읽고말하기</span><h2>After Reading</h2></div>
+<div class="task"><h3><span class="l">가</span>Как 한스 смог посмотреть матч? Придумайте его историю.</h3><div class="prompt">한스 씨가 축구 경기를 봤어요? 어디에서 봤어요?</div><div class="box"><div class="lines"><div style="height:36px"></div><div style="height:36px"></div><div style="height:36px"></div><div style="height:36px"></div><div style="height:36px"></div><div style="height:36px"></div><div style="height:36px"></div><div style="height:36px"></div><div style="height:36px"></div></div></div></div>
+<div class="task"><h3><span class="l">나</span>Напишите диалог 한스 и мастера (아저씨).</h3><div class="box" style="font-size:16.5px;line-height:2"><span style="color:#1e8c86;font-weight:900">아저씨 :</span> 여보세요. A/S센터입니다. 한스 씨, 정말 죄송합니다.<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;다른 일이 많아서 여섯 시까지 갈 수 없어요.<div style="display:flex;gap:10px;align-items:flex-end;height:46px"><span style="color:#1e8c86;font-weight:900;width:62px">한스 :</span><div style="flex:1;border-bottom:1.5px dashed rgba(30,140,134,.5);height:34px"></div></div><div style="display:flex;gap:10px;align-items:flex-end;height:46px"><span style="color:#1e8c86;font-weight:900;width:62px">아저씨 :</span><div style="flex:1;border-bottom:1.5px dashed rgba(30,140,134,.5);height:34px"></div></div><div style="display:flex;gap:10px;align-items:flex-end;height:46px"><span style="color:#1e8c86;font-weight:900;width:62px">한스 :</span><div style="flex:1;border-bottom:1.5px dashed rgba(30,140,134,.5);height:34px"></div></div><div style="display:flex;gap:10px;align-items:flex-end;height:46px"><span style="color:#1e8c86;font-weight:900;width:62px">아저씨 :</span><div style="flex:1;border-bottom:1.5px dashed rgba(30,140,134,.5);height:34px"></div></div><div style="display:flex;gap:10px;align-items:flex-end;height:46px"><span style="color:#1e8c86;font-weight:900;width:62px">한스 :</span><div style="flex:1;border-bottom:1.5px dashed rgba(30,140,134,.5);height:34px"></div></div></div></div>
+
+  <div class="pnum">8</div>
+</section>
+<section class="page "><i class="gem g" style="width:18px;height:18px;top:349px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:231px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:737px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:423px;left:20px"></i><i class="orb" style="width:99px;height:99px;bottom:-30px;left:-30px"></i>
+  <div class="topbar"><b>6과 · -(으)려고 하다</b><span>듣고말하기</span></div>
+  <div class="track" style="top:96px"><small>AUDIO</small>52<br>53</div>
+  <div class="sect"><span class="chip">듣고말하기</span><h2>Listening</h2></div>
+<div class="prompt">앤디 씨가 왜 늦었어요?</div>
+<div class="imgcard" style="height:540px;width:100%"><img src="file:///home/user/ppt-master/projects/ryeogo_lesson/images/L-01.png"></div>
+<div class="task"><h3><span class="l">가</span>Отметьте: верно — O, неверно — X.</h3><div class="ox"><div><span>1. 앤디 씨가 일이 많아서 약속에 늦었어요.</span><i>(&nbsp;&nbsp;&nbsp;&nbsp;)</i></div><div><span>2. 앤디 씨는 버스 정류장이 가까워서 보통 버스를 타요.</span><i>(&nbsp;&nbsp;&nbsp;&nbsp;)</i></div><div><span>3. 앤디 씨는 핸드폰이 없어서 전화를 못 했어요.</span><i>(&nbsp;&nbsp;&nbsp;&nbsp;)</i></div><div><span>4. 앤디 씨는 미나 씨 생일 파티에 갔어요.</span><i>(&nbsp;&nbsp;&nbsp;&nbsp;)</i></div><div><span>5. 앤디 씨는 미나 씨한테 생일 카드를 줬어요.</span><i>(&nbsp;&nbsp;&nbsp;&nbsp;)</i></div></div></div>
+
+  <div class="pnum">9</div>
+</section>
+<section class="page spread"><i class="gem g" style="width:18px;height:18px;top:386px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:284px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:778px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:452px;left:20px"></i><i class="orb" style="width:106px;height:106px;bottom:-30px;right:-30px"></i>
+  <div class="topbar"><b>6과 · -(으)려고 하다</b><span>듣고말하기</span></div>
+  <div class="track" style="top:380px"><small>AUDIO</small>54</div><div class="track" style="top:640px"><small>AUDIO</small>55</div>
+  <div class="sect"><span class="chip">듣고말하기</span></div>
+<div class="task"><h3><span class="l">나</span>Задавайте вопросы и отвечайте.</h3><ol class="q"><li>앤디 씨는 약속 장소에 일찍 도착했어요?</li><li>앤디 씨는 왜 자주 버스를 타요?</li><li>앤디 씨는 왜 전화를 못 했어요?</li><li>앤디 씨는 왜 미나 씨 생일 파티에 못 갔어요?</li><li>앤디 씨는 오늘 왜 선물을 안 가지고 왔어요?</li></ol></div>
+<div class="task"><h3><span class="l">다</span>Внимательно послушайте и заполните пропуски.</h3><div class="box"><div class="dlg"><span class="n">미나 :</span><span> 앤디 씨, <span class="blank"></span> 오후에는 차가 많아요.<br>왜 지하철을 안 탔어요?</span><span class="n">앤디 :</span><span><span class="blank" style="min-width:150px"></span>이 집에서 가까워서<br>저는 보통 버스를 타요.</span></div></div></div>
+<div class="task"><h3><span class="l">라</span>Внимательно послушайте и повторите.</h3><div class="box"><ol class="q"><li>그럼 왜 전화를 안 했어요?</li><li>괜찮아요, 앤디 씨.</li></ol></div></div>
+<div class="task"><h3><span class="l">마</span>Прочитайте краткое содержание, найдите и исправьте 3 ошибки.</h3><div class="box" style="font-size:16.5px;line-height:1.95">&nbsp;&nbsp;오늘 앤디 씨는 미나 씨하고 약속이 있었어요. 그런데 배가 아파서 늦게 도착했어요. 앤디 씨는 공중전화가 없어서 미나 씨한테 전화할 수 없었어요. 그리고 생일 선물을 못 사서 선물도 줄 수 없었어요. 앤디 씨는 다음에 미나 씨한테 생일 선물을 주려고 해요.</div><div style="display:flex;gap:10px;align-items:flex-end;font-size:16px;font-weight:800;color:#1e8c86">1.<div style="flex:1;border-bottom:1.5px dashed rgba(30,140,134,.5);height:40px"></div><span>→</span><div style="flex:1;border-bottom:1.5px dashed rgba(30,140,134,.5);height:40px"></div></div><div style="display:flex;gap:10px;align-items:flex-end;font-size:16px;font-weight:800;color:#1e8c86">2.<div style="flex:1;border-bottom:1.5px dashed rgba(30,140,134,.5);height:40px"></div><span>→</span><div style="flex:1;border-bottom:1.5px dashed rgba(30,140,134,.5);height:40px"></div></div><div style="display:flex;gap:10px;align-items:flex-end;font-size:16px;font-weight:800;color:#1e8c86">3.<div style="flex:1;border-bottom:1.5px dashed rgba(30,140,134,.5);height:40px"></div><span>→</span><div style="flex:1;border-bottom:1.5px dashed rgba(30,140,134,.5);height:40px"></div></div></div>
+
+  <div class="pnum">10</div>
+</section>
+<section class="page "><i class="gem g" style="width:18px;height:18px;top:123px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:337px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:819px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:481px;left:20px"></i><i class="orb" style="width:113px;height:113px;bottom:-30px;left:-30px"></i>
+  <div class="topbar"><b>6과 · -(으)려고 하다</b><span>단어 · 표현</span></div>
+  
+  <div class="sect"><span class="chip">단어 · 표현</span></div>
+<div class="legend"><span><span class="mk">■</span>동사</span><span><span class="mk">▲</span>형용사</span><span><span class="mk">●</span>명사</span><span><span class="mk">◆</span>표현 · 부사</span><span><span class="mk">□</span>기타</span></div>
+<div class="vocab"><div class="col"><h4>이유<small>причины</small></h4><ul><li><span class="mk">◆</span>감기에 걸려서</li><li><span class="mk">◆</span>건강이 안 좋아서</li><li><span class="mk">◆</span>너무 피곤해서</li><li><span class="mk">◆</span>다른 약속이 있어서</li><li><span class="mk">◆</span>머리가 아파서</li><li><span class="mk">◆</span>바빠서</li><li><span class="mk">◆</span>배가 아파서</li><li><span class="mk">◆</span>숙제가 많아서</li><li><span class="mk">◆</span>시간이 없어서</li><li><span class="mk">◆</span>시험이 있어서</li><li><span class="mk">◆</span>일이 생겨서</li></ul></div><div class="col"><h4>대화<small>диалоги</small></h4><ul><li><span class="mk">●</span>돈</li><li><span class="mk">●</span>번역</li><li><span class="mk">●</span>서류</li><li><span class="mk">●</span>표</li><li><span class="mk">■</span>끝내다</li><li><span class="mk">■</span>쉬다</li><li><span class="mk">▲</span>필요하다</li><li><span class="mk">◆</span>꼭</li><li><span class="mk">◆</span>다이어트를 하다</li><li><span class="mk">◆</span>살이 찌다</li></ul></div><div class="col"><h4>읽고말하기<small>чтение</small></h4><ul><li><span class="mk">●</span>경기</li><li><span class="mk">●</span>아저씨</li><li><span class="mk">●</span>축구</li><li><span class="mk">●</span>팀</li><li><span class="mk">●</span>A/S센터</li><li><span class="mk">■</span>고치다</li><li><span class="mk">■</span>돌아오다</li><li><span class="mk">■</span>이기다</li><li><span class="mk">◆</span>일찍</li><li><span class="mk">◆</span>고장이 나다</li><li><span class="mk">◆</span>기분이 좋다</li><li><span class="mk">□</span>죄송합니다.</li><li><span class="mk">□</span>여섯 시까지 가겠습니다.</li></ul></div><div class="col"><h4>듣고말하기<small>аудирование</small></h4><ul><li><span class="mk">●</span>공중전화</li><li><span class="mk">●</span>길</li><li><span class="mk">●</span>동전</li><li><span class="mk">●</span>생일 카드</li><li><span class="mk">▲</span>늦다</li><li><span class="mk">◆</span>가지고 오다</li><li><span class="mk">◆</span>길이 막히다</li><li><span class="mk">◆</span>보통</li><li><span class="mk">◆</span>차가 많다</li><li><span class="mk">□</span>그래서, 뭐요?</li><li><span class="mk">□</span>그런데요?</li></ul></div></div>
+  <div class="pnum">11</div>
+</section>
+</body></html>
