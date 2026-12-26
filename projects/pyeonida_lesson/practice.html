@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ru"><head><meta charset="utf-8"><title>3과 — практика</title><style>* { box-sizing: border-box; margin: 0; padding: 0; }
-body { background: #2e251a; font-family: "Noto Sans CJK KR", "Noto Sans", sans-serif; color: #2a2118; }
+body { word-break: keep-all; background: #2e251a; font-family: "Noto Sans CJK KR", "Noto Sans", sans-serif; color: #2a2118; }
 .page { width: 794px; height: 1123px; margin: 24px auto; padding: 34px 66px 60px 46px;
   position: relative; overflow: hidden; display: flex; flex-direction: column; gap: 14px;
   background:
@@ -139,7 +139,7 @@ ul.b { padding-left: 20px; font-size: 16px; line-height: 1.75; }
 .ftbl td.rowh { text-align: left; }
 .ql2 ol { columns: 2; column-gap: 18px; font-size: 15px; }
 .ql2 li { break-inside: avoid; }
-td { white-space: normal; }
+td { white-space: nowrap; } th { white-space: nowrap; }
 .page.p1 { gap: 10px; }
 .vocab li { font-size: 16.5px; line-height: 2.4; white-space: nowrap; }
 .vocab { width: 100%; min-width: 0; } .vocab .col { min-width: 0; overflow: hidden; }
@@ -171,9 +171,9 @@ td { white-space: normal; }
 .reading { font-size: 15.2px; line-height: 1.82; text-align: justify; }
 .reading p { margin: 0 0 6px; text-indent: 1em; }
 .reading .lead { color: #8a5e14; }
-.sumg { display: grid; grid-template-columns: 82px repeat(5, 1fr); gap: 6px; font-size: 14.5px; font-weight: 700; text-align: center; }
-.sumg span { padding: 6px 2px; border-radius: 10px; background: rgba(255,255,255,.6); }
-.sumg span.h { background: #2a2118; color: #fff; }
+.sumg { display: grid; grid-template-columns: 82px repeat(5, 1fr); gap: 10px 10px; font-size: 14.5px; font-weight: 700; text-align: center; align-items: stretch; }
+.sumg span { padding: 7px 6px; border-radius: 10px; background: #fffaf0; border: 1.5px solid #d8b878; display: flex; align-items: center; justify-content: center; line-height: 1.25; word-break: keep-all; }
+.sumg span.h { background: #2a2118; color: #fff; border-color: #2a2118; }
 .mcq { display: grid; grid-template-columns: 90px 1fr; gap: 10px 14px; align-items: center; font-size: 15.5px; line-height: 1.9; }
 .mcq .h { font-weight: 900; font-size: 17px; text-align: center; background: #2a2118; color: #fff; border-radius: 12px; padding: 8px 0; }
 .sq { display: inline-block; width: 15px; height: 15px; border: 1.6px solid #a27424; border-radius: 3px; vertical-align: -2px; margin-left: 10px; }

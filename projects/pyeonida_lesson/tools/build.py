@@ -19,7 +19,7 @@ CSS = open(ROOT + '/tools/design.css', encoding='utf-8').read() + '''
 .ftbl td.rowh { text-align: left; }
 .ql2 ol { columns: 2; column-gap: 18px; font-size: 15px; }
 .ql2 li { break-inside: avoid; }
-td { white-space: normal; }
+td { white-space: nowrap; } th { white-space: nowrap; }
 .page.p1 { gap: 10px; }
 .vocab li { font-size: 16.5px; line-height: 2.4; white-space: nowrap; }
 .vocab { width: 100%; min-width: 0; } .vocab .col { min-width: 0; overflow: hidden; }
@@ -148,9 +148,9 @@ EXTRA = '''
 .reading { font-size: 15.2px; line-height: 1.82; text-align: justify; }
 .reading p { margin: 0 0 6px; text-indent: 1em; }
 .reading .lead { color: #8a5e14; }
-.sumg { display: grid; grid-template-columns: 82px repeat(5, 1fr); gap: 6px; font-size: 14.5px; font-weight: 700; text-align: center; }
-.sumg span { padding: 6px 2px; border-radius: 10px; background: rgba(255,255,255,.6); }
-.sumg span.h { background: #2a2118; color: #fff; }
+.sumg { display: grid; grid-template-columns: 82px repeat(5, 1fr); gap: 10px 10px; font-size: 14.5px; font-weight: 700; text-align: center; align-items: stretch; }
+.sumg span { padding: 7px 6px; border-radius: 10px; background: #fffaf0; border: 1.5px solid #d8b878; display: flex; align-items: center; justify-content: center; line-height: 1.25; word-break: keep-all; }
+.sumg span.h { background: #2a2118; color: #fff; border-color: #2a2118; }
 .mcq { display: grid; grid-template-columns: 90px 1fr; gap: 10px 14px; align-items: center; font-size: 15.5px; line-height: 1.9; }
 .mcq .h { font-weight: 900; font-size: 17px; text-align: center; background: #2a2118; color: #fff; border-radius: 12px; padding: 8px 0; }
 .sq { display: inline-block; width: 15px; height: 15px; border: 1.6px solid #a27424; border-radius: 3px; vertical-align: -2px; margin-left: 10px; }
@@ -215,6 +215,12 @@ gpage(f'''
   </table></div>
   {conv([("먹다", "", "먹는 편이다"), ("작다", "", "작은 편이다"), ("크다", "", "큰 편이다"), ("맛있다", "", "맛있는 편이다")])}
 </div>
+<div class="sec">
+  <h2>Ограничение</h2>
+  <p style="font-size:16.5px">Не используется, когда факт <b>очевиден и ясен всем</b>.</p>
+  <div class="card">그 사람은 한국 사람이니까 당연히 한국어를 <b>잘하는 편이에요</b>. <span class="oxm">✗</span><br>그 사람은 한국 사람이니까 당연히 한국어를 <b>잘해요</b>. <span class="oxm">○</span>
+  <span class="tr">Он кореец, поэтому, конечно, хорошо говорит по-корейски.</span></div>
+</div>
 ''')
 
 gpage(f'''
@@ -232,15 +238,12 @@ gpage(f'''
 
 gpage(f'''
 <div class="sec">
-  <h2>Ограничение</h2>
-  <p style="font-size:16.5px">Не используется, когда факт <b>очевиден и ясен всем</b>.</p>
-  <div class="card">그 사람은 한국 사람이니까 당연히 한국어를 <b>잘하는 편이에요</b>. <span class="oxm">✗</span><br>그 사람은 한국 사람이니까 당연히 한국어를 <b>잘해요</b>. <span class="oxm">○</span>
-  <span class="tr">Он кореец, поэтому, конечно, хорошо говорит по-корейски.</span></div>
-</div>
-<div class="sec">
   <h2>Нюанс 1: глагол + наречие</h2>
   <p style="font-size:16.5px">С <b>глаголом</b> нужно наречие: <b>자주, 많이, 잘</b> и т.п.</p>
   {card("나는 매운 음식을 <b>잘 먹는 편이다</b>.", "Я довольно хорошо ем острое.")}
+  {card("저는 영화를 <b>자주 보는 편이에요</b>.", "Я довольно часто смотрю фильмы.")}
+  {card("민수 씨는 밥을 <b>많이 먹는 편이에요</b>.", "Минсу ест довольно много.")}
+  <div class="card">저는 영화를 <b>보는 편이에요</b>. <span class="oxm">✗</span> &nbsp;→ без наречия звучит неестественно<span class="tr">Нужно: 자주 보는 편이에요 / 많이 보는 편이에요.</span></div>
 </div>
 <div class="sec">
   <h2>Нюанс 2: прошедшее время</h2>
@@ -253,7 +256,8 @@ gpage(f'''
       <p style="font-size:15.5px;line-height:1.5;min-height:48px">одно событие, завершившееся в прошлом</p>
       {ex("어제 시험 잘 봤어?", "잘 <b>본 편이야</b>. 별로 어렵지 않았어.", "Вчера хорошо сдал экзамен?", "Довольно неплохо. Было не очень трудно.")}</div>
   </div>
-</div>''')
+</div>
+''')
 
 # ---------- 문법1 exercises
 wl = ["✓ 운동하다", "음악을 듣다", "관심이 있다", "마시다", "좋아하다", "만들다", "노래를 부르다", "조용하다", "잘하다", "가깝다", "어렵다"]

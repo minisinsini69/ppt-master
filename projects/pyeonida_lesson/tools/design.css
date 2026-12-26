@@ -1,5 +1,5 @@
 * { box-sizing: border-box; margin: 0; padding: 0; }
-body { background: #2e251a; font-family: "Noto Sans CJK KR", "Noto Sans", sans-serif; color: #2a2118; }
+body { word-break: keep-all; background: #2e251a; font-family: "Noto Sans CJK KR", "Noto Sans", sans-serif; color: #2a2118; }
 .page { width: 794px; height: 1123px; margin: 24px auto; padding: 34px 66px 60px 46px;
   position: relative; overflow: hidden; display: flex; flex-direction: column; gap: 14px;
   background:
