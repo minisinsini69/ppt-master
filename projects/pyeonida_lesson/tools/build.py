@@ -111,8 +111,10 @@ EXTRA = '''
 .scale .p { position: absolute; top: 6px; font-size: 12px; font-weight: 800; color: #7a6644; transform: translateX(-50%); }
 .scale .pin { position: absolute; top: 18px; width: 22px; height: 34px; transform: translateX(-50%); }
 .scale .pin:before { content: "▼"; position: absolute; top: -8px; left: 2px; font-size: 20px; color: #2a2118; }
-.exa { font-size: 15.5px; line-height: 1.55; }
-.exa .tr { display: block; font-size: 14px; color: #7a6644; }
+.exa { font-size: 18px; line-height: 1.5; padding: 16px 20px; display: flex; flex-direction: column; gap: 10px; }
+.exa .ln { display: grid; grid-template-columns: 34px 1fr; }
+.exa .tr { display: block; font-size: 15.5px; color: #7a6644; margin-top: 1px; }
+.g .card { font-size: 18px; } .g .intro li { font-size: 18px; line-height: 1.6; } .g p { font-size: 17.5px !important; } .g .conv > span { font-size: 17px; } .g .card .tr { font-size: 15.5px; }
 .oxm { font-weight: 900; margin-left: 8px; }
 .drill { font-size: 16px; line-height: 1.6; display: grid; grid-template-columns: 26px 1fr; row-gap: 12px; }
 .drill .k { font-weight: 900; }
@@ -154,9 +156,12 @@ def gpage(body, label='-은/는 편이다', cls='g'):
 </section>''')
 
 
+def ln(w, ko, ru):
+    return f'<div class="ln"><span class="who2">{w}</span><div>{ko}<span class="tr">{ru}</span></div></div>'
+
+
 def ex(a, b, ra, rb=None):
-    tr = f'— {ra}' + (f' — {rb}' if rb else '')
-    return f'<div class="card exa"><span class="who2">A</span>{a}<br><span class="who2">B</span>{b}<span class="tr">{tr}</span></div>'
+    return f'<div class="card exa">{ln("A", a, ra)}{ln("B", b, rb)}</div>'
 
 
 def sq():
@@ -186,23 +191,27 @@ gpage(f'''
   </table></div>
   {conv([("먹다", "", "먹는 편이다"), ("작다", "", "작은 편이다"), ("크다", "", "큰 편이다"), ("맛있다", "", "맛있는 편이다")])}
 </div>
-<div class="sec">
-  <h2>Ограничение</h2>
-  <p style="font-size:16.5px">Не используется, когда факт <b>очевиден и ясен всем</b>.</p>
-  <div class="card exa">그 사람은 한국 사람이니까 당연히 한국어를 <b>잘하는 편이에요</b>. <span class="oxm">✗</span><br>그 사람은 한국 사람이니까 당연히 한국어를 <b>잘해요</b>. <span class="oxm">○</span>
-  <span class="tr">Он кореец, поэтому, конечно, хорошо говорит по-корейски.</span></div>
-</div>''')
+''')
 
 gpage(f'''
 <div class="sec">
   <h2>Примеры</h2>
-  <div class="ex3">
+  <div class="sec">
   {ex("왜 이렇게 학교에 일찍 왔어요?", "제가 아침에 일찍 <b>일어나는 편이어서</b> 그냥 일찍 왔어요.", "Почему ты так рано пришёл в школу?", "Я обычно встаю рано, вот и пришёл рано.")}
   {ex("한스 씨 한국어 실력은 어때요?", "말하기는 좀 힘들지만 읽고 쓰는 것은 <b>잘하는 편이에요</b>.", "Как у Ханса с корейским?", "Говорить трудновато, но читает и пишет довольно хорошо.")}
   {ex("미나 씨 성격은 어때요?", "미나 씨는 성격이 <b>밝은 편이에요</b>. 그래서 항상 웃어요.", "Какой характер у Мины?", "Она довольно жизнерадостная. Поэтому всегда улыбается.")}
   {ex("새로 이사 간 집이 어때요?", "깨끗하고 조용해요. 그런데 방값은 좀 <b>비싼 편이에요</b>.", "Как новый дом?", "Чистый и тихий. Но аренда дороговата.")}
   </div>
   {ex("그 영화 재미있었어요?", "괜찮았어요. <b>재미있는 편이었어요</b>.", "Фильм был интересный?", "Неплохой. Довольно интересный.")}
+</div>
+''', cls='g spread')
+
+gpage(f'''
+<div class="sec">
+  <h2>Ограничение</h2>
+  <p style="font-size:16.5px">Не используется, когда факт <b>очевиден и ясен всем</b>.</p>
+  <div class="card">그 사람은 한국 사람이니까 당연히 한국어를 <b>잘하는 편이에요</b>. <span class="oxm">✗</span><br>그 사람은 한국 사람이니까 당연히 한국어를 <b>잘해요</b>. <span class="oxm">○</span>
+  <span class="tr">Он кореец, поэтому, конечно, хорошо говорит по-корейски.</span></div>
 </div>
 <div class="sec">
   <h2>Нюанс 1: глагол + наречие</h2>
@@ -218,7 +227,7 @@ gpage(f'''
       {card("고등학교 때 나는 공부를 <b>잘하는 편이었다</b>.", "В старшей школе я учился довольно хорошо.")}</div>
     <div class="block"><h3><span class="n">②</span>-은 편이다</h3>
       <p style="font-size:15.5px;line-height:1.5;min-height:48px">одно событие, завершившееся в прошлом</p>
-      <div class="card exa"><span class="who2">A</span>어제 시험 잘 봤어?<br><span class="who2">B</span>잘 <b>본 편이야</b>. 별로 어렵지 않았어.<span class="tr">— Вчера хорошо сдал экзамен? — Довольно неплохо. Было не очень трудно.</span></div></div>
+      {ex("어제 시험 잘 봤어?", "잘 <b>본 편이야</b>. 별로 어렵지 않았어.", "Вчера хорошо сдал экзамен?", "Довольно неплохо. Было не очень трудно.")}</div>
   </div>
 </div>''')
 
@@ -259,22 +268,21 @@ gpage(f'''
   <h2>Время выражается в 하다</h2>
   {card("지난번 집은 깨끗하<b>긴 했어요</b>. 하지만 값이 비쌌어요.", "Прошлый дом был, правда, чистым. Но дорогим.")}
 </div>
+''', '-긴 하다', cls='g spread')
+
+gpage(f'''
 <div class="sec">
   <h2>Примеры</h2>
-  <div class="ex3">
+  <div class="sec">
   {ex("요즘 공부를 열심히 하네요.", "공부를 많이 <b>하긴 하지만</b> 성적이 좋아지지 않아서 걱정이에요.", "Ты сейчас так усердно учишься.", "Учусь-то я много, но оценки не растут — переживаю.")}
   {ex("어제 산 운동화 어때요?", "가볍고 <b>좋긴 하지만</b> 값이 비싸요.", "Как кроссовки, что купил вчера?", "Лёгкие и хорошие, но дорогие.")}
   {ex("이 가방 정말 싸요.", "<b>싸긴 하지만</b> 품질은 안 좋은 것 같아요.", "Эта сумка очень дешёвая.", "Дешёвая-то дешёвая, но качество, кажется, плохое.")}
   {ex("집이 학교에서 멀지 않아요?", "네, 좀 <b>멀긴 해요</b>. 하지만 공기가 깨끗해서 좋아요.", "Дом не далеко от школы?", "Да, далековато. Зато воздух чистый.")}
+  <div class="card exa">{ln("A", "체육관이 몇 시에 문을 여는지 아세요?", "Вы знаете, во сколько открывается спортзал?")}{ln("B", "잘 모르겠는데요.", "Не знаю.")}{ln("A", "이 학교 학생이 아니에요?", "Вы не студент этой школы?")}{ln("B", "제가 이 학교 <b>학생이긴 해요</b>. 하지만 체육관이 몇 시에 문을 여는지 모르겠어요.", "Студент-то студент, но не знаю, во сколько открывается спортзал.")}</div>
   </div>
 </div>''', '-긴 하다')
 
 gpage(f'''
-<div class="sec">
-  <h2>Ещё пример</h2>
-  <div class="card exa"><span class="who2">A</span>체육관이 몇 시에 문을 여는지 아세요?<br><span class="who2">B</span>잘 모르겠는데요.<br><span class="who2">A</span>이 학교 학생이 아니에요?<br><span class="who2">B</span>제가 이 학교 <b>학생이긴 해요</b>. 하지만 체육관이 몇 시에 문을 여는지 모르겠어요.
-  <span class="tr">— Вы знаете, во сколько открывается спортзал? — Не знаю. — Вы не студент этой школы? — Студент-то студент, но не знаю, во сколько открывается спортзал.</span></div>
-</div>
 <div class="sec">
   <h2>Нюанс 1: сначала соглашаемся</h2>
   <p style="font-size:16.5px">Вместо того чтобы прямо возразить, сначала <b>соглашаемся</b> с собеседником, а потом говорим своё мнение.</p>
