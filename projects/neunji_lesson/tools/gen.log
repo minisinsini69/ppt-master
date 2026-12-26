@@ -1,0 +1,135 @@
+Using backend: gemini
+
+[Gemini - Official Mode]
+  Model:        gemini-nano-banana-2.1
+  Prompt:       Use the attached reference sheet ONLY as the visual reference for the mascot characters. Create a brand-new single illus...
+  Reference:    /home/user/ppt-master/projects/korean_mascots/mascots_reference.png
+  Aspect Ratio: 4:3
+  Image Size:   1K
+
+  [..] Editing... 5s...
+  [OK] Chunk #1 received (642KB, 8.5s)
+  [DONE] Stream complete (8.5s, 1 chunk(s), 642KB total)
+  Converted:    .jpg -> .png
+  File saved to: /home/user/ppt-master/projects/neunji_lesson/images/R-1.png
+  Resolution:   1200x896
+Using backend: gemini
+
+[Gemini - Official Mode]
+  Model:        gemini-nano-banana-2.1
+  Prompt:       Use the attached reference sheet ONLY as the visual reference for the mascot characters. Create a brand-new single illus...
+  Reference:    /home/user/ppt-master/projects/korean_mascots/mascots_reference.png
+  Aspect Ratio: 4:3
+  Image Size:   1K
+
+  [..] Editing... 5s...
+  [OK] Chunk #1 received (642KB, 7.4s)
+  [DONE] Stream complete (7.4s, 1 chunk(s), 642KB total)
+  Converted:    .jpg -> .png
+  File saved to: /home/user/ppt-master/projects/neunji_lesson/images/R-2.png
+  Resolution:   1200x896
+Using backend: gemini
+
+[Gemini - Official Mode]
+  Model:        gemini-nano-banana-2.1
+  Prompt:       Use the attached reference sheet ONLY as the visual reference for the mascot characters. Create a brand-new single illus...
+  Reference:    /home/user/ppt-master/projects/korean_mascots/mascots_reference.png
+  Aspect Ratio: 4:3
+  Image Size:   1K
+
+  [..] Editing... 5s...
+  [OK] Chunk #1 received (674KB, 8.6s)
+  [DONE] Stream complete (8.6s, 1 chunk(s), 674KB total)
+  Converted:    .jpg -> .png
+  File saved to: /home/user/ppt-master/projects/neunji_lesson/images/R-3.png
+  Resolution:   1200x896
+Using backend: gemini
+
+[Gemini - Official Mode]
+  Model:        gemini-nano-banana-2.1
+  Prompt:       Use the attached reference sheet ONLY as the visual reference for the mascot characters. Create a brand-new single illus...
+  Reference:    /home/user/ppt-master/projects/korean_mascots/mascots_reference.png
+  Aspect Ratio: 4:3
+  Image Size:   1K
+
+  [..] Editing... 5s... 10s...
+  [OK] Chunk #1 received (670KB, 10.0s)
+  [DONE] Stream complete (10.0s, 1 chunk(s), 670KB total)
+  Converted:    .jpg -> .png
+  File saved to: /home/user/ppt-master/projects/neunji_lesson/images/R-4.png
+  Resolution:   1200x896
+Using backend: gemini
+
+[Gemini - Official Mode]
+  Model:        gemini-nano-banana-2.1
+  Prompt:       Use the attached reference sheet ONLY as the visual reference for the mascot characters. Create a brand-new single illus...
+  Reference:    /home/user/ppt-master/projects/korean_mascots/mascots_reference.png
+  Aspect Ratio: 4:3
+  Image Size:   1K
+
+  [..] Editing... 5s...
+  [OK] Chunk #1 received (634KB, 9.1s)
+  [DONE] Stream complete (9.1s, 1 chunk(s), 634KB total)
+  Converted:    .jpg -> .png
+  File saved to: /home/user/ppt-master/projects/neunji_lesson/images/R-5.png
+  Resolution:   1200x896
+Using backend: gemini
+
+[Gemini - Official Mode]
+  Model:        gemini-nano-banana-2.1
+  Prompt:       Use the attached reference sheet ONLY as the visual reference for the mascot characters. Create a brand-new single illus...
+  Reference:    /home/user/ppt-master/projects/korean_mascots/mascots_reference.png
+  Aspect Ratio: 4:3
+  Image Size:   1K
+
+  [..] Editing... 5s...
+  [OK] Chunk #1 received (726KB, 9.0s)
+  [DONE] Stream complete (9.0s, 1 chunk(s), 726KB total)
+  Converted:    .jpg -> .png
+  File saved to: /home/user/ppt-master/projects/neunji_lesson/images/R-6.png
+  Resolution:   1200x896
+Using backend: gemini
+
+[Gemini - Official Mode]
+  Model:        gemini-nano-banana-2.1
+  Prompt:       Use the attached reference sheet ONLY as the visual reference for the mascot characters. Create a brand-new single illus...
+  Reference:    /home/user/ppt-master/projects/korean_mascots/mascots_reference.png
+  Aspect Ratio: 4:3
+  Image Size:   1K
+
+  [..] Editing... 5s...
+  [OK] Chunk #1 received (670KB, 9.4s)
+  [DONE] Stream complete (9.4s, 1 chunk(s), 670KB total)
+  Converted:    .jpg -> .png
+  File saved to: /home/user/ppt-master/projects/neunji_lesson/images/R-7.png
+  Resolution:   1200x896
+Using backend: gemini
+
+[Gemini - Official Mode]
+  Model:        gemini-nano-banana-2.1
+  Prompt:       Use the attached reference sheet ONLY as the visual reference for the mascot characters. Create a brand-new single illus...
+  Reference:    /home/user/ppt-master/projects/korean_mascots/mascots_reference.png
+  Aspect Ratio: 4:3
+  Image Size:   1K
+
+  [..] Editing... 5s...
+  [OK] Chunk #1 received (829KB, 8.1s)
+  [DONE] Stream complete (8.1s, 1 chunk(s), 829KB total)
+  Converted:    .jpg -> .png
+  File saved to: /home/user/ppt-master/projects/neunji_lesson/images/R-8.png
+  Resolution:   1200x896
+Using backend: gemini
+
+[Gemini - Official Mode]
+  Model:        gemini-nano-banana-2.1
+  Prompt:       Use the attached reference sheet ONLY as the visual reference for the mascot characters. Create a brand-new single illus...
+  Reference:    /home/user/ppt-master/projects/korean_mascots/mascots_reference.png
+  Aspect Ratio: 4:3
+  Image Size:   1K
+
+  [..] Editing... 5s...
+  [OK] Chunk #1 received (683KB, 8.6s)
+  [DONE] Stream complete (8.6s, 1 chunk(s), 683KB total)
+  Converted:    .jpg -> .png
+  File saved to: /home/user/ppt-master/projects/neunji_lesson/images/L-1.png
+  Resolution:   1200x896

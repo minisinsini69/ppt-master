@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><title>7과 — грамматика -은지/는지 알다</title><style>* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #231a3d; font-family: "Noto Sans CJK KR", "Noto Sans", sans-serif; color: #1d1630; }
+.page { width: 794px; height: 1123px; margin: 24px auto; padding: 34px 66px 60px 46px;
+  position: relative; overflow: hidden; display: flex; flex-direction: column; gap: 14px;
+  background:
+    radial-gradient(520px 380px at 88% 6%, rgba(255,255,255,.6), transparent 70%),
+    radial-gradient(460px 420px at 0% 55%, rgba(185,160,255,.5), transparent 70%),
+    radial-gradient(560px 420px at 100% 100%, rgba(250,205,240,.85), transparent 70%),
+    linear-gradient(172deg, #8f78dc 0%, #a993e8 26%, #c6b4f2 55%, #ddcdf8 80%, #efe6fb 100%); }
+.page.g { padding: 34px 46px 60px; justify-content: space-between; gap: 0; }
+.page > * { position: relative; z-index: 1; }
+.page > .track { position: absolute; z-index: 2; }
+.page > .pnum { position: absolute; }
+
+/* decor */
+.gem { position: absolute !important; z-index: 0 !important; transform: rotate(45deg); border-radius: 3px; }
+.gem.g { background: linear-gradient(135deg,#b9ffd8 0%,#2fd07f 35%,#0b7a43 70%,#5df0a6 100%); box-shadow: 0 0 10px rgba(60,230,140,.55); }
+.gem.b { background: linear-gradient(135deg,#f3e6ff 0%,#b07cf0 38%,#5a2aa8 72%,#e2c4ff 100%); box-shadow: 0 0 9px rgba(170,110,250,.6); }
+.orb { position: absolute !important; z-index: 0 !important; border-radius: 50%;
+  background: radial-gradient(circle at 32% 28%, rgba(255,255,255,.95), rgba(255,255,255,.25) 30%, rgba(210,185,255,.3) 60%, rgba(255,200,240,.45) 100%);
+  border: 1.5px solid rgba(255,255,255,.75); box-shadow: inset -6px -8px 18px rgba(150,110,230,.3), 0 8px 24px rgba(70,40,140,.18); }
+
+/* glass */
+.glass, .topbar, .card, .tbl, .pnum, .conv > span, .prompt, .box, .vocab .col, .imgcard, .bubble, .cards span, .ox, .q9 {
+  border: 1.5px solid transparent;
+  background:
+    linear-gradient(155deg, rgba(255,255,255,.74), rgba(255,255,255,.4)) padding-box,
+    linear-gradient(135deg, rgba(255,255,255,.95), #d9bcff 30%, #b9a2ff 60%, #ffffff 85%, #f2c6ee) border-box;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.95), inset 0 -10px 24px rgba(205,175,255,.3), 0 9px 24px rgba(70,40,140,.18);
+}
+
+.topbar { display: flex; justify-content: space-between; align-items: center; padding: 9px 12px 9px 18px;
+  border-radius: 999px; font-size: 12px; letter-spacing: .1em; color: #4b3f76; }
+.topbar b { font-size: 16px; font-weight: 900; letter-spacing: 0; color: #1d1630; display: flex; align-items: center; gap: 10px; }
+.topbar b::before { content: ""; width: 18px; height: 18px; border-radius: 6px; transform: rotate(45deg) scale(.8);
+  background: linear-gradient(135deg,#b9ffd8,#2fd07f 40%,#0b7a43); box-shadow: 0 0 8px rgba(60,230,140,.6); }
+.topbar span { background: #16121f; color: #fff; padding: 6px 16px; border-radius: 999px; font-weight: 700; font-size: 12px; }
+.pnum { left: 50%; transform: translateX(-50%); bottom: 14px; width: 32px; height: 32px; line-height: 29px;
+  text-align: center; border-radius: 50%; font-size: 13px; font-weight: 800; color: #1d1630; }
+
+/* grammar */
+h1 { font-size: 46px; font-weight: 900; line-height: 1.05; letter-spacing: -.02em; }
+h1 small { display: block; font-size: 21px; font-weight: 700; color: #6a4cc9; letter-spacing: 0; margin-top: 8px; }
+h2 { font-size: 30px; font-weight: 900; line-height: 1.1; letter-spacing: -.015em; }
+h3 { font-size: 20px; font-weight: 800; line-height: 1.3; display: flex; gap: 10px; align-items: center; }
+h3 .n { display: inline-block; min-width: 32px; height: 32px; border-radius: 999px; background: #16121f; color: #fff;
+  font-size: 16px; text-align: center; line-height: 32px; flex: none; box-shadow: 0 4px 10px rgba(20,10,40,.25); }
+.intro { border-radius: 22px; padding: 14px 22px; display: flex; flex-direction: column; gap: 4px; }
+.intro p, .intro li { font-size: 16.5px; line-height: 1.6; }
+.intro ul { padding-left: 20px; }
+.sec { display: flex; flex-direction: column; gap: 12px; }
+.block { display: flex; flex-direction: column; gap: 10px; }
+.conv { display: flex; flex-wrap: wrap; gap: 8px 10px; font-size: 17px; }
+.conv > span { padding: 6px 16px; border-radius: 999px; }
+.conv b { font-weight: 900; }
+.conv .arrow { color: #6a4cc9; margin: 0 6px; font-weight: 900; }
+.conv .p { color: #6a4cc9; font-weight: 800; }
+.ex { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.card { border-radius: 18px; padding: 11px 16px; font-size: 17px; line-height: 1.5; }
+.card .tr { display: block; font-size: 14.5px; color: #5b4f80; margin-top: 2px; }
+.card b, .hl { color: #5a36b8; font-weight: 900; }
+.tbl { border-radius: 18px; padding: 4px; overflow: hidden; }
+table { border-collapse: separate; border-spacing: 0; font-size: 16.5px; width: 100%; }
+th, td { padding: 8px 12px; text-align: center; border-bottom: 1px solid rgba(106,76,201,.2); }
+tr:last-child td { border-bottom: none; }
+th { font-weight: 800; color: #fff; background: #16121f; }
+th:first-child { border-top-left-radius: 14px; } th:last-child { border-top-right-radius: 14px; }
+td.rowh { font-weight: 800; color: #4b3f76; }
+td.sep { border-left: 1.5px solid rgba(106,76,201,.25); }
+
+/* practice */
+.sect { display: flex; align-items: center; gap: 12px; }
+.sect .chip { background: #16121f; color: #fff; font-weight: 800; font-size: 15px; padding: 5px 14px; border-radius: 999px; white-space: nowrap; box-shadow: 0 4px 12px rgba(20,10,40,.25); }
+.sect h2 { font-size: 29px; }
+.sect .ru { font-size: 15px; color: #4b3f76; font-weight: 700; }
+.track { position: absolute; right: 0; width: 48px; background: #16121f; color: #fff; border-radius: 12px 0 0 12px;
+  text-align: center; padding: 8px 0 8px 4px; font-weight: 900; font-size: 19px; line-height: 1.1; box-shadow: -4px 6px 16px rgba(20,10,40,.25); }
+.track small { display: block; font-size: 9px; font-weight: 700; letter-spacing: .08em; color: #b9ffd8; margin-bottom: 4px; }
+.prompt { font-size: 15.5px; font-weight: 700; border-radius: 16px; padding: 9px 16px; line-height: 1.5; }
+.prompt .k { display: inline-block; font-size: 11px; font-weight: 800; letter-spacing: .08em; color: #fff; background: linear-gradient(135deg,#7b5ae0,#c06fd6); border-radius: 6px; padding: 1px 8px; margin-right: 8px; vertical-align: 2px; }
+.dlg { display: grid; grid-template-columns: 58px 1fr; row-gap: 5px; font-size: 16.5px; line-height: 1.5; padding: 0 6px; }
+.dlg .n { font-weight: 900; color: #6a4cc9; }
+.box { border-radius: 16px; padding: 10px 16px; font-size: 15.5px; line-height: 1.7; }
+.box .lbl { font-size: 11.5px; color: #5b4590; font-weight: 800; letter-spacing: .05em; display: block; }
+.row { display: flex; gap: 14px; align-items: stretch; }
+.task { display: flex; flex-direction: column; gap: 8px; }
+.task h3 { font-size: 18.5px; }
+.task h3 .l { display: inline-block; min-width: 28px; height: 28px; border-radius: 50%; background: #16121f; color: #fff;
+  font-size: 14px; text-align: center; line-height: 28px; box-shadow: 0 4px 10px rgba(20,10,40,.25); flex: none; }
+ol.q { padding-left: 24px; font-size: 16px; line-height: 1.75; }
+ul.b { padding-left: 20px; font-size: 16px; line-height: 1.75; }
+.cards { display: flex; flex-wrap: wrap; gap: 8px; }
+.cards span { border-radius: 999px; padding: 4px 14px; font-size: 15.5px; font-weight: 700; }
+.bubble { border-radius: 16px; padding: 8px 16px; font-size: 16px; font-weight: 700; display: inline-block; }
+.blank { display: inline-block; min-width: 110px; border-bottom: 1.5px solid #6a4cc9; }
+.lines div { border-bottom: 1.5px dashed rgba(106,76,201,.45); height: 32px; }
+.ox { border-radius: 16px; padding: 6px 16px; }
+.ox div { display: flex; justify-content: space-between; font-size: 16px; line-height: 2; gap: 12px; }
+.ox div i { font-style: normal; color: #6a4cc9; font-weight: 800; white-space: nowrap; }
+.imgcard { border-radius: 18px; padding: 6px; overflow: hidden; position: relative; }
+.imgcard img { width: 100%; height: 100%; object-fit: cover; border-radius: 13px; display: block; }
+.imgcard .no { position: absolute; top: 12px; left: 12px; width: 30px; height: 30px; border-radius: 50%; background: #16121f; color: #fff;
+  font-weight: 900; font-size: 15px; text-align: center; line-height: 30px; box-shadow: 0 3px 8px rgba(0,0,0,.25); }
+.frames { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 14px; }
+.frame { display: flex; flex-direction: column; gap: 4px; }
+.frame .note { border-bottom: 1.5px dashed rgba(106,76,201,.5); height: 30px; }
+.q9 { border-radius: 18px; display: flex; align-items: center; justify-content: center; position: relative; }
+.q9 span { font-size: 130px; font-weight: 900; background: linear-gradient(135deg,#7b5ae0,#c06fd6); -webkit-background-clip: text; color: transparent; }
+.fn { font-size: 12px; color: #5b4f80; }
+.vocab { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.vocab .col { border-radius: 18px; padding: 12px 18px; }
+.vocab h4 { font-size: 21px; font-weight: 900; margin-bottom: 4px; }
+.vocab h4 small { font-size: 13px; color: #5b4590; font-weight: 700; margin-left: 6px; }
+.vocab ul { columns: 2; column-gap: 14px; }
+.vocab li { list-style: none; font-size: 17px; line-height: 2.05; break-inside: avoid; }
+.mk { display: inline-block; width: 20px; color: #6a4cc9; }
+.legend { display: flex; gap: 18px; font-size: 15px; flex-wrap: wrap; }
+.legend .mk { width: auto; margin-right: 4px; }
+.page.spread { justify-content: space-between; }
+.vocab { grid-template-columns: 1fr; gap: 12px; }
+.vocab ul { columns: 3; column-gap: 16px; }
+.vocab li { line-height: 1.95; }
+
+.who2 { display: inline-block; min-width: 40px; font-weight: 900; color: #6a4cc9; }
+.ex3 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.cardq { display: flex; flex-direction: column; gap: 6px; }
+.cardq .q { font-size: 15.5px; font-weight: 700; line-height: 1.45; display: flex; justify-content: space-between; gap: 10px; align-items: flex-end; }
+.cardq .q i { font-style: normal; white-space: nowrap; color: #6a4cc9; font-weight: 800; }
+.txtc { border-radius: 16px; padding: 10px 14px 10px 44px; font-size: 15px; line-height: 1.7; position: relative; }
+.txtc .no { position: absolute; left: 10px; top: 11px; width: 26px; height: 26px; border-radius: 50%; background: #16121f; color: #fff; font-size: 13px; font-weight: 900; text-align: center; line-height: 26px; }
+.choice { font-size: 15px; line-height: 1.6; }
+.choice b { display: block; font-size: 15.5px; margin-bottom: 2px; }
+.choice div { padding-left: 14px; }
+.match { display: grid; grid-template-columns: 1fr 90px 1fr; font-size: 16px; line-height: 2.1; }
+.match .r { text-align: left; }
+.hint { display: inline-block; font-size: 12px; font-weight: 800; color: #fff; background: linear-gradient(135deg,#7b5ae0,#c06fd6); border-radius: 6px; padding: 0 8px; margin-right: 8px; }
+.ftbl td, .ftbl th { height: 40px; }
+.ftbl td.rowh { text-align: left; }
+.ql2 ol { columns: 2; column-gap: 18px; font-size: 15px; }
+.ql2 li { break-inside: avoid; }
+td { white-space: nowrap; }
+.page.p1 { gap: 10px; }
+.vocab li { font-size: 16.5px; line-height: 2.4; white-space: nowrap; }
+.vocab { width: 100%; min-width: 0; } .vocab .col { min-width: 0; overflow: hidden; }
+.vocab ul { column-gap: 8px; }
+.p1 .dlg { font-size: 15.5px; row-gap: 2px; }
+.p1 .cards span { font-size: 14.5px; padding: 3px 12px; }
+</style></head><body>
+<section class="page g"><i class="gem g" style="width:18px;height:18px;top:275px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:405px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:905px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:565px;left:20px"></i><i class="orb" style="width:125px;height:125px;bottom:-30px;left:-30px"></i>
+  <div class="topbar"><b>7과 · -은지/는지 알다</b><span>ЗНАТЬ / НЕ ЗНАТЬ, ЧТО…</span></div>
+  
+<div class="sec">
+  <h1>-은지 / -는지 알다<small>«знать, где / когда / кто / что / как / почему / сколько…»</small></h1>
+  <div class="glass intro"><ul>
+    <li>Выражает, что человек <b>знает</b> что-то.</li>
+    <li>Употребляется с вопросительными словами: <b>언제, 어디, 누구, 무엇, 어떻게, 왜, 몇</b> и т.п.</li>
+    <li>Чаще всего звучит в вопросе <b>-은지/는지 아세요?</b> — «Вы знаете, …?»</li>
+  </ul></div>
+</div>
+<div class="sec">
+  <h2>1) Прилагательные: -은지 알다</h2>
+  <p style="font-size:16.5px">Основа на согласную → <b>-은지 알다</b>, основа на гласную → <b>-ㄴ지 알다</b>.</p>
+  <div class="conv"><span>높다<span class="arrow">→</span><b>높은지 알다</b></span><span>아프다<span class="arrow">→</span><b>아픈지 알다</b></span></div>
+  <div class="ex3"><div class="card">설악산이 얼마나 <b>높은지</b> 아세요?<span class="tr">Вы знаете, какой высоты гора Сораксан?</span></div>
+  <div class="card"><span class="who2">소라</span>미나 씨가 어디가 <b>아픈지</b> 아세요?<br><span class="who2">지훈</span>배가 아프다고 했어요.<span class="tr">— Вы знаете, что болит у Мины? — Сказала, что живот.</span></div></div>
+</div>
+<div class="sec">
+  <h2>2) Глаголы и 있다/없다: -는지 알다</h2>
+  <p style="font-size:16.5px">К основе глагола и к <b>있다 / 없다</b> добавляется <b>-는지 알다</b>.</p>
+  <div class="conv"><span>찾다<span class="arrow">→</span><b>찾는지 알다</b></span><span>좋아하다<span class="arrow">→</span><b>좋아하는지 알다</b></span><span>없다<span class="arrow">→</span><b>없는지 알다</b></span></div>
+  <div class="ex3"><div class="card">소라 씨가 지금 뭘 <b>찾는지</b> 아세요?<span class="tr">Вы знаете, что сейчас ищет Сора?</span></div>
+  <div class="card">앤디 씨가 무슨 운동을 제일 <b>좋아하는지</b> 아세요?<span class="tr">Вы знаете, какой спорт Энди любит больше всего?</span></div></div>
+  <div class="card"><span class="who2">A</span>내일 왜 수업이 <b>없는지</b> 아세요?<br><span class="who2">B</span>글쎄요. 선생님한테 물어보세요.<span class="tr">— Вы знаете, почему завтра нет занятий? — Не знаю. Спросите у учителя.</span></div>
+</div>
+  <div class="pnum">1</div>
+</section>
+<section class="page g"><i class="gem g" style="width:18px;height:18px;top:312px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:178px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:946px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:594px;left:20px"></i><i class="orb" style="width:92px;height:92px;bottom:-30px;right:-30px"></i>
+  <div class="topbar"><b>7과 · -은지/는지 알다</b><span>ЗНАТЬ / НЕ ЗНАТЬ, ЧТО…</span></div>
+  
+<div class="sec">
+  <h2>3) Прошедшее время: -았/었는지 알다</h2>
+  <p style="font-size:16.5px">В основе <b>ㅏ</b> или <b>ㅗ</b> → <b>-았는지 알다</b>, в остальных случаях → <b>-었는지 알다</b>, <b>하다</b> → <b>했는지 알다</b>.</p>
+  <div class="conv"><span>가다<span class="arrow">→</span><b>갔는지 알다</b></span><span>울다<span class="arrow">→</span><b>울었는지 알다</b></span><span>적다<span class="arrow">→</span><b>적었는지 알다</b></span><span>전화하다<span class="arrow">→</span><b>전화했는지 알다</b></span></div>
+  <div class="ex3"><div class="card">제니 씨가 언제 집에 <b>갔는지</b> 아세요?<span class="tr">Вы знаете, когда Дженни ушла домой?</span></div>
+  <div class="card">리엔 씨가 무엇 때문에 <b>울었는지</b> 아세요?<span class="tr">Вы знаете, из-за чего плакала Лиен?</span></div>
+  <div class="card">어제 파티에 온 사람이 왜 <b>적었는지</b> 아세요?<span class="tr">Вы знаете, почему на вчерашнюю вечеринку пришло мало людей?</span></div>
+  <div class="card">조금 전에 누가 <b>전화했는지</b> 아세요?<span class="tr">Вы знаете, кто сейчас звонил?</span></div></div>
+</div>
+<div class="sec">
+  <h2>Особые случаи</h2>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start">
+    <div class="block"><h3><span class="n">①</span>Основа на ㄹ</h3>
+      <p style="font-size:16px;line-height:1.55;min-height:50px"><b>ㄹ</b> выпадает.</p>
+      <div class="conv"><span>살다<span class="arrow">→</span><b>사는지</b></span><span>멀다<span class="arrow">→</span><b>먼지</b></span></div>
+      <div class="card">미나 씨가 어디에 <b>사는지</b> 아세요?<span class="tr">Вы знаете, где живёт Мина?</span></div>
+      <div class="card">인천이 서울에서 얼마나 <b>먼지</b> 아세요?<span class="tr">Вы знаете, далеко ли Инчхон от Сеула?</span></div></div>
+    <div class="block"><h3><span class="n">②</span>Основа на ㅂ</h3>
+      <p style="font-size:16px;line-height:1.55;min-height:50px"><b>ㅂ</b> меняется на <b>우</b>.</p>
+      <div class="conv"><span>덥다<span class="arrow">→</span><b>더운지</b></span></div>
+      <div class="card">한국에서 몇 월에 날씨가 제일 <b>더운지</b> 아세요?<span class="tr">Вы знаете, в каком месяце в Корее жарче всего?</span></div></div>
+  </div>
+</div>
+  <div class="pnum">2</div>
+</section>
+<section class="page g"><i class="gem g" style="width:18px;height:18px;top:349px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:231px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:737px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:423px;left:20px"></i><i class="orb" style="width:99px;height:99px;bottom:-30px;left:-30px"></i>
+  <div class="topbar"><b>7과 · -은지/는지 알다</b><span>ЗНАТЬ / НЕ ЗНАТЬ, ЧТО…</span></div>
+  
+<div class="sec">
+  <h2>Summary</h2>
+  <div class="tbl"><table>
+    <tr><th></th><th>Настоящее</th><th>Прошедшее</th></tr>
+    <tr><td class="rowh">동사 · глагол</td><td><b>-는지 알다</b><br>먹는지 알다 · 가는지 알다</td><td><b>-았/었는지 알다</b><br>먹었는지 · 갔는지</td></tr>
+    <tr><td class="rowh">형용사 · прилагательное</td><td><b>-은지 알다</b><br>좋은지 알다 · 나쁜지 알다</td><td>좋았는지 · 나빴는지</td></tr>
+    <tr><td class="rowh">있다 / 없다</td><td><b>-는지 알다</b><br>있는지 알다 · 없는지 알다</td><td>있었는지 · 없었는지</td></tr>
+    <tr><td class="rowh">이다 / 아니다</td><td><b>-ㄴ지 알다</b><br>인지 알다 · 아닌지 알다</td><td>(선물)이었는지 · (선물이) 아니었는지</td></tr>
+  </table></div>
+</div>
+<div class="sec">
+  <h2>BONUS: -은지/는지 모르다</h2>
+  <div class="glass intro"><ul>
+    <li><b>-은지/는지 모르다</b> — «не знать, где / что / как…».</li>
+  </ul></div>
+  <div class="card"><span class="who2">A</span>앤디 씨가 방에서 뭐 해요?<br><span class="who2">B</span>글쎄요. 뭐 <b>하는지 몰라요</b>.<span class="tr">— Что Энди делает в комнате? — Не знаю, что он делает.</span></div>
+  <div class="glass intro"><ul>
+    <li><b>-은지/는지</b> сочетается не только с <b>알다</b> и <b>모르다</b>, но и с глаголами <b>잊어버리다, 생각나다, 물어보다, 말하다, 이야기하다</b> и т.п.</li>
+  </ul></div>
+  <div class="ex3"><div class="card">그 사진을 어디에 <b>놓았는지</b> 잊어버렸어요.<span class="tr">Я забыл, куда положил ту фотографию.</span></div>
+  <div class="card">이거 한국말로 어떻게 <b>말하는지</b> 선생님한테 물어봅시다.<span class="tr">Давайте спросим у учителя, как это сказать по-корейски.</span></div></div>
+</div>
+  <div class="pnum">3</div>
+</section>
+</body></html>
