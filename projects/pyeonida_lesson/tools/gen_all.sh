@@ -1,0 +1,9 @@
+#!/bin/bash
+G=/home/user/ppt-master/projects/pyeonida_lesson/tools/gen.sh
+PEN="the black penguin with silver headphones and a black hoodie (a boy)"
+MINA="the white bunny girl with a pink bow on her ear and a pink top"
+$G D-1 4:3 "$MINA; $PEN" "In a city park with trees and benches the bunny and the penguin stand and chat happily. Above the penguin a soft thought bubble shows his new small modern house: clean, bright, freshly built." &
+$G D-2 4:3 "$PEN; the small yellow chick mascot with a leaf sprout on its head (the landlady)" "A split scene with two panels side by side. Left panel: the chick sits on a sofa in a cozy living room and talks on the phone, a cup of tea on the table. Right panel: the penguin stands in a small kitchen talking on the phone with a troubled face; the kitchen sink is full of water that does not drain and a little water spills onto the floor." &
+$G L-1 4:3 "two NEW girl characters that are not on the reference sheet, drawn in exactly the same style: a golden-cream puppy girl with long floppy ears in a beige knit cardigan; a small orange-and-white fox girl in a cream sweater with a little hair clip" "At school the puppy girl and the fox girl stand in front of a cork bulletin board with several blank paper notices pinned on it (no writing). The fox girl holds a small magazine and they talk about where they live." &
+$G R-1 4:3 "a NEW girl character that is not on the reference sheet, drawn in exactly the same style: a light caramel-and-white hamster girl in a soft cream cardigan" "The hamster girl sits at a desk and types a post on a laptop with a friendly smile. A big soft thought cloud above her shows three small homes side by side: a university dormitory building, a cozy family boarding house with a shared dining table, and a tiny one-room studio apartment." &
+wait

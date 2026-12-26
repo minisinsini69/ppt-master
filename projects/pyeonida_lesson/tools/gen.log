@@ -1,0 +1,60 @@
+Using backend: gemini
+Using backend: gemini
+
+
+Using backend: gemini
+
+Using backend: gemini
+
+[Gemini - Official Mode]
+  Model:        gemini-nano-banana-2.1
+  Prompt:       Use the attached reference sheet ONLY as the visual reference for the mascot characters. Create a brand-new single illus...
+  Reference:    /home/user/ppt-master/projects/korean_mascots/mascots_reference.png
+  Aspect Ratio: 4:3
+  Image Size:   1K
+
+  [..] Editing...[Gemini - Official Mode]
+  Model:        gemini-nano-banana-2.1
+  Prompt:       Use the attached reference sheet ONLY as the visual reference for the mascot characters. Create a brand-new single illus...
+  Reference:    /home/user/ppt-master/projects/korean_mascots/mascots_reference.png
+  Aspect Ratio: 4:3
+  Image Size:   1K
+
+  [..] Editing...[Gemini - Official Mode]
+  Model:        gemini-nano-banana-2.1
+  Prompt:       Use the attached reference sheet ONLY as the visual reference for the mascot characters. Create a brand-new single illus...
+  Reference:    /home/user/ppt-master/projects/korean_mascots/mascots_reference.png
+  Aspect Ratio: 4:3
+  Image Size:   1K
+
+  [..] Editing...[Gemini - Official Mode]
+  Model:        gemini-nano-banana-2.1
+  Prompt:       Use the attached reference sheet ONLY as the visual reference for the mascot characters. Create a brand-new single illus...
+  Reference:    /home/user/ppt-master/projects/korean_mascots/mascots_reference.png
+  Aspect Ratio: 4:3
+  Image Size:   1K
+
+  [..] Editing... 5s... 5s... 5s... 5s...
+  [OK] Chunk #1 received (731KB, 9.1s)
+  [DONE] Stream complete (9.1s, 1 chunk(s), 731KB total)
+  Converted:    .jpg -> .png
+  File saved to: /home/user/ppt-master/projects/pyeonida_lesson/images/D-1.png
+  Resolution:   1200x896
+ 10s... 10s... 10s...
+  [OK] Chunk #1 received (639KB, 10.6s)
+  [DONE] Stream complete (10.6s, 1 chunk(s), 639KB total)
+
+  [OK] Chunk #1 received (677KB, 11.0s)
+  [DONE] Stream complete (11.0s, 1 chunk(s), 677KB total)
+  Converted:    .jpg -> .png
+  File saved to: /home/user/ppt-master/projects/pyeonida_lesson/images/L-1.png
+  Resolution:   1200x896
+  Converted:    .jpg -> .png
+  File saved to: /home/user/ppt-master/projects/pyeonida_lesson/images/R-1.png
+  Resolution:   1200x896
+ 15s...
+  [OK] Chunk #1 received (768KB, 16.8s)
+  [DONE] Stream complete (16.8s, 1 chunk(s), 768KB total)
+  Converted:    .jpg -> .png
+  File saved to: /home/user/ppt-master/projects/pyeonida_lesson/images/D-2.png
+  Resolution:   1200x896

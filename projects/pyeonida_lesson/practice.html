@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><title>3과 — практика</title><style>* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #2e251a; font-family: "Noto Sans CJK KR", "Noto Sans", sans-serif; color: #2a2118; }
+.page { width: 794px; height: 1123px; margin: 24px auto; padding: 34px 66px 60px 46px;
+  position: relative; overflow: hidden; display: flex; flex-direction: column; gap: 14px;
+  background:
+    radial-gradient(520px 380px at 88% 6%, rgba(255,250,238,.7), transparent 70%),
+    radial-gradient(460px 420px at 0% 55%, rgba(222,196,150,.45), transparent 70%),
+    radial-gradient(560px 420px at 100% 100%, rgba(248,232,205,.9), transparent 70%),
+    linear-gradient(172deg, #c9b08a 0%, #d8c3a0 26%, #e6d7bd 55%, #f0e6d4 80%, #f8f2e7 100%); }
+.page.g { padding: 34px 46px 60px; justify-content: space-between; gap: 0; }
+.page > * { position: relative; z-index: 1; }
+.page > .track { position: absolute; z-index: 2; }
+.page > .pnum { position: absolute; }
+
+/* decor */
+.gem { position: absolute !important; z-index: 0 !important; transform: rotate(45deg); border-radius: 3px; }
+.gem.g { background: linear-gradient(135deg,#fff3cf 0%,#e8c15a 35%,#9a6a14 70%,#f6d98a 100%); box-shadow: 0 0 10px rgba(230,180,70,.55); }
+.gem.b { background: linear-gradient(135deg,#fbf1e2 0%,#d2a679 38%,#8a5a32 72%,#f1dcc0 100%); box-shadow: 0 0 9px rgba(190,140,90,.5); }
+.orb { position: absolute !important; z-index: 0 !important; border-radius: 50%;
+  background: radial-gradient(circle at 32% 28%, rgba(255,255,255,.95), rgba(255,255,255,.25) 30%, rgba(240,220,180,.3) 60%, rgba(250,228,190,.45) 100%);
+  border: 1.5px solid rgba(255,255,255,.75); box-shadow: inset -6px -8px 18px rgba(190,150,80,.3), 0 8px 24px rgba(110,80,30,.16); }
+
+/* glass */
+.glass, .topbar, .card, .tbl, .pnum, .conv > span, .prompt, .box, .vocab .col, .imgcard, .bubble, .cards span, .ox, .q9 {
+  border: 1.5px solid transparent;
+  background:
+    linear-gradient(155deg, rgba(255,255,255,.74), rgba(255,255,255,.4)) padding-box,
+    linear-gradient(135deg, rgba(255,255,255,.95), #f0dcb0 30%, #d8b878 60%, #ffffff 85%, #f5e3c2) border-box;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.95), inset 0 -10px 24px rgba(235,210,160,.3), 0 9px 24px rgba(110,80,30,.16);
+}
+
+.topbar { display: flex; justify-content: space-between; align-items: center; padding: 9px 12px 9px 18px;
+  border-radius: 999px; font-size: 12px; letter-spacing: .1em; color: #6b5636; }
+.topbar b { font-size: 16px; font-weight: 900; letter-spacing: 0; color: #2a2118; display: flex; align-items: center; gap: 10px; }
+.topbar b::before { content: ""; width: 18px; height: 18px; border-radius: 6px; transform: rotate(45deg) scale(.8);
+  background: linear-gradient(135deg,#fff3cf,#e8c15a 40%,#9a6a14); box-shadow: 0 0 8px rgba(230,180,70,.6); }
+.topbar span { background: #2a2118; color: #fff; padding: 6px 16px; border-radius: 999px; font-weight: 700; font-size: 12px; }
+.pnum { left: 50%; transform: translateX(-50%); bottom: 14px; width: 32px; height: 32px; line-height: 29px;
+  text-align: center; border-radius: 50%; font-size: 13px; font-weight: 800; color: #2a2118; }
+
+/* grammar */
+h1 { font-size: 46px; font-weight: 900; line-height: 1.05; letter-spacing: -.02em; }
+h1 small { display: block; font-size: 21px; font-weight: 700; color: #a27424; letter-spacing: 0; margin-top: 8px; }
+h2 { font-size: 30px; font-weight: 900; line-height: 1.1; letter-spacing: -.015em; }
+h3 { font-size: 20px; font-weight: 800; line-height: 1.3; display: flex; gap: 10px; align-items: center; }
+h3 .n { display: inline-block; min-width: 32px; height: 32px; border-radius: 999px; background: #2a2118; color: #fff;
+  font-size: 16px; text-align: center; line-height: 32px; flex: none; box-shadow: 0 4px 10px rgba(40,25,10,.25); }
+.intro { border-radius: 22px; padding: 14px 22px; display: flex; flex-direction: column; gap: 4px; }
+.intro p, .intro li { font-size: 16.5px; line-height: 1.6; }
+.intro ul { padding-left: 20px; }
+.sec { display: flex; flex-direction: column; gap: 12px; }
+.block { display: flex; flex-direction: column; gap: 10px; }
+.conv { display: flex; flex-wrap: wrap; gap: 8px 10px; font-size: 17px; }
+.conv > span { padding: 6px 16px; border-radius: 999px; }
+.conv b { font-weight: 900; }
+.conv .arrow { color: #a27424; margin: 0 6px; font-weight: 900; }
+.conv .p { color: #a27424; font-weight: 800; }
+.ex { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.card { border-radius: 18px; padding: 11px 16px; font-size: 17px; line-height: 1.5; }
+.card .tr { display: block; font-size: 14.5px; color: #7a6644; margin-top: 2px; }
+.card b, .hl { color: #8a5e14; font-weight: 900; }
+.tbl { border-radius: 18px; padding: 4px; overflow: hidden; }
+table { border-collapse: separate; border-spacing: 0; font-size: 16.5px; width: 100%; }
+th, td { padding: 8px 12px; text-align: center; border-bottom: 1px solid rgba(162,116,36,.2); }
+tr:last-child td { border-bottom: none; }
+th { font-weight: 800; color: #fff; background: #2a2118; }
+th:first-child { border-top-left-radius: 14px; } th:last-child { border-top-right-radius: 14px; }
+td.rowh { font-weight: 800; color: #6b5636; }
+td.sep { border-left: 1.5px solid rgba(162,116,36,.25); }
+
+/* practice */
+.sect { display: flex; align-items: center; gap: 12px; }
+.sect .chip { background: #2a2118; color: #fff; font-weight: 800; font-size: 15px; padding: 5px 14px; border-radius: 999px; white-space: nowrap; box-shadow: 0 4px 12px rgba(40,25,10,.25); }
+.sect h2 { font-size: 29px; }
+.sect .ru { font-size: 15px; color: #6b5636; font-weight: 700; }
+.track { position: absolute; right: 0; width: 48px; background: #2a2118; color: #fff; border-radius: 12px 0 0 12px;
+  text-align: center; padding: 8px 0 8px 4px; font-weight: 900; font-size: 19px; line-height: 1.1; box-shadow: -4px 6px 16px rgba(40,25,10,.25); }
+.track small { display: block; font-size: 9px; font-weight: 700; letter-spacing: .08em; color: #f0d9a8; margin-bottom: 4px; }
+.prompt { font-size: 15.5px; font-weight: 700; border-radius: 16px; padding: 9px 16px; line-height: 1.5; }
+.prompt .k { display: inline-block; font-size: 11px; font-weight: 800; letter-spacing: .08em; color: #fff; background: linear-gradient(135deg,#b8893a,#dcb469); border-radius: 6px; padding: 1px 8px; margin-right: 8px; vertical-align: 2px; }
+.dlg { display: grid; grid-template-columns: 58px 1fr; row-gap: 5px; font-size: 16.5px; line-height: 1.5; padding: 0 6px; }
+.dlg .n { font-weight: 900; color: #a27424; }
+.box { border-radius: 16px; padding: 10px 16px; font-size: 15.5px; line-height: 1.7; }
+.box .lbl { font-size: 11.5px; color: #7a5a28; font-weight: 800; letter-spacing: .05em; display: block; }
+.row { display: flex; gap: 14px; align-items: stretch; }
+.task { display: flex; flex-direction: column; gap: 8px; }
+.task h3 { font-size: 18.5px; }
+.task h3 .l { display: inline-block; min-width: 28px; height: 28px; border-radius: 50%; background: #2a2118; color: #fff;
+  font-size: 14px; text-align: center; line-height: 28px; box-shadow: 0 4px 10px rgba(40,25,10,.25); flex: none; }
+ol.q { padding-left: 24px; font-size: 16px; line-height: 1.75; }
+ul.b { padding-left: 20px; font-size: 16px; line-height: 1.75; }
+.cards { display: flex; flex-wrap: wrap; gap: 8px; }
+.cards span { border-radius: 999px; padding: 4px 14px; font-size: 15.5px; font-weight: 700; }
+.bubble { border-radius: 16px; padding: 8px 16px; font-size: 16px; font-weight: 700; display: inline-block; }
+.blank { display: inline-block; min-width: 110px; border-bottom: 1.5px solid #a27424; }
+.lines div { border-bottom: 1.5px dashed rgba(162,116,36,.45); height: 32px; }
+.ox { border-radius: 16px; padding: 6px 16px; }
+.ox div { display: flex; justify-content: space-between; font-size: 16px; line-height: 2; gap: 12px; }
+.ox div i { font-style: normal; color: #a27424; font-weight: 800; white-space: nowrap; }
+.imgcard { border-radius: 18px; padding: 6px; overflow: hidden; position: relative; }
+.imgcard img { width: 100%; height: 100%; object-fit: cover; border-radius: 13px; display: block; }
+.imgcard .no { position: absolute; top: 12px; left: 12px; width: 30px; height: 30px; border-radius: 50%; background: #2a2118; color: #fff;
+  font-weight: 900; font-size: 15px; text-align: center; line-height: 30px; box-shadow: 0 3px 8px rgba(0,0,0,.25); }
+.frames { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 14px; }
+.frame { display: flex; flex-direction: column; gap: 4px; }
+.frame .note { border-bottom: 1.5px dashed rgba(162,116,36,.5); height: 30px; }
+.q9 { border-radius: 18px; display: flex; align-items: center; justify-content: center; position: relative; }
+.q9 span { font-size: 130px; font-weight: 900; background: linear-gradient(135deg,#b8893a,#dcb469); -webkit-background-clip: text; color: transparent; }
+.fn { font-size: 12px; color: #7a6644; }
+.vocab { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.vocab .col { border-radius: 18px; padding: 12px 18px; }
+.vocab h4 { font-size: 21px; font-weight: 900; margin-bottom: 4px; }
+.vocab h4 small { font-size: 13px; color: #7a5a28; font-weight: 700; margin-left: 6px; }
+.vocab ul { columns: 2; column-gap: 14px; }
+.vocab li { list-style: none; font-size: 17px; line-height: 2.05; break-inside: avoid; }
+.mk { display: inline-block; width: 20px; color: #a27424; }
+.legend { display: flex; gap: 18px; font-size: 15px; flex-wrap: wrap; }
+.legend .mk { width: auto; margin-right: 4px; }
+.page.spread { justify-content: space-between; }
+.vocab { grid-template-columns: 1fr; gap: 12px; }
+.vocab ul { columns: 3; column-gap: 16px; }
+.vocab li { line-height: 1.95; }
+
+.who2 { display: inline-block; min-width: 40px; font-weight: 900; color: #a27424; }
+.ex3 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.cardq { display: flex; flex-direction: column; gap: 6px; }
+.cardq .q { font-size: 15.5px; font-weight: 700; line-height: 1.45; display: flex; justify-content: space-between; gap: 10px; align-items: flex-end; }
+.cardq .q i { font-style: normal; white-space: nowrap; color: #a27424; font-weight: 800; }
+.txtc { border-radius: 16px; padding: 10px 14px 10px 44px; font-size: 15px; line-height: 1.7; position: relative; }
+.txtc .no { position: absolute; left: 10px; top: 11px; width: 26px; height: 26px; border-radius: 50%; background: #16121f; color: #fff; font-size: 13px; font-weight: 900; text-align: center; line-height: 26px; }
+.choice { font-size: 15px; line-height: 1.6; }
+.choice b { display: block; font-size: 15.5px; margin-bottom: 2px; }
+.choice div { padding-left: 14px; }
+.match { display: grid; grid-template-columns: 1fr 90px 1fr; font-size: 16px; line-height: 2.1; }
+.match .r { text-align: left; }
+.hint { display: inline-block; font-size: 12px; font-weight: 800; color: #fff; background: linear-gradient(135deg,#b8893a,#dcb469); border-radius: 6px; padding: 0 8px; margin-right: 8px; }
+.ftbl td, .ftbl th { height: 40px; }
+.ftbl td.rowh { text-align: left; }
+.ql2 ol { columns: 2; column-gap: 18px; font-size: 15px; }
+.ql2 li { break-inside: avoid; }
+td { white-space: nowrap; }
+.page.p1 { gap: 10px; }
+.vocab li { font-size: 16.5px; line-height: 2.4; white-space: nowrap; }
+.vocab { width: 100%; min-width: 0; } .vocab .col { min-width: 0; overflow: hidden; }
+.vocab ul { column-gap: 8px; }
+.p1 .dlg { font-size: 15.5px; row-gap: 2px; }
+.p1 .cards span { font-size: 14.5px; padding: 3px 12px; }
+
+.scale { position: relative; height: 74px; margin: 4px 6px 0; }
+.scale .bar { position: absolute; left: 0; right: 0; top: 30px; height: 10px; border-radius: 99px; background: linear-gradient(90deg,#efe3cc,#dcb469 60%,#9a6a14); }
+.scale .t { position: absolute; top: 46px; font-size: 13.5px; font-weight: 700; color: #6b5636; }
+.scale .p { position: absolute; top: 6px; font-size: 12px; font-weight: 800; color: #7a6644; transform: translateX(-50%); }
+.scale .pin { position: absolute; top: 18px; width: 22px; height: 34px; transform: translateX(-50%); }
+.scale .pin:before { content: "▼"; position: absolute; top: -8px; left: 2px; font-size: 20px; color: #2a2118; }
+.exa { font-size: 15.5px; line-height: 1.55; }
+.exa .tr { display: block; font-size: 14px; color: #7a6644; }
+.oxm { font-weight: 900; margin-left: 8px; }
+.drill { font-size: 16px; line-height: 1.6; display: grid; grid-template-columns: 26px 1fr; row-gap: 12px; }
+.drill .k { font-weight: 900; }
+.drill .fill { font-family: "Noto Serif CJK KR", serif; color: #8a5e14; font-weight: 700; border-bottom: 1.5px solid #a27424; padding: 0 8px; }
+.wtbl { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px 10px; font-size: 16px; font-weight: 700; }
+.wtbl span { padding: 4px 10px; border-radius: 10px; background: rgba(255,255,255,.55); }
+.qa td { text-align: left; height: 36px; }
+.qa td.k { width: 60px; text-align: center; font-weight: 800; color: #6b5636; }
+.memo td { height: 38px; text-align: left; }
+.chk { font-size: 16px; display: flex; flex-wrap: wrap; gap: 8px 10px; }
+.chk > span { padding: 5px 14px; border-radius: 999px; background: rgba(255,255,255,.6); font-weight: 700; }
+.reading { font-size: 15.2px; line-height: 1.82; text-align: justify; }
+.reading p { margin: 0 0 6px; text-indent: 1em; }
+.reading .lead { color: #8a5e14; }
+.sumg { display: grid; grid-template-columns: 82px repeat(5, 1fr); gap: 6px; font-size: 14.5px; font-weight: 700; text-align: center; }
+.sumg span { padding: 6px 2px; border-radius: 10px; background: rgba(255,255,255,.6); }
+.sumg span.h { background: #2a2118; color: #fff; }
+.mcq { display: grid; grid-template-columns: 90px 1fr; gap: 10px 14px; align-items: center; font-size: 15.5px; line-height: 1.9; }
+.mcq .h { font-weight: 900; font-size: 17px; text-align: center; background: #2a2118; color: #fff; border-radius: 12px; padding: 8px 0; }
+.sq { display: inline-block; width: 15px; height: 15px; border: 1.6px solid #a27424; border-radius: 3px; vertical-align: -2px; margin-left: 10px; }
+.dlg2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0 18px; }
+.g .sec { gap: 8px; }
+.big .dlg { font-size: 18px; row-gap: 9px; grid-template-columns: 76px 1fr; }
+.chk > span { font-size: 17px; padding: 8px 20px !important; }
+.vocab li { font-size: 15px !important; line-height: 1.8 !important; white-space: normal !important; break-inside: avoid; }
+.vocab .col { padding-top: 10px; padding-bottom: 10px; }
+</style></head><body>
+<section class="page spread"><i class="gem g" style="width:18px;height:18px;top:90px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:140px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:700px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:420px;left:20px"></i><i class="orb" style="width:90px;height:90px;bottom:-30px;right:-30px"></i>
+  <div class="topbar"><b>3과 · -은/는 편이다 · -긴 하다</b><span>말하기</span></div>
+  <div class="track" style="top:96px"><small>AUDIO</small>18</div>
+  <div class="sect"><span class="chip">말하기 · 대화1</span><h2>집의 특징 설명하기</h2></div>
+<div class="prompt">새로 이사 간 집에 대해서 어떻게 말합니까?</div>
+<div class="imgcard" style="height:330px;width:100%"><img src="file:///home/user/ppt-master/projects/pyeonida_lesson/images/D-1.png"></div>
+<div class="dlg"><span class="n">미나</span><span>앤디 씨, 이사 잘했어요?</span><span class="n">앤디</span><span>네, 친구들이 도와줘서 잘 끝났어요.</span><span class="n">미나</span><span>이사 간 집은 어때요? 좋아요?</span><span class="n">앤디</span><span>네, 좋아요. 지은 지 얼마 안 돼서 깨끗한 편이에요.</span><span class="n">미나</span><span>그런데 월세가 좀 비싸지 않아요?</span><span class="n">앤디</span><span>좀 비싸긴 하지만 괜찮아요.</span><span class="n">미나</span><span>언제 집들이 한번 하세요.</span><span class="n">앤디</span><span>네, 그럴게요.</span></div>
+<div class="box"><span class="lbl">다음을 이용해서 대화를 만들어 보세요</span>
+<div class="row" style="margin-top:6px;align-items:flex-start;gap:14px"><div style="flex:1.7;font-size:15.5px;line-height:1.9">지은 지 얼마 안 되다 – 깨끗하다<br>주택가에 있다 – 조용하다<br>집 근처에 산이 있다 – 공기가 맑다<br>집 앞에 한강이 보이다 – 전망이 좋다<br>쇼핑센터가 멀지 않다 – 편리하다</div>
+<div style="flex:1;font-size:15.5px;line-height:1.9">월세가 비싸다<br>학교에서 멀다<br>교통이 불편하다<br>전세가 비싸다<br>시끄럽다</div></div></div>
+<div class="task"><h3><span class="l">✓</span>활용해 보세요. 여러분이 살고 있는 집을 소개해 보세요.</h3><div class="row" style="gap:10px;flex-wrap:wrap"><span class="bubble">지금 살고 있는 집이 어때요?</span><span class="bubble">우리 집은 학교에서 가까운 편이에요. 그리고 ……</span></div></div>
+
+  <div class="pnum">7</div>
+</section>
+<section class="page spread"><i class="gem g" style="width:18px;height:18px;top:127px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:193px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:741px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:449px;left:20px"></i><i class="orb" style="width:97px;height:97px;bottom:-30px;left:-30px"></i>
+  <div class="topbar"><b>3과 · -은/는 편이다 · -긴 하다</b><span>말하기</span></div>
+  <div class="track" style="top:96px"><small>AUDIO</small>19</div>
+  <div class="sect"><span class="chip">말하기 · 대화2</span><h2>집의 문제점 설명하기</h2></div>
+<div class="prompt">집에 문제가 생겨서 집주인에게 전화합니다. 어떻게 말합니까?</div>
+<div class="imgcard" style="height:420px;width:100%"><img src="file:///home/user/ppt-master/projects/pyeonida_lesson/images/D-2.png"></div>
+<div class="dlg"><span class="n">집주인</span><span>여보세요.</span><span class="n">앤디</span><span>여보세요. 안녕하세요? 101호로 이사 온 사람인데요.</span><span class="n">집주인</span><span>안녕하세요? 방이 마음에 들어요?</span><span class="n">앤디</span><span>네, 마음에 들긴 하는데 문제가 좀 생겼어요.</span><span class="n">집주인</span><span>무슨 문제요?</span><span class="n">앤디</span><span>싱크대 물이 안 내려가요. 어떻게 해야 할지 잘 모르겠어요.</span><span class="n">집주인</span><span>그래요? 그럼, 잠깐만 기다리세요. 제가 지금 가 볼게요.</span></div>
+<div class="box"><span class="lbl">다음을 이용해서 대화를 만들어 보세요</span>
+<div style="margin-top:6px"><div class="cards"><span>싱크대 물이 안 내려가다</span><span>창문이 안 닫히다</span><span>가스가 안 들어오다</span><span>비가 새다</span><span>뜨거운 물이 안 나오다</span><span>불이 안 들어오다</span><span>난방이 안 되다</span><span>화장실 물이 안 내려가다</span></div></div></div>
+
+  <div class="pnum">8</div>
+</section>
+<section class="page spread"><i class="gem g" style="width:18px;height:18px;top:164px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:246px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:782px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:478px;left:20px"></i><i class="orb" style="width:104px;height:104px;bottom:-30px;right:-30px"></i>
+  <div class="topbar"><b>3과 · -은/는 편이다 · -긴 하다</b><span>과제</span></div>
+  
+  <div class="sect"><span class="chip">과제</span><h2>부동산에 가서 집을 알아보세요</h2></div>
+<div class="task"><h3><span class="l">1</span>준비 · 나중에 어떤 집으로 이사하고 싶으세요?</h3><div class="tbl memo"><table><tr><td class="rowh" style="width:120px">집의 종류</td><td>원룸 · 아파트 · 주택</td></tr><tr><td class="rowh" style="width:120px">지불 방법</td><td>보증금 · 월세/전세</td></tr><tr><td class="rowh" style="width:120px">주변 환경</td><td>주택가 · 쇼핑센터 · 은행 · 공원</td></tr><tr><td class="rowh" style="width:120px">교통</td><td>지하철역 · 버스 정류장</td></tr><tr><td class="rowh" style="width:120px">시설</td><td>가구 · 냉장고 · 옷장 · 침대</td></tr><tr><td class="rowh" style="width:120px">크기(㎡)</td><td></td></tr></table></div></div>
+<div class="task"><h3><span class="l">2</span>활동</h3><div style="font-size:15.5px;line-height:1.7;margin-bottom:6px">① 집을 소개하는 그룹 A와 집을 구하는 그룹 B로 나누세요.<br>② A는 정보 카드를 보고, B한테 집을 소개하세요. B는 정보를 모아서 마음에 드는 집을 선택하세요.</div><div class="row" style="gap:12px;align-items:flex-start"><div style="flex:1"><div class="box" style="font-size:15.5px;line-height:1.85"><span class="lbl">정보 카드</span><b style="font-size:17px">가나 부동산 · 명하우스</b><br>원룸 30㎡<br>월세 60만 원 (보증금 없음)<br>주택가 / 지하철역에서 걸어서 3분<br>침대, 냉장고, 옷장, 세탁기 있음<br>인터넷 사용 가능</div></div><div style="flex:1.35"><span class="lbl" style="font-size:11.5px;font-weight:800;color:#7a5a28">활동 메모지</span><div class="tbl memo"><table><tr><th></th><th>가나 부동산</th><th>○○ 부동산</th></tr><tr><td class="rowh">집의 종류</td><td></td><td></td></tr><tr><td class="rowh">지불 방법</td><td></td><td></td></tr><tr><td class="rowh">주변 환경</td><td></td><td></td></tr><tr><td class="rowh">교통</td><td></td><td></td></tr><tr><td class="rowh">시설</td><td></td><td></td></tr><tr><td class="rowh">크기</td><td></td><td></td></tr></table></div></div></div></div>
+<div class="task"><h3><span class="l">3</span>정리</h3><div class="prompt">어느 집으로 이사하고 싶은지, 왜 그 집을 선택했는지 이야기해 보세요.</div></div>
+
+  <div class="pnum">9</div>
+</section>
+<section class="page spread"><i class="gem g" style="width:18px;height:18px;top:201px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:299px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:823px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:507px;left:20px"></i><i class="orb" style="width:111px;height:111px;bottom:-30px;left:-30px"></i>
+  <div class="topbar"><b>3과 · -은/는 편이다 · -긴 하다</b><span>과제 · 듣고말하기</span></div>
+  <div class="track" style="top:96px"><small>AUDIO</small>20</div>
+  <div class="sect"><span class="chip">과제 · 실제 생활에서는 이렇게 말할 수 있어요</span></div>
+<div class="box" style="padding:16px 20px"><div class="big"><div class="dlg"><span class="n">중개인</span><span>어서 오세요. 어떻게 오셨어요?</span><span class="n">손님</span><span>원룸을 하나 찾고 있는데요.</span><span class="n">중개인</span><span>아, 좋은 방이 하나 있는데…….</span><span class="n">손님</span><span>월세예요? 전세예요?</span><span class="n">중개인</span><span>월세인데 한 달에 60만 원이에요.</span><span class="n">손님</span><span>좀 비싼 편인 것 같아요. 그런데 주변 환경은 어때요?</span><span class="n">중개인</span><span>주택가라서 조용한 편이에요.</span><span class="n">손님</span><span>시설은요?</span><span class="n">중개인</span><span>가구도 다 있고 인터넷도 돼서 편할 거예요.</span><span class="n">손님</span><span>크기는요?</span><span class="n">중개인</span><span>한 30㎡쯤 돼요.</span><span class="n">손님</span><span>지금 좀 볼 수 있을까요?</span><span class="n">중개인</span><span>그럼요, 지금 같이 한번 가 봅시다.</span></div></div></div>
+<div class="sect"><span class="chip">듣고말하기</span><h2>어떻게 원룸을 찾아야 되지?</h2></div>
+<div class="task"><h3><span class="l">✓</span>듣기 전 · 반 학생들이 어디에서 사는지 물어보고 ✓ 하십시오.</h3><div class="chk"><span><span class="sq"></span> 아파트</span><span><span class="sq"></span> 주택</span><span><span class="sq"></span> 원룸</span><span><span class="sq"></span> 하숙집</span><span><span class="sq"></span> 기숙사</span><span><span class="sq"></span> 오피스텔</span><span><span class="sq"></span> 기타</span></div></div>
+
+  <div class="pnum">10</div>
+</section>
+<section class="page spread"><i class="gem g" style="width:18px;height:18px;top:238px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:352px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:864px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:536px;left:20px"></i><i class="orb" style="width:118px;height:118px;bottom:-30px;right:-30px"></i>
+  <div class="topbar"><b>3과 · -은/는 편이다 · -긴 하다</b><span>듣고말하기</span></div>
+  <div class="track" style="top:96px"><small>AUDIO</small>21</div>
+  <div class="sect"><span class="chip">듣고말하기</span></div>
+<div class="prompt">학교 게시판 앞에서 모니카 씨와 소영 씨가 지금 살고 있는 집에 대해서 이야기합니다.<br>모니카 씨와 소영 씨는 지금 어디에서 살고 있습니까?</div>
+<div class="imgcard" style="height:350px;width:100%"><img src="file:///home/user/ppt-master/projects/pyeonida_lesson/images/L-1.png"></div>
+<div class="prompt">소영 씨는 지금 살고 있는 곳을 좋아합니까?</div>
+<div class="task"><h3><span class="l">가</span>듣고 메모하십시오.</h3><div class="tbl memo"><table><tr><th></th><th>모니카</th><th>소영</th></tr><tr><td class="rowh">지금 살고 있는 곳</td><td></td><td></td></tr><tr><td class="rowh">장점</td><td>1.</td><td>1.<br>2.</td></tr><tr><td class="rowh">단점</td><td>1.<br>2.</td><td><span class="blank" style="min-width:90px"></span> 때문에<br>1.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.</td></tr></table></div></div>
+<div class="task"><h3><span class="l">나</span>묻고 대답하십시오.</h3><ol class="q"><li>모니카 씨는 왜 이사를 가고 싶어해요?</li><li>소영 씨는 기숙사 생활의 장점과 단점이 뭐라고 했어요?</li><li>소영 씨는 모니카 씨에게 무엇을 제안했어요?</li><li>두 사람이 함께 살면 어떤 좋은 점이 있어요?</li><li>소영 씨는 왜 집을 인터넷에서 찾아보자고 했어요?</li><li>모니카 씨와 소영 씨는 함께 살게 될까요? 왜 그렇게 생각하세요?</li></ol></div>
+
+  <div class="pnum">11</div>
+</section>
+<section class="page spread"><i class="gem g" style="width:18px;height:18px;top:275px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:405px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:905px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:565px;left:20px"></i><i class="orb" style="width:125px;height:125px;bottom:-30px;left:-30px"></i>
+  <div class="topbar"><b>3과 · -은/는 편이다 · -긴 하다</b><span>듣고말하기</span></div>
+  <div class="track" style="top:140px"><small>AUDIO</small>22</div><div class="track" style="top:520px"><small>AUDIO</small>23</div>
+  <div class="sect"><span class="chip">듣고말하기</span></div>
+<div class="task"><h3><span class="l">다</span>잘 듣고 빈칸을 채우십시오.</h3><div class="box"><div class="dlg"><span class="n">소영 :</span><span>뭘 그렇게 열심히 보고 있어?</span><span class="n">모니카 :</span><span>응, 하숙집 광고.</span><span class="n">소영 :</span><span>하숙집 ① <span class="blank"></span> ?</span><span class="n">모니카 :</span><span>어.</span><span class="n">소영 :</span><span>왜? 하숙집에 친구들이 많아서 재미있다고 했잖아.</span><span class="n">모니카 :</span><span>맞아. 그런데 하숙집 아줌마가 좀 ② <span class="blank"></span> .</span><span class="n">소영 :</span><span>그래?</span><span class="n">모니카 :</span><span>또 집도 ③ <span class="blank"></span> 편이야.</span></div></div></div>
+<div class="task"><h3><span class="l">라</span>잘 듣고 따라 하십시오.</h3><div class="box" style="font-size:16px">1. 어, 깜짝이야.<br>2. 우리 이렇게 하면 어떨까?</div></div>
+<div class="task"><h3><span class="l">마</span>다음 요약문을 완성하십시오.</h3><div class="box" style="line-height:2.2;font-size:16px">모니카 씨는 <span class="blank" style="min-width:170px"></span>는데 이사를 하고 싶어해요. 왜냐하면 지금 살고 있는 하숙집은 <span class="blank" style="min-width:170px"></span>서 하숙집을 옮기고 싶어요. 소영 씨는 지금 기숙사에서 살고 있는데 방 친구가 <span class="blank" style="min-width:170px"></span>서 기숙사 생활이 불편해요. 그래서 모니카 씨와 소영 씨는 원룸을 구해서 함께 살기로 했어요.</div></div>
+<div class="sect"><span class="chip">듣기 후</span></div>
+<div class="task"><h3><span class="l">가</span>해 봅시다.</h3><div class="prompt">지금 살고 있는 집의 장단점을 이야기해 보세요.</div><div class="row" style="gap:10px;flex-wrap:wrap"><span class="bubble">지금 어디에서 살아요?</span><span class="bubble">좋은 점은 뭐예요?</span><span class="bubble">불편한 점은 없어요?</span></div></div>
+
+  <div class="pnum">12</div>
+</section>
+<section class="page "><i class="gem g" style="width:18px;height:18px;top:312px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:178px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:946px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:594px;left:20px"></i><i class="orb" style="width:92px;height:92px;bottom:-30px;right:-30px"></i>
+  <div class="topbar"><b>3과 · -은/는 편이다 · -긴 하다</b><span>듣고말하기</span></div>
+  
+  <div class="sect"><span class="chip">듣고말하기 · 듣기 후</span></div>
+<div class="task"><h3><span class="l">✎</span>써 봅시다.</h3><div class="prompt">여러분은 지금 살고 있는 집을 어떻게 찾았는지 써 보세요.</div></div>
+<div class="box" style="flex:1;display:flex;flex-direction:column"><div class="lines" style="flex:1;display:flex;flex-direction:column;justify-content:space-evenly"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div></div>
+
+  <div class="pnum">13</div>
+</section>
+<section class="page spread"><i class="gem g" style="width:18px;height:18px;top:349px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:231px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:737px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:423px;left:20px"></i><i class="orb" style="width:99px;height:99px;bottom:-30px;left:-30px"></i>
+  <div class="topbar"><b>3과 · -은/는 편이다 · -긴 하다</b><span>읽고말하기</span></div>
+  
+  <div class="sect"><span class="chip">읽고말하기</span><h2>학생 광장</h2></div>
+<div class="prompt">지금 조위 씨는 어떤 집에 살고 있습니까?</div>
+<div class="imgcard" style="height:330px;width:100%"><img src="file:///home/user/ppt-master/projects/pyeonida_lesson/images/R-1.png"></div>
+<div class="box reading"><p class="lead">저는 중국에서 온 조위인데 지금은 서울에 있는 서강 대학교에서 한국어를 배우고 있습니다. 저는 처음 한국에 오기 전에 어디에서 살아야 할지 걱정이 많았습니다. 유학을 준비하는 분들은 모두 집에 대해서 고민이 많을 거라고 생각합니다. 그래서 한국 유학을 생각하고 있는 분들을 위해서 1년 동안 제가 살아 본 집에 대해서 알려드리겠습니다. 제 경험이 여러분께 도움이 되면 좋겠습니다.</p>
+<p>저는 한국에 오기 전에 대학교 기숙사에 대해 알아보고 인터넷으로 신청을 했습니다. 기숙사는 대학교 안에 있고 식당, 매점, 컴퓨터실 등의 시설이 있어서 편리할 것 같았습니다. 기숙사는 2인 1실, 3인 1실, 4인 1실 등이 있고, 기숙사비는 한 학기에 60~80만 원 정도였습니다. 가격도 싸고 시설도 좋아서 꼭 들어가고 싶었는데 추첨에서 떨어져서 들어갈 수 없었습니다.</p>
+<p>그래서 친구가 소개해 준 하숙집에서 한국 생활을 시작했습니다. 하숙집은 개인이 운영하는 기숙사라고 생각하면 됩니다. 저는 하숙비 50만 원을 내고 살았는데, 거기에는 식사비와 전기 요금, 수도 요금이 포함됩니다. 제가 산 하숙집은 가족적인 분위기였습니다. 하숙생들이 자주 거실에 모여서 텔레비전도 같이 보고 이야기도 많이 했습니다. 그래서 한국 문화를 빨리 배울 수 있었습니다. 이런 점이 좋긴 했지만 불편한 점도 있었습니다. 화장실과 샤워실을 다른 친구들과 같이 사용해야 했습니다. 특히 아침에는 일어나는 시간이 모두 비슷하니까 화장실을 사용하려면 기다려야 했습니다.</p>
+<p>6개월 후에 하숙집에서 나와서 원룸에서 혼자 살기 시작했습니다. 원룸은 30~40㎡ 정도의 작은 방인데 거실과 부엌이 같이 있습니다. 보통 한국 사람들은 전세로 사는데 저는 월세를 내고 있습니다. 원룸은 관리비와 전기 요금, 가스 요금 등을 따로 내야 해서 하숙집보다 비싼 편이긴 하지만 공동생활을 하지 않아도 되니까 좋습니다.</p>
+<p>이렇게 기숙사, 하숙집, 원룸은 각각 장단점이 있으니까 여러분에게 잘 맞는 집을 찾으시기 바랍니다.</p></div>
+
+  <div class="pnum">14</div>
+</section>
+<section class="page spread"><i class="gem g" style="width:18px;height:18px;top:386px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:284px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:778px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:452px;left:20px"></i><i class="orb" style="width:106px;height:106px;bottom:-30px;right:-30px"></i>
+  <div class="topbar"><b>3과 · -은/는 편이다 · -긴 하다</b><span>읽고말하기</span></div>
+  
+  <div class="sect"><span class="chip">읽고말하기</span></div>
+<div class="task"><h3><span class="l">가</span>다음 중에서 맞는 것을 모두 고르십시오.</h3><div class="box"><div class="mcq"><span class="h">기숙사</span><div>1. 기숙사에 살려면 미리 신청해야 합니다.<span class="sq"></span><br>2. 기숙사 방은 보통 혼자 사용합니다.<span class="sq"></span><br>3. 가격이 싸고 시설이 좋습니다.<span class="sq"></span><br></div><span class="h">하숙집</span><div>1. 하숙비에 전기, 수도 요금이 포함됩니다.<span class="sq"></span><br>2. 한국 문화에 빨리 익숙해질 수 있습니다.<span class="sq"></span><br>3. 화장실을 혼자 쓸 수 있어서 좋습니다.<span class="sq"></span><br></div><span class="h">원룸</span><div>1. 원룸에는 방이 두 개 있습니다.<span class="sq"></span><br>2. 하숙집보다 비쌉니다.<span class="sq"></span><br>3. 공동생활을 하지 않아도 됩니다.<span class="sq"></span><br></div></div></div></div>
+<div class="task"><h3><span class="l">나</span>묻고 대답하십시오.</h3><ol class="q"><li>기숙사에 살면 어떤 점이 좋아요?</li><li>조위 씨는 왜 기숙사에 살지 못했어요?</li><li>하숙집에서 살면 좋은 점이 뭐예요?</li><li>조위 씨는 하숙집에서 무엇이 불편했어요?</li><li>원룸은 어떤 곳이에요?</li><li>원룸의 장단점을 말해 보세요.</li></ol></div>
+<div class="task"><h3><span class="l">다</span>소리 내어 읽어 보십시오.</h3><div class="box" style="font-size:16px">1. 처음 한국에 오기 전에 어디에서 살아야 할지 걱정이 많았습니다.<br>2. 이런 점이 좋긴 했지만 불편한 점도 있었습니다.</div></div>
+<div class="task"><h3><span class="l">라</span>다음 단어를 이용해서 내용을 요약해 보십시오.</h3><div class="box"><div class="sumg"><span class="h">기숙사</span><span>시설</span><span>기숙사비</span><span>신청하다</span><span>추첨</span><span>떨어지다</span><span class="h">하숙집</span><span>가족적인 분위기</span><span>한국 문화</span><span>샤워실과 화장실</span><span>불편하다</span><i></i><span class="h">원룸</span><span>작은 방</span><span>관리비</span><span>비싸다</span><span>공동생활</span><span>좋다</span></div></div></div>
+
+  <div class="pnum">15</div>
+</section>
+<section class="page "><i class="gem g" style="width:18px;height:18px;top:123px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:337px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:819px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:481px;left:20px"></i><i class="orb" style="width:113px;height:113px;bottom:-30px;left:-30px"></i>
+  <div class="topbar"><b>3과 · -은/는 편이다 · -긴 하다</b><span>읽고말하기</span></div>
+  
+  <div class="sect"><span class="chip">읽고말하기 · 읽기 후</span></div>
+<div class="task"><h3><span class="l">가</span>해 봅시다.</h3><div class="prompt">여러분 친구가 한국에 유학을 오려고 해요. 친구에게 기숙사, 하숙집, 원룸에 대해서 설명해 주세요.</div><div class="row" style="gap:10px;flex-wrap:wrap"><span class="bubble">기숙사는 싼 편이에요.</span><span class="bubble">하숙집은 좋긴 하지만 ……</span></div></div>
+<div class="task"><h3><span class="l">나</span>써 봅시다.</h3><div class="prompt">‘해 봅시다’에서 이야기한 내용을 써 보세요.</div></div>
+<div class="box" style="flex:1;display:flex;flex-direction:column"><div class="lines" style="flex:1;display:flex;flex-direction:column;justify-content:space-evenly"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div></div>
+
+  <div class="pnum">16</div>
+</section>
+<section class="page "><i class="gem g" style="width:18px;height:18px;top:160px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:390px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:860px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:510px;left:20px"></i><i class="orb" style="width:120px;height:120px;bottom:-30px;right:-30px"></i>
+  <div class="topbar"><b>3과 · -은/는 편이다 · -긴 하다</b><span>단어 · 표현</span></div>
+  
+  <div class="sect"><span class="chip">단어 · 표현</span></div>
+<div class="legend"><span><span class="mk">■</span>동사</span><span><span class="mk">▲</span>형용사</span><span><span class="mk">●</span>명사</span><span><span class="mk">◆</span>부사</span><span><span class="mk">□</span>기타 / 표현</span></div>
+<div class="vocab"><div class="col"><h4>집</h4><ul><li><span class="mk">●</span>아파트</li><li><span class="mk">●</span>기숙사</li><li><span class="mk">●</span>원룸</li><li><span class="mk">●</span>주택</li><li><span class="mk">●</span>하숙집</li><li><span class="mk">●</span>거실</li><li><span class="mk">●</span>부엌</li><li><span class="mk">●</span>샤워실</li><li><span class="mk">●</span>가구</li><li><span class="mk">●</span>싱크대</li><li><span class="mk">●</span>옷장</li><li><span class="mk">●</span>침대</li><li><span class="mk">□</span>가스가 들어오다</li><li><span class="mk">□</span>난방이 되다</li><li><span class="mk">□</span>물이 나오다</li><li><span class="mk">□</span>물이 내려가다</li><li><span class="mk">□</span>불이 들어오다</li><li><span class="mk">□</span>비가 새다</li><li><span class="mk">□</span>창문이 닫히다</li></ul></div><div class="col"><h4>말하기</h4><ul><li><span class="mk">●</span>보증금</li><li><span class="mk">●</span>부동산</li><li><span class="mk">●</span>부동산 중개인</li><li><span class="mk">●</span>쇼핑센터</li><li><span class="mk">●</span>월세</li><li><span class="mk">●</span>전세</li><li><span class="mk">●</span>주택가</li><li><span class="mk">●</span>집주인</li><li><span class="mk">▲</span>뜨겁다</li><li><span class="mk">□</span>주변 환경</li><li><span class="mk">□</span>공기가 맑다</li><li><span class="mk">□</span>전망이 좋다</li><li><span class="mk">□</span>어떻게 해야 할지 잘 모르겠어요.</li></ul></div><div class="col"><h4>듣고 말하기</h4><ul><li><span class="mk">●</span>장단점</li><li><span class="mk">●</span>힘든 점</li><li><span class="mk">■</span>구하다</li><li><span class="mk">■</span>제안하다</li><li><span class="mk">▲</span>불친절하다</li><li><span class="mk">▲</span>지저분하다</li><li><span class="mk">◆</span>먼저</li><li><span class="mk">□</span>반씩 내다</li><li><span class="mk">□</span>그래그래.</li><li><span class="mk">□</span>깜짝이야.</li><li><span class="mk">□</span>뭘 그렇게 열심히 보고 있어?</li><li><span class="mk">□</span>우리 이렇게 하면 어떨까?</li></ul></div><div class="col"><h4>읽고 말하기</h4><ul><li><span class="mk">●</span>가족적</li><li><span class="mk">●</span>공동생활</li><li><span class="mk">●</span>매점</li><li><span class="mk">●</span>관리비</li><li><span class="mk">●</span>기숙사비</li><li><span class="mk">●</span>식사비</li><li><span class="mk">●</span>하숙비</li><li><span class="mk">●</span>가스 요금</li><li><span class="mk">●</span>수도 요금</li><li><span class="mk">●</span>전기 요금</li><li><span class="mk">●</span>정도</li><li><span class="mk">●</span>추첨</li><li><span class="mk">■</span>운영하다</li><li><span class="mk">■</span>(-이/가) 포함되다</li><li><span class="mk">◆</span>각각</li><li><span class="mk">◆</span>따로</li><li><span class="mk">◆</span>미리</li><li><span class="mk">□</span>2인 1실</li><li><span class="mk">□</span>추첨에서 떨어지다</li><li><span class="mk">□</span>도움이 되면 좋겠습니다.</li></ul></div></div>
+  <div class="pnum">17</div>
+</section>
+</body></html>
