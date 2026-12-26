@@ -139,7 +139,7 @@ ul.b { padding-left: 20px; font-size: 16px; line-height: 1.75; }
 .ftbl td.rowh { text-align: left; }
 .ql2 ol { columns: 2; column-gap: 18px; font-size: 15px; }
 .ql2 li { break-inside: avoid; }
-td { white-space: nowrap; }
+td { white-space: normal; }
 .page.p1 { gap: 10px; }
 .vocab li { font-size: 16.5px; line-height: 2.4; white-space: nowrap; }
 .vocab { width: 100%; min-width: 0; } .vocab .col { min-width: 0; overflow: hidden; }
@@ -179,6 +179,11 @@ td { white-space: nowrap; }
 .sq { display: inline-block; width: 15px; height: 15px; border: 1.6px solid #a27424; border-radius: 3px; vertical-align: -2px; margin-left: 10px; }
 .dlg2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0 18px; }
 .g .sec { gap: 8px; }
+.fit { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 14px; justify-content: space-between; }
+.fit.nofit { justify-content: flex-start; }
+.subs { display: grid; grid-template-columns: auto 22px auto 1fr; column-gap: 6px; font-size: 15.5px; line-height: 1.9; }
+.subs .d { text-align: center; color: #a27424; font-weight: 800; }
+.subs .r { padding-left: 30px; }
 .big .dlg { font-size: 18px; row-gap: 9px; grid-template-columns: 76px 1fr; }
 .chk > span { font-size: 17px; padding: 8px 20px !important; }
 .vocab li { font-size: 15px !important; line-height: 1.8 !important; white-space: normal !important; break-inside: avoid; }
@@ -186,87 +191,86 @@ td { white-space: nowrap; }
 </style></head><body>
 <section class="page spread"><i class="gem g" style="width:18px;height:18px;top:90px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:140px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:700px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:420px;left:20px"></i><i class="orb" style="width:90px;height:90px;bottom:-30px;right:-30px"></i>
   <div class="topbar"><b>3과 · -은/는 편이다 · -긴 하다</b><span>말하기</span></div>
-  <div class="track" style="top:96px"><small>AUDIO</small>18</div>
-  <div class="sect"><span class="chip">말하기 · 대화1</span><h2>집의 특징 설명하기</h2></div>
+  <div class="track" data-k="0"><small>AUDIO</small>18</div>
+  <div class="fit"><div class="sect"><span class="chip">말하기 · 대화1</span><h2>집의 특징 설명하기</h2></div>
 <div class="prompt">새로 이사 간 집에 대해서 어떻게 말합니까?</div>
 <div class="imgcard" style="height:330px;width:100%"><img src="file:///home/user/ppt-master/projects/pyeonida_lesson/images/D-1.png"></div>
 <div class="dlg"><span class="n">미나</span><span>앤디 씨, 이사 잘했어요?</span><span class="n">앤디</span><span>네, 친구들이 도와줘서 잘 끝났어요.</span><span class="n">미나</span><span>이사 간 집은 어때요? 좋아요?</span><span class="n">앤디</span><span>네, 좋아요. 지은 지 얼마 안 돼서 깨끗한 편이에요.</span><span class="n">미나</span><span>그런데 월세가 좀 비싸지 않아요?</span><span class="n">앤디</span><span>좀 비싸긴 하지만 괜찮아요.</span><span class="n">미나</span><span>언제 집들이 한번 하세요.</span><span class="n">앤디</span><span>네, 그럴게요.</span></div>
 <div class="box"><span class="lbl">다음을 이용해서 대화를 만들어 보세요</span>
-<div class="row" style="margin-top:6px;align-items:flex-start;gap:14px"><div style="flex:1.7;font-size:15.5px;line-height:1.9">지은 지 얼마 안 되다 – 깨끗하다<br>주택가에 있다 – 조용하다<br>집 근처에 산이 있다 – 공기가 맑다<br>집 앞에 한강이 보이다 – 전망이 좋다<br>쇼핑센터가 멀지 않다 – 편리하다</div>
-<div style="flex:1;font-size:15.5px;line-height:1.9">월세가 비싸다<br>학교에서 멀다<br>교통이 불편하다<br>전세가 비싸다<br>시끄럽다</div></div></div>
+<div class="subs" style="margin-top:6px"><span>지은 지 얼마 안 되다</span><span class="d">–</span><span>깨끗하다</span><span class="r">월세가 비싸다</span><span>주택가에 있다</span><span class="d">–</span><span>조용하다</span><span class="r">학교에서 멀다</span><span>집 근처에 산이 있다</span><span class="d">–</span><span>공기가 맑다</span><span class="r">교통이 불편하다</span><span>집 앞에 한강이 보이다</span><span class="d">–</span><span>전망이 좋다</span><span class="r">전세가 비싸다</span><span>쇼핑센터가 멀지 않다</span><span class="d">–</span><span>편리하다</span><span class="r">시끄럽다</span></div></div>
 <div class="task"><h3><span class="l">✓</span>활용해 보세요. 여러분이 살고 있는 집을 소개해 보세요.</h3><div class="row" style="gap:10px;flex-wrap:wrap"><span class="bubble">지금 살고 있는 집이 어때요?</span><span class="bubble">우리 집은 학교에서 가까운 편이에요. 그리고 ……</span></div></div>
-
+</div>
   <div class="pnum">9</div>
 </section>
 <section class="page spread"><i class="gem g" style="width:18px;height:18px;top:127px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:193px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:741px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:449px;left:20px"></i><i class="orb" style="width:97px;height:97px;bottom:-30px;left:-30px"></i>
   <div class="topbar"><b>3과 · -은/는 편이다 · -긴 하다</b><span>말하기</span></div>
-  <div class="track" style="top:96px"><small>AUDIO</small>19</div>
-  <div class="sect"><span class="chip">말하기 · 대화2</span><h2>집의 문제점 설명하기</h2></div>
+  <div class="track" data-k="0"><small>AUDIO</small>19</div>
+  <div class="fit"><div class="sect"><span class="chip">말하기 · 대화2</span><h2>집의 문제점 설명하기</h2></div>
 <div class="prompt">집에 문제가 생겨서 집주인에게 전화합니다. 어떻게 말합니까?</div>
 <div class="imgcard" style="height:420px;width:100%"><img src="file:///home/user/ppt-master/projects/pyeonida_lesson/images/D-2.png"></div>
 <div class="dlg"><span class="n">집주인</span><span>여보세요.</span><span class="n">앤디</span><span>여보세요. 안녕하세요? 101호로 이사 온 사람인데요.</span><span class="n">집주인</span><span>안녕하세요? 방이 마음에 들어요?</span><span class="n">앤디</span><span>네, 마음에 들긴 하는데 문제가 좀 생겼어요.</span><span class="n">집주인</span><span>무슨 문제요?</span><span class="n">앤디</span><span>싱크대 물이 안 내려가요. 어떻게 해야 할지 잘 모르겠어요.</span><span class="n">집주인</span><span>그래요? 그럼, 잠깐만 기다리세요. 제가 지금 가 볼게요.</span></div>
 <div class="box"><span class="lbl">다음을 이용해서 대화를 만들어 보세요</span>
 <div style="margin-top:6px"><div class="cards"><span>싱크대 물이 안 내려가다</span><span>창문이 안 닫히다</span><span>가스가 안 들어오다</span><span>비가 새다</span><span>뜨거운 물이 안 나오다</span><span>불이 안 들어오다</span><span>난방이 안 되다</span><span>화장실 물이 안 내려가다</span></div></div></div>
-
+</div>
   <div class="pnum">10</div>
 </section>
 <section class="page spread"><i class="gem g" style="width:18px;height:18px;top:164px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:246px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:782px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:478px;left:20px"></i><i class="orb" style="width:104px;height:104px;bottom:-30px;right:-30px"></i>
   <div class="topbar"><b>3과 · -은/는 편이다 · -긴 하다</b><span>과제</span></div>
   
-  <div class="sect"><span class="chip">과제</span><h2>부동산에 가서 집을 알아보세요</h2></div>
+  <div class="fit"><div class="sect"><span class="chip">과제</span><h2>부동산에 가서 집을 알아보세요</h2></div>
 <div class="task"><h3><span class="l">1</span>준비 · 나중에 어떤 집으로 이사하고 싶으세요?</h3><div class="tbl memo"><table><tr><td class="rowh" style="width:120px">집의 종류</td><td>원룸 · 아파트 · 주택</td></tr><tr><td class="rowh" style="width:120px">지불 방법</td><td>보증금 · 월세/전세</td></tr><tr><td class="rowh" style="width:120px">주변 환경</td><td>주택가 · 쇼핑센터 · 은행 · 공원</td></tr><tr><td class="rowh" style="width:120px">교통</td><td>지하철역 · 버스 정류장</td></tr><tr><td class="rowh" style="width:120px">시설</td><td>가구 · 냉장고 · 옷장 · 침대</td></tr><tr><td class="rowh" style="width:120px">크기(㎡)</td><td></td></tr></table></div></div>
 <div class="task"><h3><span class="l">2</span>활동</h3><div style="font-size:15.5px;line-height:1.7;margin-bottom:6px">① 집을 소개하는 그룹 A와 집을 구하는 그룹 B로 나누세요.<br>② A는 정보 카드를 보고, B한테 집을 소개하세요. B는 정보를 모아서 마음에 드는 집을 선택하세요.</div><div class="row" style="gap:12px;align-items:flex-start"><div style="flex:1"><div class="box" style="font-size:15.5px;line-height:1.85"><span class="lbl">정보 카드</span><b style="font-size:17px">가나 부동산 · 명하우스</b><br>원룸 30㎡<br>월세 60만 원 (보증금 없음)<br>주택가 / 지하철역에서 걸어서 3분<br>침대, 냉장고, 옷장, 세탁기 있음<br>인터넷 사용 가능</div></div><div style="flex:1.35"><span class="lbl" style="font-size:11.5px;font-weight:800;color:#7a5a28">활동 메모지</span><div class="tbl memo"><table><tr><th></th><th>가나 부동산</th><th>○○ 부동산</th></tr><tr><td class="rowh">집의 종류</td><td></td><td></td></tr><tr><td class="rowh">지불 방법</td><td></td><td></td></tr><tr><td class="rowh">주변 환경</td><td></td><td></td></tr><tr><td class="rowh">교통</td><td></td><td></td></tr><tr><td class="rowh">시설</td><td></td><td></td></tr><tr><td class="rowh">크기</td><td></td><td></td></tr></table></div></div></div></div>
 <div class="task"><h3><span class="l">3</span>정리</h3><div class="prompt">어느 집으로 이사하고 싶은지, 왜 그 집을 선택했는지 이야기해 보세요.</div></div>
-
+</div>
   <div class="pnum">11</div>
 </section>
 <section class="page spread"><i class="gem g" style="width:18px;height:18px;top:201px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:299px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:823px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:507px;left:20px"></i><i class="orb" style="width:111px;height:111px;bottom:-30px;left:-30px"></i>
   <div class="topbar"><b>3과 · -은/는 편이다 · -긴 하다</b><span>과제 · 듣고말하기</span></div>
-  <div class="track" style="top:96px"><small>AUDIO</small>20</div>
-  <div class="sect"><span class="chip">과제 · 실제 생활에서는 이렇게 말할 수 있어요</span></div>
+  <div class="track" data-k="0"><small>AUDIO</small>20</div>
+  <div class="fit"><div class="sect"><span class="chip">과제 · 실제 생활에서는 이렇게 말할 수 있어요</span></div>
 <div class="box" style="padding:16px 20px"><div class="big"><div class="dlg"><span class="n">중개인</span><span>어서 오세요. 어떻게 오셨어요?</span><span class="n">손님</span><span>원룸을 하나 찾고 있는데요.</span><span class="n">중개인</span><span>아, 좋은 방이 하나 있는데…….</span><span class="n">손님</span><span>월세예요? 전세예요?</span><span class="n">중개인</span><span>월세인데 한 달에 60만 원이에요.</span><span class="n">손님</span><span>좀 비싼 편인 것 같아요. 그런데 주변 환경은 어때요?</span><span class="n">중개인</span><span>주택가라서 조용한 편이에요.</span><span class="n">손님</span><span>시설은요?</span><span class="n">중개인</span><span>가구도 다 있고 인터넷도 돼서 편할 거예요.</span><span class="n">손님</span><span>크기는요?</span><span class="n">중개인</span><span>한 30㎡쯤 돼요.</span><span class="n">손님</span><span>지금 좀 볼 수 있을까요?</span><span class="n">중개인</span><span>그럼요, 지금 같이 한번 가 봅시다.</span></div></div></div>
 <div class="sect"><span class="chip">듣고말하기</span><h2>어떻게 원룸을 찾아야 되지?</h2></div>
 <div class="task"><h3><span class="l">✓</span>듣기 전 · 반 학생들이 어디에서 사는지 물어보고 ✓ 하십시오.</h3><div class="chk"><span><span class="sq"></span> 아파트</span><span><span class="sq"></span> 주택</span><span><span class="sq"></span> 원룸</span><span><span class="sq"></span> 하숙집</span><span><span class="sq"></span> 기숙사</span><span><span class="sq"></span> 오피스텔</span><span><span class="sq"></span> 기타</span></div></div>
-
+</div>
   <div class="pnum">12</div>
 </section>
 <section class="page spread"><i class="gem g" style="width:18px;height:18px;top:238px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:352px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:864px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:536px;left:20px"></i><i class="orb" style="width:118px;height:118px;bottom:-30px;right:-30px"></i>
   <div class="topbar"><b>3과 · -은/는 편이다 · -긴 하다</b><span>듣고말하기</span></div>
-  <div class="track" style="top:96px"><small>AUDIO</small>21</div>
-  <div class="sect"><span class="chip">듣고말하기</span></div>
+  <div class="track" data-k="0"><small>AUDIO</small>21</div>
+  <div class="fit"><div class="sect"><span class="chip">듣고말하기</span></div>
 <div class="prompt">학교 게시판 앞에서 모니카 씨와 소영 씨가 지금 살고 있는 집에 대해서 이야기합니다.<br>모니카 씨와 소영 씨는 지금 어디에서 살고 있습니까?</div>
 <div class="imgcard" style="height:350px;width:100%"><img src="file:///home/user/ppt-master/projects/pyeonida_lesson/images/L-1.png"></div>
 <div class="prompt">소영 씨는 지금 살고 있는 곳을 좋아합니까?</div>
 <div class="task"><h3><span class="l">가</span>듣고 메모하십시오.</h3><div class="tbl memo"><table><tr><th></th><th>모니카</th><th>소영</th></tr><tr><td class="rowh">지금 살고 있는 곳</td><td></td><td></td></tr><tr><td class="rowh">장점</td><td>1.</td><td>1.<br>2.</td></tr><tr><td class="rowh">단점</td><td>1.<br>2.</td><td><span class="blank" style="min-width:90px"></span> 때문에<br>1.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.</td></tr></table></div></div>
 <div class="task"><h3><span class="l">나</span>묻고 대답하십시오.</h3><ol class="q"><li>모니카 씨는 왜 이사를 가고 싶어해요?</li><li>소영 씨는 기숙사 생활의 장점과 단점이 뭐라고 했어요?</li><li>소영 씨는 모니카 씨에게 무엇을 제안했어요?</li><li>두 사람이 함께 살면 어떤 좋은 점이 있어요?</li><li>소영 씨는 왜 집을 인터넷에서 찾아보자고 했어요?</li><li>모니카 씨와 소영 씨는 함께 살게 될까요? 왜 그렇게 생각하세요?</li></ol></div>
-
+</div>
   <div class="pnum">13</div>
 </section>
 <section class="page spread"><i class="gem g" style="width:18px;height:18px;top:275px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:405px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:905px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:565px;left:20px"></i><i class="orb" style="width:125px;height:125px;bottom:-30px;left:-30px"></i>
   <div class="topbar"><b>3과 · -은/는 편이다 · -긴 하다</b><span>듣고말하기</span></div>
-  <div class="track" style="top:140px"><small>AUDIO</small>22</div><div class="track" style="top:520px"><small>AUDIO</small>23</div>
-  <div class="sect"><span class="chip">듣고말하기</span></div>
+  <div class="track" data-k="1"><small>AUDIO</small>22</div><div class="track" data-k="2"><small>AUDIO</small>23</div>
+  <div class="fit"><div class="sect"><span class="chip">듣고말하기</span></div>
 <div class="task"><h3><span class="l">다</span>잘 듣고 빈칸을 채우십시오.</h3><div class="box"><div class="dlg"><span class="n">소영 :</span><span>뭘 그렇게 열심히 보고 있어?</span><span class="n">모니카 :</span><span>응, 하숙집 광고.</span><span class="n">소영 :</span><span>하숙집 ① <span class="blank"></span> ?</span><span class="n">모니카 :</span><span>어.</span><span class="n">소영 :</span><span>왜? 하숙집에 친구들이 많아서 재미있다고 했잖아.</span><span class="n">모니카 :</span><span>맞아. 그런데 하숙집 아줌마가 좀 ② <span class="blank"></span> .</span><span class="n">소영 :</span><span>그래?</span><span class="n">모니카 :</span><span>또 집도 ③ <span class="blank"></span> 편이야.</span></div></div></div>
 <div class="task"><h3><span class="l">라</span>잘 듣고 따라 하십시오.</h3><div class="box" style="font-size:16px">1. 어, 깜짝이야.<br>2. 우리 이렇게 하면 어떨까?</div></div>
 <div class="task"><h3><span class="l">마</span>다음 요약문을 완성하십시오.</h3><div class="box" style="line-height:2.2;font-size:16px">모니카 씨는 <span class="blank" style="min-width:170px"></span>는데 이사를 하고 싶어해요. 왜냐하면 지금 살고 있는 하숙집은 <span class="blank" style="min-width:170px"></span>서 하숙집을 옮기고 싶어요. 소영 씨는 지금 기숙사에서 살고 있는데 방 친구가 <span class="blank" style="min-width:170px"></span>서 기숙사 생활이 불편해요. 그래서 모니카 씨와 소영 씨는 원룸을 구해서 함께 살기로 했어요.</div></div>
 <div class="sect"><span class="chip">듣기 후</span></div>
 <div class="task"><h3><span class="l">가</span>해 봅시다.</h3><div class="prompt">지금 살고 있는 집의 장단점을 이야기해 보세요.</div><div class="row" style="gap:10px;flex-wrap:wrap"><span class="bubble">지금 어디에서 살아요?</span><span class="bubble">좋은 점은 뭐예요?</span><span class="bubble">불편한 점은 없어요?</span></div></div>
-
+</div>
   <div class="pnum">14</div>
 </section>
 <section class="page "><i class="gem g" style="width:18px;height:18px;top:312px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:178px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:946px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:594px;left:20px"></i><i class="orb" style="width:92px;height:92px;bottom:-30px;right:-30px"></i>
   <div class="topbar"><b>3과 · -은/는 편이다 · -긴 하다</b><span>듣고말하기</span></div>
   
-  <div class="sect"><span class="chip">듣고말하기 · 듣기 후</span></div>
+  <div class="fit nofit"><div class="sect"><span class="chip">듣고말하기 · 듣기 후</span></div>
 <div class="task"><h3><span class="l">✎</span>써 봅시다.</h3><div class="prompt">여러분은 지금 살고 있는 집을 어떻게 찾았는지 써 보세요.</div></div>
 <div class="box" style="flex:1;display:flex;flex-direction:column"><div class="lines" style="flex:1;display:flex;flex-direction:column;justify-content:space-evenly"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div></div>
-
+</div>
   <div class="pnum">15</div>
 </section>
 <section class="page spread"><i class="gem g" style="width:18px;height:18px;top:349px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:231px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:737px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:423px;left:20px"></i><i class="orb" style="width:99px;height:99px;bottom:-30px;left:-30px"></i>
   <div class="topbar"><b>3과 · -은/는 편이다 · -긴 하다</b><span>읽고말하기</span></div>
   
-  <div class="sect"><span class="chip">읽고말하기</span><h2>학생 광장</h2></div>
+  <div class="fit"><div class="sect"><span class="chip">읽고말하기</span><h2>학생 광장</h2></div>
 <div class="prompt">지금 조위 씨는 어떤 집에 살고 있습니까?</div>
 <div class="imgcard" style="height:330px;width:100%"><img src="file:///home/user/ppt-master/projects/pyeonida_lesson/images/R-1.png"></div>
 <div class="box reading"><p class="lead">저는 중국에서 온 조위인데 지금은 서울에 있는 서강 대학교에서 한국어를 배우고 있습니다. 저는 처음 한국에 오기 전에 어디에서 살아야 할지 걱정이 많았습니다. 유학을 준비하는 분들은 모두 집에 대해서 고민이 많을 거라고 생각합니다. 그래서 한국 유학을 생각하고 있는 분들을 위해서 1년 동안 제가 살아 본 집에 대해서 알려드리겠습니다. 제 경험이 여러분께 도움이 되면 좋겠습니다.</p>
@@ -274,36 +278,52 @@ td { white-space: nowrap; }
 <p>그래서 친구가 소개해 준 하숙집에서 한국 생활을 시작했습니다. 하숙집은 개인이 운영하는 기숙사라고 생각하면 됩니다. 저는 하숙비 50만 원을 내고 살았는데, 거기에는 식사비와 전기 요금, 수도 요금이 포함됩니다. 제가 산 하숙집은 가족적인 분위기였습니다. 하숙생들이 자주 거실에 모여서 텔레비전도 같이 보고 이야기도 많이 했습니다. 그래서 한국 문화를 빨리 배울 수 있었습니다. 이런 점이 좋긴 했지만 불편한 점도 있었습니다. 화장실과 샤워실을 다른 친구들과 같이 사용해야 했습니다. 특히 아침에는 일어나는 시간이 모두 비슷하니까 화장실을 사용하려면 기다려야 했습니다.</p>
 <p>6개월 후에 하숙집에서 나와서 원룸에서 혼자 살기 시작했습니다. 원룸은 30~40㎡ 정도의 작은 방인데 거실과 부엌이 같이 있습니다. 보통 한국 사람들은 전세로 사는데 저는 월세를 내고 있습니다. 원룸은 관리비와 전기 요금, 가스 요금 등을 따로 내야 해서 하숙집보다 비싼 편이긴 하지만 공동생활을 하지 않아도 되니까 좋습니다.</p>
 <p>이렇게 기숙사, 하숙집, 원룸은 각각 장단점이 있으니까 여러분에게 잘 맞는 집을 찾으시기 바랍니다.</p></div>
-
+</div>
   <div class="pnum">16</div>
 </section>
 <section class="page spread"><i class="gem g" style="width:18px;height:18px;top:386px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:284px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:778px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:452px;left:20px"></i><i class="orb" style="width:106px;height:106px;bottom:-30px;right:-30px"></i>
   <div class="topbar"><b>3과 · -은/는 편이다 · -긴 하다</b><span>읽고말하기</span></div>
   
-  <div class="sect"><span class="chip">읽고말하기</span></div>
+  <div class="fit"><div class="sect"><span class="chip">읽고말하기</span></div>
 <div class="task"><h3><span class="l">가</span>다음 중에서 맞는 것을 모두 고르십시오.</h3><div class="box"><div class="mcq"><span class="h">기숙사</span><div>1. 기숙사에 살려면 미리 신청해야 합니다.<span class="sq"></span><br>2. 기숙사 방은 보통 혼자 사용합니다.<span class="sq"></span><br>3. 가격이 싸고 시설이 좋습니다.<span class="sq"></span><br></div><span class="h">하숙집</span><div>1. 하숙비에 전기, 수도 요금이 포함됩니다.<span class="sq"></span><br>2. 한국 문화에 빨리 익숙해질 수 있습니다.<span class="sq"></span><br>3. 화장실을 혼자 쓸 수 있어서 좋습니다.<span class="sq"></span><br></div><span class="h">원룸</span><div>1. 원룸에는 방이 두 개 있습니다.<span class="sq"></span><br>2. 하숙집보다 비쌉니다.<span class="sq"></span><br>3. 공동생활을 하지 않아도 됩니다.<span class="sq"></span><br></div></div></div></div>
 <div class="task"><h3><span class="l">나</span>묻고 대답하십시오.</h3><ol class="q"><li>기숙사에 살면 어떤 점이 좋아요?</li><li>조위 씨는 왜 기숙사에 살지 못했어요?</li><li>하숙집에서 살면 좋은 점이 뭐예요?</li><li>조위 씨는 하숙집에서 무엇이 불편했어요?</li><li>원룸은 어떤 곳이에요?</li><li>원룸의 장단점을 말해 보세요.</li></ol></div>
 <div class="task"><h3><span class="l">다</span>소리 내어 읽어 보십시오.</h3><div class="box" style="font-size:16px">1. 처음 한국에 오기 전에 어디에서 살아야 할지 걱정이 많았습니다.<br>2. 이런 점이 좋긴 했지만 불편한 점도 있었습니다.</div></div>
 <div class="task"><h3><span class="l">라</span>다음 단어를 이용해서 내용을 요약해 보십시오.</h3><div class="box"><div class="sumg"><span class="h">기숙사</span><span>시설</span><span>기숙사비</span><span>신청하다</span><span>추첨</span><span>떨어지다</span><span class="h">하숙집</span><span>가족적인 분위기</span><span>한국 문화</span><span>샤워실과 화장실</span><span>불편하다</span><i></i><span class="h">원룸</span><span>작은 방</span><span>관리비</span><span>비싸다</span><span>공동생활</span><span>좋다</span></div></div></div>
-
+</div>
   <div class="pnum">17</div>
 </section>
 <section class="page "><i class="gem g" style="width:18px;height:18px;top:123px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:337px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:819px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:481px;left:20px"></i><i class="orb" style="width:113px;height:113px;bottom:-30px;left:-30px"></i>
   <div class="topbar"><b>3과 · -은/는 편이다 · -긴 하다</b><span>읽고말하기</span></div>
   
-  <div class="sect"><span class="chip">읽고말하기 · 읽기 후</span></div>
+  <div class="fit nofit"><div class="sect"><span class="chip">읽고말하기 · 읽기 후</span></div>
 <div class="task"><h3><span class="l">가</span>해 봅시다.</h3><div class="prompt">여러분 친구가 한국에 유학을 오려고 해요. 친구에게 기숙사, 하숙집, 원룸에 대해서 설명해 주세요.</div><div class="row" style="gap:10px;flex-wrap:wrap"><span class="bubble">기숙사는 싼 편이에요.</span><span class="bubble">하숙집은 좋긴 하지만 ……</span></div></div>
 <div class="task"><h3><span class="l">나</span>써 봅시다.</h3><div class="prompt">‘해 봅시다’에서 이야기한 내용을 써 보세요.</div></div>
 <div class="box" style="flex:1;display:flex;flex-direction:column"><div class="lines" style="flex:1;display:flex;flex-direction:column;justify-content:space-evenly"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div></div>
-
+</div>
   <div class="pnum">18</div>
 </section>
 <section class="page "><i class="gem g" style="width:18px;height:18px;top:160px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:390px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:860px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:510px;left:20px"></i><i class="orb" style="width:120px;height:120px;bottom:-30px;right:-30px"></i>
   <div class="topbar"><b>3과 · -은/는 편이다 · -긴 하다</b><span>단어 · 표현</span></div>
   
-  <div class="sect"><span class="chip">단어 · 표현</span></div>
+  <div class="fit"><div class="sect"><span class="chip">단어 · 표현</span></div>
 <div class="legend"><span><span class="mk">■</span>동사</span><span><span class="mk">▲</span>형용사</span><span><span class="mk">●</span>명사</span><span><span class="mk">◆</span>부사</span><span><span class="mk">□</span>기타 / 표현</span></div>
-<div class="vocab"><div class="col"><h4>집</h4><ul><li><span class="mk">●</span>아파트</li><li><span class="mk">●</span>기숙사</li><li><span class="mk">●</span>원룸</li><li><span class="mk">●</span>주택</li><li><span class="mk">●</span>하숙집</li><li><span class="mk">●</span>거실</li><li><span class="mk">●</span>부엌</li><li><span class="mk">●</span>샤워실</li><li><span class="mk">●</span>가구</li><li><span class="mk">●</span>싱크대</li><li><span class="mk">●</span>옷장</li><li><span class="mk">●</span>침대</li><li><span class="mk">□</span>가스가 들어오다</li><li><span class="mk">□</span>난방이 되다</li><li><span class="mk">□</span>물이 나오다</li><li><span class="mk">□</span>물이 내려가다</li><li><span class="mk">□</span>불이 들어오다</li><li><span class="mk">□</span>비가 새다</li><li><span class="mk">□</span>창문이 닫히다</li></ul></div><div class="col"><h4>말하기</h4><ul><li><span class="mk">●</span>보증금</li><li><span class="mk">●</span>부동산</li><li><span class="mk">●</span>부동산 중개인</li><li><span class="mk">●</span>쇼핑센터</li><li><span class="mk">●</span>월세</li><li><span class="mk">●</span>전세</li><li><span class="mk">●</span>주택가</li><li><span class="mk">●</span>집주인</li><li><span class="mk">▲</span>뜨겁다</li><li><span class="mk">□</span>주변 환경</li><li><span class="mk">□</span>공기가 맑다</li><li><span class="mk">□</span>전망이 좋다</li><li><span class="mk">□</span>어떻게 해야 할지 잘 모르겠어요.</li></ul></div><div class="col"><h4>듣고 말하기</h4><ul><li><span class="mk">●</span>장단점</li><li><span class="mk">●</span>힘든 점</li><li><span class="mk">■</span>구하다</li><li><span class="mk">■</span>제안하다</li><li><span class="mk">▲</span>불친절하다</li><li><span class="mk">▲</span>지저분하다</li><li><span class="mk">◆</span>먼저</li><li><span class="mk">□</span>반씩 내다</li><li><span class="mk">□</span>그래그래.</li><li><span class="mk">□</span>깜짝이야.</li><li><span class="mk">□</span>뭘 그렇게 열심히 보고 있어?</li><li><span class="mk">□</span>우리 이렇게 하면 어떨까?</li></ul></div><div class="col"><h4>읽고 말하기</h4><ul><li><span class="mk">●</span>가족적</li><li><span class="mk">●</span>공동생활</li><li><span class="mk">●</span>매점</li><li><span class="mk">●</span>관리비</li><li><span class="mk">●</span>기숙사비</li><li><span class="mk">●</span>식사비</li><li><span class="mk">●</span>하숙비</li><li><span class="mk">●</span>가스 요금</li><li><span class="mk">●</span>수도 요금</li><li><span class="mk">●</span>전기 요금</li><li><span class="mk">●</span>정도</li><li><span class="mk">●</span>추첨</li><li><span class="mk">■</span>운영하다</li><li><span class="mk">■</span>(-이/가) 포함되다</li><li><span class="mk">◆</span>각각</li><li><span class="mk">◆</span>따로</li><li><span class="mk">◆</span>미리</li><li><span class="mk">□</span>2인 1실</li><li><span class="mk">□</span>추첨에서 떨어지다</li><li><span class="mk">□</span>도움이 되면 좋겠습니다.</li></ul></div></div>
+<div class="vocab"><div class="col"><h4>집</h4><ul><li><span class="mk">●</span>아파트</li><li><span class="mk">●</span>기숙사</li><li><span class="mk">●</span>원룸</li><li><span class="mk">●</span>주택</li><li><span class="mk">●</span>하숙집</li><li><span class="mk">●</span>거실</li><li><span class="mk">●</span>부엌</li><li><span class="mk">●</span>샤워실</li><li><span class="mk">●</span>가구</li><li><span class="mk">●</span>싱크대</li><li><span class="mk">●</span>옷장</li><li><span class="mk">●</span>침대</li><li><span class="mk">□</span>가스가 들어오다</li><li><span class="mk">□</span>난방이 되다</li><li><span class="mk">□</span>물이 나오다</li><li><span class="mk">□</span>물이 내려가다</li><li><span class="mk">□</span>불이 들어오다</li><li><span class="mk">□</span>비가 새다</li><li><span class="mk">□</span>창문이 닫히다</li></ul></div><div class="col"><h4>말하기</h4><ul><li><span class="mk">●</span>보증금</li><li><span class="mk">●</span>부동산</li><li><span class="mk">●</span>부동산 중개인</li><li><span class="mk">●</span>쇼핑센터</li><li><span class="mk">●</span>월세</li><li><span class="mk">●</span>전세</li><li><span class="mk">●</span>주택가</li><li><span class="mk">●</span>집주인</li><li><span class="mk">▲</span>뜨겁다</li><li><span class="mk">□</span>주변 환경</li><li><span class="mk">□</span>공기가 맑다</li><li><span class="mk">□</span>전망이 좋다</li><li><span class="mk">□</span>어떻게 해야 할지 잘 모르겠어요.</li></ul></div><div class="col"><h4>듣고 말하기</h4><ul><li><span class="mk">●</span>장단점</li><li><span class="mk">●</span>힘든 점</li><li><span class="mk">■</span>구하다</li><li><span class="mk">■</span>제안하다</li><li><span class="mk">▲</span>불친절하다</li><li><span class="mk">▲</span>지저분하다</li><li><span class="mk">◆</span>먼저</li><li><span class="mk">□</span>반씩 내다</li><li><span class="mk">□</span>그래그래.</li><li><span class="mk">□</span>깜짝이야.</li><li><span class="mk">□</span>뭘 그렇게 열심히 보고 있어?</li><li><span class="mk">□</span>우리 이렇게 하면 어떨까?</li></ul></div><div class="col"><h4>읽고 말하기</h4><ul><li><span class="mk">●</span>가족적</li><li><span class="mk">●</span>공동생활</li><li><span class="mk">●</span>매점</li><li><span class="mk">●</span>관리비</li><li><span class="mk">●</span>기숙사비</li><li><span class="mk">●</span>식사비</li><li><span class="mk">●</span>하숙비</li><li><span class="mk">●</span>가스 요금</li><li><span class="mk">●</span>수도 요금</li><li><span class="mk">●</span>전기 요금</li><li><span class="mk">●</span>정도</li><li><span class="mk">●</span>추첨</li><li><span class="mk">■</span>운영하다</li><li><span class="mk">■</span>(-이/가) 포함되다</li><li><span class="mk">◆</span>각각</li><li><span class="mk">◆</span>따로</li><li><span class="mk">◆</span>미리</li><li><span class="mk">□</span>2인 1실</li><li><span class="mk">□</span>추첨에서 떨어지다</li><li><span class="mk">□</span>도움이 되면 좋겠습니다.</li></ul></div></div></div>
   <div class="pnum">19</div>
 </section>
+
+<script>
+function fitAll(){document.querySelectorAll('section.page').forEach(pg=>{
+ const f=pg.querySelector(':scope > .fit'); if(!f) return;
+ pg.style.justifyContent='flex-start';
+ if(!f.classList.contains('nofit')){
+  const r=f.getBoundingClientRect(); const W=r.width, H=r.height;
+  f.style.flex='none'; f.style.justifyContent='flex-start';
+  const ok=z=>{f.style.zoom=z; f.style.width=(W/z)+'px'; f.style.height='auto'; return f.getBoundingClientRect().height<=H+1 && [...f.querySelectorAll('.tbl, .box, .card, .glass')].every(e=>e.scrollWidth<=e.clientWidth+1);};
+  let lo=0.8,hi=1.32; if(ok(hi)){lo=hi;} else {for(let i=0;i<14;i++){const m=(lo+hi)/2; if(ok(m)) lo=m; else hi=m;}}
+  ok(lo); f.style.height=(H/lo)+'px'; f.style.justifyContent='space-between';}
+ const pr=pg.getBoundingClientRect(); const anchors=f.querySelectorAll('.sect, .task');
+ pg.querySelectorAll(':scope > .track').forEach(t=>{const a=anchors[+t.dataset.k]; if(a) t.style.top=(a.getBoundingClientRect().top-pr.top-6)+'px';});
+});}
+document.fonts.ready.then(fitAll);
+</script>
 </body></html>

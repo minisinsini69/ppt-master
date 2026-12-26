@@ -139,7 +139,7 @@ ul.b { padding-left: 20px; font-size: 16px; line-height: 1.75; }
 .ftbl td.rowh { text-align: left; }
 .ql2 ol { columns: 2; column-gap: 18px; font-size: 15px; }
 .ql2 li { break-inside: avoid; }
-td { white-space: nowrap; }
+td { white-space: normal; }
 .page.p1 { gap: 10px; }
 .vocab li { font-size: 16.5px; line-height: 2.4; white-space: nowrap; }
 .vocab { width: 100%; min-width: 0; } .vocab .col { min-width: 0; overflow: hidden; }
@@ -179,6 +179,11 @@ td { white-space: nowrap; }
 .sq { display: inline-block; width: 15px; height: 15px; border: 1.6px solid #a27424; border-radius: 3px; vertical-align: -2px; margin-left: 10px; }
 .dlg2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0 18px; }
 .g .sec { gap: 8px; }
+.fit { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 14px; justify-content: space-between; }
+.fit.nofit { justify-content: flex-start; }
+.subs { display: grid; grid-template-columns: auto 22px auto 1fr; column-gap: 6px; font-size: 15.5px; line-height: 1.9; }
+.subs .d { text-align: center; color: #a27424; font-weight: 800; }
+.subs .r { padding-left: 30px; }
 .big .dlg { font-size: 18px; row-gap: 9px; grid-template-columns: 76px 1fr; }
 .chk > span { font-size: 17px; padding: 8px 20px !important; }
 .vocab li { font-size: 15px !important; line-height: 1.8 !important; white-space: normal !important; break-inside: avoid; }
@@ -186,7 +191,7 @@ td { white-space: nowrap; }
 </style></head><body>
 <section class="page g"><i class="gem g" style="width:18px;height:18px;top:275px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:405px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:905px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:565px;left:20px"></i><i class="orb" style="width:125px;height:125px;bottom:-30px;left:-30px"></i>
   <div class="topbar"><b>3과 · -은/는 편이다 · -긴 하다</b><span>-은/는 편이다</span></div>
-  
+  <div class="fit">
 <div class="sec">
   <h1>-은/는 편이다<small>«довольно…, скорее…, относительно…»</small></h1>
   <div class="glass intro"><ul>
@@ -206,12 +211,12 @@ td { white-space: nowrap; }
   </table></div>
   <div class="conv"><span>먹다<span class="arrow">→</span><b>먹는 편이다</b></span><span>작다<span class="arrow">→</span><b>작은 편이다</b></span><span>크다<span class="arrow">→</span><b>큰 편이다</b></span><span>맛있다<span class="arrow">→</span><b>맛있는 편이다</b></span></div>
 </div>
-
+</div>
   <div class="pnum">1</div>
 </section>
 <section class="page g spread"><i class="gem g" style="width:18px;height:18px;top:312px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:178px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:946px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:594px;left:20px"></i><i class="orb" style="width:92px;height:92px;bottom:-30px;right:-30px"></i>
   <div class="topbar"><b>3과 · -은/는 편이다 · -긴 하다</b><span>-은/는 편이다</span></div>
-  
+  <div class="fit">
 <div class="sec">
   <h2>Примеры</h2>
   <div class="sec">
@@ -222,12 +227,12 @@ td { white-space: nowrap; }
   </div>
   <div class="card exa"><div class="ln"><span class="who2">A</span><div>그 영화 재미있었어요?<span class="tr">Фильм был интересный?</span></div></div><div class="ln"><span class="who2">B</span><div>괜찮았어요. <b>재미있는 편이었어요</b>.<span class="tr">Неплохой. Довольно интересный.</span></div></div></div>
 </div>
-
+</div>
   <div class="pnum">2</div>
 </section>
 <section class="page g"><i class="gem g" style="width:18px;height:18px;top:349px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:231px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:737px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:423px;left:20px"></i><i class="orb" style="width:99px;height:99px;bottom:-30px;left:-30px"></i>
   <div class="topbar"><b>3과 · -은/는 편이다 · -긴 하다</b><span>-은/는 편이다</span></div>
-  
+  <div class="fit">
 <div class="sec">
   <h2>Ограничение</h2>
   <p style="font-size:16.5px">Не используется, когда факт <b>очевиден и ясен всем</b>.</p>
@@ -250,12 +255,12 @@ td { white-space: nowrap; }
       <p style="font-size:15.5px;line-height:1.5;min-height:48px">одно событие, завершившееся в прошлом</p>
       <div class="card exa"><div class="ln"><span class="who2">A</span><div>어제 시험 잘 봤어?<span class="tr">Вчера хорошо сдал экзамен?</span></div></div><div class="ln"><span class="who2">B</span><div>잘 <b>본 편이야</b>. 별로 어렵지 않았어.<span class="tr">Довольно неплохо. Было не очень трудно.</span></div></div></div></div>
   </div>
-</div>
+</div></div>
   <div class="pnum">3</div>
 </section>
 <section class="page g spread"><i class="gem g" style="width:18px;height:18px;top:386px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:284px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:778px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:452px;left:20px"></i><i class="orb" style="width:106px;height:106px;bottom:-30px;right:-30px"></i>
   <div class="topbar"><b>3과 · -은/는 편이다 · -긴 하다</b><span>말하기 · 문법1</span></div>
-  
+  <div class="fit">
 <div class="sect"><span class="chip">말하기 · 문법1</span><h2>-은/는 편이다</h2></div>
 <div class="row" style="gap:10px;flex-wrap:wrap"><span class="bubble">지금 사는 기숙사가 어때요?</span><span class="bubble">깨끗하고 편리해서 좋아요. 그런데 방이 좀 작은 편이에요.</span></div>
 <div class="prompt">연습해 보세요.</div>
@@ -269,12 +274,12 @@ td { white-space: nowrap; }
 <div class="prompt">아래 단어를 이용해서 질문하고 대답하세요.</div>
 <div class="box"><div class="wtbl"><span>✓ 운동하다</span><span>음악을 듣다</span><span>관심이 있다</span><span>마시다</span><span>좋아하다</span><span>만들다</span><span>노래를 부르다</span><span>조용하다</span><span>잘하다</span><span>가깝다</span><span>어렵다</span></div></div>
 <div class="row" style="gap:10px;flex-wrap:wrap"><span class="bubble">운동을 자주 하세요?</span><span class="bubble">네, 저는 자주 운동하는 편이에요.</span><span class="bubble">아니요, 저는 시간이 없어서 잘 안 하는 편이에요.</span></div>
-
+</div>
   <div class="pnum">4</div>
 </section>
 <section class="page g spread"><i class="gem g" style="width:18px;height:18px;top:123px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:337px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:819px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:481px;left:20px"></i><i class="orb" style="width:113px;height:113px;bottom:-30px;left:-30px"></i>
   <div class="topbar"><b>3과 · -은/는 편이다 · -긴 하다</b><span>-긴 하다</span></div>
-  
+  <div class="fit">
 <div class="sec">
   <h1>-긴 하다<small>«…-то …, (но)» · «правда, что…»</small></h1>
   <div class="glass intro"><ul>
@@ -292,12 +297,12 @@ td { white-space: nowrap; }
   <h2>Время выражается в 하다</h2>
   <div class="card">지난번 집은 깨끗하<b>긴 했어요</b>. 하지만 값이 비쌌어요.<span class="tr">Прошлый дом был, правда, чистым. Но дорогим.</span></div>
 </div>
-
+</div>
   <div class="pnum">5</div>
 </section>
 <section class="page g"><i class="gem g" style="width:18px;height:18px;top:160px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:390px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:860px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:510px;left:20px"></i><i class="orb" style="width:120px;height:120px;bottom:-30px;right:-30px"></i>
   <div class="topbar"><b>3과 · -은/는 편이다 · -긴 하다</b><span>-긴 하다</span></div>
-  
+  <div class="fit">
 <div class="sec">
   <h2>Примеры</h2>
   <div class="sec">
@@ -307,12 +312,12 @@ td { white-space: nowrap; }
   <div class="card exa"><div class="ln"><span class="who2">A</span><div>집이 학교에서 멀지 않아요?<span class="tr">Дом не далеко от школы?</span></div></div><div class="ln"><span class="who2">B</span><div>네, 좀 <b>멀긴 해요</b>. 하지만 공기가 깨끗해서 좋아요.<span class="tr">Да, далековато. Зато воздух чистый.</span></div></div></div>
   <div class="card exa"><div class="ln"><span class="who2">A</span><div>체육관이 몇 시에 문을 여는지 아세요?<span class="tr">Вы знаете, во сколько открывается спортзал?</span></div></div><div class="ln"><span class="who2">B</span><div>잘 모르겠는데요.<span class="tr">Не знаю.</span></div></div><div class="ln"><span class="who2">A</span><div>이 학교 학생이 아니에요?<span class="tr">Вы не студент этой школы?</span></div></div><div class="ln"><span class="who2">B</span><div>제가 이 학교 <b>학생이긴 해요</b>. 하지만 체육관이 몇 시에 문을 여는지 모르겠어요.<span class="tr">Студент-то студент, но не знаю, во сколько открывается спортзал.</span></div></div></div>
   </div>
-</div>
+</div></div>
   <div class="pnum">6</div>
 </section>
 <section class="page g spread"><i class="gem g" style="width:18px;height:18px;top:197px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:163px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:901px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:539px;left:20px"></i><i class="orb" style="width:127px;height:127px;bottom:-30px;left:-30px"></i>
   <div class="topbar"><b>3과 · -은/는 편이다 · -긴 하다</b><span>-긴 하다</span></div>
-  
+  <div class="fit">
 <div class="sec">
   <h2>Нюанс 1: сначала соглашаемся</h2>
   <p style="font-size:16.5px">Вместо того чтобы прямо возразить, сначала <b>соглашаемся</b> с собеседником, а потом говорим своё мнение.</p>
@@ -339,12 +344,12 @@ td { white-space: nowrap; }
     <tr><td class="rowh">있다 / 없다</td><td><b>재미있는 편이다</b></td><td><b>재미있긴 하다</b></td></tr>
     <tr><td class="rowh">прошедшее</td><td><b>작은 편이었다</b> · <b>잘 본 편이다</b></td><td><b>작긴 했다</b></td></tr>
   </table></div>
-</div>
+</div></div>
   <div class="pnum">7</div>
 </section>
 <section class="page g spread"><i class="gem g" style="width:18px;height:18px;top:234px;right:20px"></i><i class="gem b" style="width:11px;height:11px;top:216px;right:52px"></i><i class="gem g" style="width:12px;height:12px;top:942px;left:16px"></i><i class="gem b" style="width:9px;height:9px;top:568px;left:20px"></i><i class="orb" style="width:94px;height:94px;bottom:-30px;right:-30px"></i>
   <div class="topbar"><b>3과 · -은/는 편이다 · -긴 하다</b><span>말하기 · 문법2</span></div>
-  
+  <div class="fit">
 <div class="sect"><span class="chip">말하기 · 문법2</span><h2>-긴 하다</h2></div>
 <div class="row" style="gap:10px;flex-wrap:wrap"><span class="bubble">모니카 씨, 하숙집이 좋다고 들었어요. 하숙비가 비싸겠어요.</span><span class="bubble">네, 비싸긴 해요. 하지만 시설도 좋고 교통도 편리하니까 괜찮아요.</span></div>
 <div class="prompt">연습해 보세요.</div>
@@ -358,7 +363,23 @@ td { white-space: nowrap; }
 <div class="prompt">같이 이야기해 보세요.</div>
 <div class="tbl qa"><table><tr><td class="k" rowspan="2">1</td><td class="k">질문</td><td><b>한국어 공부가 재미있다</b></td></tr><tr><td class="k">대답</td><td></td></tr><tr><td class="k" rowspan="2">2</td><td class="k">질문</td><td><b>영화 보는 것을 좋아하다</b></td></tr><tr><td class="k">대답</td><td></td></tr><tr><td class="k" rowspan="2">3</td><td class="k">질문</td><td><b>고향에 있는 친구가 보고 싶다</b></td></tr><tr><td class="k">대답</td><td></td></tr><tr><td class="k" rowspan="2">4</td><td class="k">질문</td><td><b>한국 생활이 힘들다</b></td></tr><tr><td class="k">대답</td><td></td></tr></table></div>
 <div class="row" style="gap:10px;flex-wrap:wrap"><span class="bubble">한국어 공부가 재미있으세요?</span><span class="bubble">한국어 공부가 재미있긴 하지만 단어를 외우는 것이 힘들어요.</span></div>
-
+</div>
   <div class="pnum">8</div>
 </section>
+
+<script>
+function fitAll(){document.querySelectorAll('section.page').forEach(pg=>{
+ const f=pg.querySelector(':scope > .fit'); if(!f) return;
+ pg.style.justifyContent='flex-start';
+ if(!f.classList.contains('nofit')){
+  const r=f.getBoundingClientRect(); const W=r.width, H=r.height;
+  f.style.flex='none'; f.style.justifyContent='flex-start';
+  const ok=z=>{f.style.zoom=z; f.style.width=(W/z)+'px'; f.style.height='auto'; return f.getBoundingClientRect().height<=H+1 && [...f.querySelectorAll('.tbl, .box, .card, .glass')].every(e=>e.scrollWidth<=e.clientWidth+1);};
+  let lo=0.8,hi=1.32; if(ok(hi)){lo=hi;} else {for(let i=0;i<14;i++){const m=(lo+hi)/2; if(ok(m)) lo=m; else hi=m;}}
+  ok(lo); f.style.height=(H/lo)+'px'; f.style.justifyContent='space-between';}
+ const pr=pg.getBoundingClientRect(); const anchors=f.querySelectorAll('.sect, .task');
+ pg.querySelectorAll(':scope > .track').forEach(t=>{const a=anchors[+t.dataset.k]; if(a) t.style.top=(a.getBoundingClientRect().top-pr.top-6)+'px';});
+});}
+document.fonts.ready.then(fitAll);
+</script>
 </body></html>

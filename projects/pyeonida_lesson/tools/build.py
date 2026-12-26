@@ -19,7 +19,7 @@ CSS = open(ROOT + '/tools/design.css', encoding='utf-8').read() + '''
 .ftbl td.rowh { text-align: left; }
 .ql2 ol { columns: 2; column-gap: 18px; font-size: 15px; }
 .ql2 li { break-inside: avoid; }
-td { white-space: nowrap; }
+td { white-space: normal; }
 .page.p1 { gap: 10px; }
 .vocab li { font-size: 16.5px; line-height: 2.4; white-space: nowrap; }
 .vocab { width: 100%; min-width: 0; } .vocab .col { min-width: 0; overflow: hidden; }
@@ -39,9 +39,27 @@ def deco(k):
     return s + f'<i class="orb" style="width:{d}px;height:{d}px;{pos}"></i>'
 
 
+FIT = '''
+<script>
+function fitAll(){document.querySelectorAll('section.page').forEach(pg=>{
+ const f=pg.querySelector(':scope > .fit'); if(!f) return;
+ pg.style.justifyContent='flex-start';
+ if(!f.classList.contains('nofit')){
+  const r=f.getBoundingClientRect(); const W=r.width, H=r.height;
+  f.style.flex='none'; f.style.justifyContent='flex-start';
+  const ok=z=>{f.style.zoom=z; f.style.width=(W/z)+'px'; f.style.height='auto'; return f.getBoundingClientRect().height<=H+1 && [...f.querySelectorAll('.tbl, .box, .card, .glass')].every(e=>e.scrollWidth<=e.clientWidth+1);};
+  let lo=0.8,hi=1.32; if(ok(hi)){lo=hi;} else {for(let i=0;i<14;i++){const m=(lo+hi)/2; if(ok(m)) lo=m; else hi=m;}}
+  ok(lo); f.style.height=(H/lo)+'px'; f.style.justifyContent='space-between';}
+ const pr=pg.getBoundingClientRect(); const anchors=f.querySelectorAll('.sect, .task');
+ pg.querySelectorAll(':scope > .track').forEach(t=>{const a=anchors[+t.dataset.k]; if(a) t.style.top=(a.getBoundingClientRect().top-pr.top-6)+'px';});
+});}
+document.fonts.ready.then(fitAll);
+</script>'''
+
+
 def doc(pages, title):
     return (f'<!DOCTYPE html>\n<html lang="ru"><head><meta charset="utf-8"><title>{title}</title>'
-            f'<style>{CSS}</style></head><body>\n' + '\n'.join(pages) + '\n</body></html>\n')
+            f'<style>{CSS}</style></head><body>\n' + '\n'.join(pages) + '\n' + FIT + '\n</body></html>\n')
 
 
 def conv(items):
@@ -57,11 +75,12 @@ def card(ko, ru):
 
 
 def page(body, label, tracks=(), cls=''):
-    t = ''.join(f'<div class="track" style="top:{tp}px"><small>AUDIO</small>{n}</div>' for n, tp in tracks)
+    t = ''.join(f'<div class="track" data-k="{k}"><small>AUDIO</small>{n}</div>' for n, k in tracks)
+    nf = ' nofit' if 'flex:1;display:flex' in body else ''
     pages.append(f'''<section class="page {cls}">{deco(len(pages))}
   <div class="topbar"><b>{TITLE}</b><span>{label}</span></div>
   {t}
-  {body}
+  <div class="fit{nf}">{body}</div>
   <div class="pnum">{len(pages) + 1 + OFFSET}</div>
 </section>''')
 
@@ -137,6 +156,11 @@ EXTRA = '''
 .sq { display: inline-block; width: 15px; height: 15px; border: 1.6px solid #a27424; border-radius: 3px; vertical-align: -2px; margin-left: 10px; }
 .dlg2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0 18px; }
 .g .sec { gap: 8px; }
+.fit { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 14px; justify-content: space-between; }
+.fit.nofit { justify-content: flex-start; }
+.subs { display: grid; grid-template-columns: auto 22px auto 1fr; column-gap: 6px; font-size: 15.5px; line-height: 1.9; }
+.subs .d { text-align: center; color: #a27424; font-weight: 800; }
+.subs .r { padding-left: 30px; }
 .big .dlg { font-size: 18px; row-gap: 9px; grid-template-columns: 76px 1fr; }
 .chk > span { font-size: 17px; padding: 8px 20px !important; }
 .vocab li { font-size: 15px !important; line-height: 1.8 !important; white-space: normal !important; break-inside: avoid; }
@@ -151,7 +175,7 @@ def gpage(body, label='-은/는 편이다', cls='g'):
     k = len(gp)
     gp.append(f'''<section class="page {cls}">{deco(k + 5)}
   <div class="topbar"><b>{TITLE}</b><span>{label}</span></div>
-  {body}
+  <div class="fit">{body}</div>
   <div class="pnum">{k + 1}</div>
 </section>''')
 
@@ -341,10 +365,9 @@ page(f'''{sect("말하기 · 대화1", "집의 특징 설명하기")}
 {img("D-1", 330)}
 {dlg([("미나", "앤디 씨, 이사 잘했어요?"), ("앤디", "네, 친구들이 도와줘서 잘 끝났어요."), ("미나", "이사 간 집은 어때요? 좋아요?"), ("앤디", "네, 좋아요. 지은 지 얼마 안 돼서 깨끗한 편이에요."), ("미나", "그런데 월세가 좀 비싸지 않아요?"), ("앤디", "좀 비싸긴 하지만 괜찮아요."), ("미나", "언제 집들이 한번 하세요."), ("앤디", "네, 그럴게요.")])}
 <div class="box"><span class="lbl">다음을 이용해서 대화를 만들어 보세요</span>
-<div class="row" style="margin-top:6px;align-items:flex-start;gap:14px"><div style="flex:1.7;font-size:15.5px;line-height:1.9">지은 지 얼마 안 되다 – 깨끗하다<br>주택가에 있다 – 조용하다<br>집 근처에 산이 있다 – 공기가 맑다<br>집 앞에 한강이 보이다 – 전망이 좋다<br>쇼핑센터가 멀지 않다 – 편리하다</div>
-<div style="flex:1;font-size:15.5px;line-height:1.9">월세가 비싸다<br>학교에서 멀다<br>교통이 불편하다<br>전세가 비싸다<br>시끄럽다</div></div></div>
+<div class="subs" style="margin-top:6px"><span>지은 지 얼마 안 되다</span><span class="d">–</span><span>깨끗하다</span><span class="r">월세가 비싸다</span><span>주택가에 있다</span><span class="d">–</span><span>조용하다</span><span class="r">학교에서 멀다</span><span>집 근처에 산이 있다</span><span class="d">–</span><span>공기가 맑다</span><span class="r">교통이 불편하다</span><span>집 앞에 한강이 보이다</span><span class="d">–</span><span>전망이 좋다</span><span class="r">전세가 비싸다</span><span>쇼핑센터가 멀지 않다</span><span class="d">–</span><span>편리하다</span><span class="r">시끄럽다</span></div></div>
 {task("✓", "활용해 보세요. 여러분이 살고 있는 집을 소개해 보세요.", '<div class="row" style="gap:10px;flex-wrap:wrap"><span class="bubble">지금 살고 있는 집이 어때요?</span><span class="bubble">우리 집은 학교에서 가까운 편이에요. 그리고 ……</span></div>')}
-''', '말하기', tracks=[(18, 96)], cls='spread')
+''', '말하기', tracks=[(18, 0)], cls='spread')
 
 # --- 대화2
 probs = ["싱크대 물이 안 내려가다", "창문이 안 닫히다", "가스가 안 들어오다", "비가 새다", "뜨거운 물이 안 나오다", "불이 안 들어오다", "난방이 안 되다", "화장실 물이 안 내려가다"]
@@ -354,7 +377,7 @@ page(f'''{sect("말하기 · 대화2", "집의 문제점 설명하기")}
 {dlg([("집주인", "여보세요."), ("앤디", "여보세요. 안녕하세요? 101호로 이사 온 사람인데요."), ("집주인", "안녕하세요? 방이 마음에 들어요?"), ("앤디", "네, 마음에 들긴 하는데 문제가 좀 생겼어요."), ("집주인", "무슨 문제요?"), ("앤디", "싱크대 물이 안 내려가요. 어떻게 해야 할지 잘 모르겠어요."), ("집주인", "그래요? 그럼, 잠깐만 기다리세요. 제가 지금 가 볼게요.")])}
 <div class="box"><span class="lbl">다음을 이용해서 대화를 만들어 보세요</span>
 <div style="margin-top:6px">{chips(probs)}</div></div>
-''', '말하기', tracks=[(19, 96)], cls='spread')
+''', '말하기', tracks=[(19, 0)], cls='spread')
 
 # --- 과제
 prep = [("집의 종류", "원룸 · 아파트 · 주택"), ("지불 방법", "보증금 · 월세/전세"), ("주변 환경", "주택가 · 쇼핑센터 · 은행 · 공원"), ("교통", "지하철역 · 버스 정류장"), ("시설", "가구 · 냉장고 · 옷장 · 침대"), ("크기(㎡)", "")]
@@ -378,7 +401,7 @@ page(f'''{sect("과제 · 실제 생활에서는 이렇게 말할 수 있어요"
 <div class="box" style="padding:16px 20px"><div class="big">{dlg(d20)}</div></div>
 {sect("듣고말하기", "어떻게 원룸을 찾아야 되지?")}
 {task("✓", "듣기 전 · 반 학생들이 어디에서 사는지 물어보고 ✓ 하십시오.", '<div class="chk">' + "".join(f"<span>{sq()} {w}</span>" for w in ["아파트", "주택", "원룸", "하숙집", "기숙사", "오피스텔", "기타"]) + '</div>')}
-''', '과제 · 듣고말하기', tracks=[(20, 96)], cls='spread')
+''', '과제 · 듣고말하기', tracks=[(20, 0)], cls='spread')
 
 page(f'''{sect("듣고말하기")}
 {prompt("학교 게시판 앞에서 모니카 씨와 소영 씨가 지금 살고 있는 집에 대해서 이야기합니다.<br>모니카 씨와 소영 씨는 지금 어디에서 살고 있습니까?")}
@@ -386,7 +409,7 @@ page(f'''{sect("듣고말하기")}
 {prompt("소영 씨는 지금 살고 있는 곳을 좋아합니까?")}
 {task("가", "듣고 메모하십시오.", memo2)}
 {task("나", "묻고 대답하십시오.", ql(["모니카 씨는 왜 이사를 가고 싶어해요?", "소영 씨는 기숙사 생활의 장점과 단점이 뭐라고 했어요?", "소영 씨는 모니카 씨에게 무엇을 제안했어요?", "두 사람이 함께 살면 어떤 좋은 점이 있어요?", "소영 씨는 왜 집을 인터넷에서 찾아보자고 했어요?", "모니카 씨와 소영 씨는 함께 살게 될까요? 왜 그렇게 생각하세요?"]))}
-''', '듣고말하기', tracks=[(21, 96)], cls='spread')
+''', '듣고말하기', tracks=[(21, 0)], cls='spread')
 
 fillm = ('모니카 씨는 <span class="blank" style="min-width:170px"></span>는데 이사를 하고 싶어해요. 왜냐하면 지금 살고 있는 하숙집은 '
          '<span class="blank" style="min-width:170px"></span>서 하숙집을 옮기고 싶어요. 소영 씨는 지금 기숙사에서 살고 있는데 방 친구가 '
@@ -397,7 +420,7 @@ page(f'''{sect("듣고말하기")}
 {task("마", "다음 요약문을 완성하십시오.", f'<div class="box" style="line-height:2.2;font-size:16px">{fillm}</div>')}
 {sect("듣기 후")}
 {task("가", "해 봅시다.", '<div class="prompt">지금 살고 있는 집의 장단점을 이야기해 보세요.</div><div class="row" style="gap:10px;flex-wrap:wrap"><span class="bubble">지금 어디에서 살아요?</span><span class="bubble">좋은 점은 뭐예요?</span><span class="bubble">불편한 점은 없어요?</span></div>')}
-''', '듣고말하기', tracks=[(22, 140), (23, 520)], cls='spread')
+''', '듣고말하기', tracks=[(22, 1), (23, 2)], cls='spread')
 
 page(f'''{sect("듣고말하기 · 듣기 후")}
 {task("✎", "써 봅시다.", '<div class="prompt">여러분은 지금 살고 있는 집을 어떻게 찾았는지 써 보세요.</div>')}
